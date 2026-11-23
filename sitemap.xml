@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://unearthedfinds.com/</loc><lastmod>2026-11-16</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://unearthedfinds.com/reference/</loc><lastmod>2026-11-16</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://unearthedfinds.com/reference/artifacts.html</loc><lastmod>2026-11-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://unearthedfinds.com/reference/fossils.html</loc><lastmod>2026-11-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://unearthedfinds.com/reference/minerals.html</loc><lastmod>2026-11-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://unearthedfinds.com/reference/texas.html</loc><lastmod>2026-11-16</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unearthedfinds.com/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/artifacts.html</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/fossils.html</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/minerals.html</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/texas.html</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/11-projectile-points-ypm-ant-231217.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/14-small-projectile-points-ypm-ant-231214.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/2-drill-points-ypm-ant-231227.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -38,8 +38,11 @@
   <url><loc>https://unearthedfinds.com/reference/r/11-stone-celts-2-broken-ypm-ant-005428.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/137-arrowpoints-spearpoints-etc-ypm-ant-001300.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/14-small-projectile-points-ypm-ant-231081.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/16-flint-scrapers-ypm-ant-021844.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/17-fragments-projectile-points-in-dark-grey-to-gre-ypm-ant-225415.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/18-flint-scrapers-and-knives-ypm-ant-019941.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/2-bifacial-stone-chopping-tools-hand-axes-ypm-ant-225104.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/2-broken-quartz-arrowheads-ypm-ant-021861.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/2-chert-flakes-and-4-obsidian-flakes-ypm-ant-267794.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/2-drills-of-very-old-appearance-ypm-ant-009733.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/2-drills-buff-chert-13-14-ypm-ant-202575.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -60,10 +63,12 @@
   <url><loc>https://unearthedfinds.com/reference/r/23-un-notched-and-un-stemmed-white-to-gray-quartz-ypm-ant-232463.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/3-celts-ypm-ant-010431.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/3-flakes-of-white-quartz-probably-shaped-by-bifaci-ypm-ant-232528.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/3-leaf-shaped-quartz-arrowheads-ypm-ant-021848.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/3-pointed-stone-implements-ypm-ant-231358.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/3-pointed-stone-implements-ypm-ant-231359.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/4-corner-notched-arrowheads-gray-and-brown-chert-ypm-ant-202631.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/4-corner-notched-arrowheads-gray-chert-ypm-ant-202560.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/4-polished-stone-celts-ypm-ant-016173.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/4-relatively-massive-bifaces-of-white-quartz-lance-ypm-ant-232492.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/5-broken-fragments-of-quartz-used-or-reused-possib-ypm-ant-222389.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/56-stone-celts-ypm-ant-005320.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -91,6 +96,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/arrowheads-ypm-ant-005335.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/arrowheads-ypm-ant-013951.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/arrowheads-ypm-ant-013980.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/arrowheads-perfect-rocky-hill-conn-ypm-ant-014699-001.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/arrowheads-of-chert-ypm-ant-012094.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/arrowheads-leaf-shaped-stemless-ypm-ant-230800.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/arrowheads-leaf-shaped-stemless-pointed-tips-shall-ypm-ant-230698.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -124,6 +130,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/bannerstone-native-american-ypm-ant-003531.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/bannerstone-perforated-banded-slate-ypm-ant-005393.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/bannerstone-single-notched-butterfly-met-313322.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/bannerstone-misc-ypm-ant-014708.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/basal-fragment-of-large-point-or-knife-of-reddish-ypm-ant-223828.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/bell-shaped-pestle-fine-deep-hollow-ypm-ant-008459.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/bell-shaped-pestle-9-3-cm-long-ypm-ant-003249.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -170,13 +177,16 @@
   <url><loc>https://unearthedfinds.com/reference/r/dark-grey-buff-chipped-chert-double-pointed-knife-ypm-ant-259559.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/dark-grey-chipped-chert-long-narrow-knife-with-sli-ypm-ant-259556.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/drill-ypm-ant-010401.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/drill-ypm-ant-010508.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/drill-ypm-ant-016077.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/drill-made-of-chipped-black-stone-that-has-a-fish-ypm-ant-259596.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/drill-white-chert-ypm-ant-202638.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/drill-white-chert-ypm-ant-202654.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/drilled-stone-gorget-ypm-ant-015558.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/drilled-stone-ornament-ypm-ant-013958.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/drills-scrapers-etc-ypm-ant-014745.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/eight-arrowheads-native-american-ypm-ant-002642.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/eleven-flint-scrapers-ypm-ant-016407.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/end-scraper-of-white-quartz-triangular-shape-bifac-ypm-ant-222388.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/fine-bannerstone-of-the-perforated-and-winged-type-ypm-ant-010317.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/fine-celt-or-hoe-ypm-ant-010468.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -199,14 +209,19 @@
   <url><loc>https://unearthedfinds.com/reference/r/flint-scraper-ypm-ant-029110.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/flint-scraper-ypm-ant-029111.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/flint-scraper-ypm-ant-143178.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/flint-scraper-rostro-carinate-shaped-ypm-ant-021910.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/flint-scrapers-ypm-ant-019643.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/flint-scrapers-and-problematical-stones-ypm-ant-022996.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/four-arrowheads-ypm-ant-015536.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/four-drills-ypm-ant-002270.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/four-flint-drills-ypm-ant-003707.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/four-quartz-scrapers-ypm-ant-019142.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/four-small-leaf-shaped-flint-arrowheads-ypm-ant-019688.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/frag-of-knife-or-chopping-tool-of-gray-chert-ypm-ant-229155.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/frag-scraper-or-knife-of-dark-fine-gr-stone-ypm-ant-229227.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/fragment-of-a-bannerstone-ypm-ant-015732.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/fragment-of-bannerstone-ypm-ant-001534.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/fragment-of-bannerstone-ypm-ant-014746.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/fragment-of-bannerstone-from-vicinity-of-meriden-c-ypm-ant-006063.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/fragment-of-bannerstone-kent-ct-lake-waramaug-ypm-ant-013062.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/fragment-of-projectile-point-in-dark-grey-slate-po-ypm-ant-224955.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -239,6 +254,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/grooved-stone-ax-and-chipped-flint-knife-ypm-ant-003888.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/grooved-stone-ax-of-trap-19-1-cm-long-and-1-groove-ypm-ant-006012.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/grooved-stone-axe-ypm-ant-242810.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/grooved-stone-axe-badly-chipped-ypm-ant-022975.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/grooved-stone-axe-with-flat-ridge-ypm-ant-029210.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/half-a-bannerstone-medford-ypm-ant-011041.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/hematite-bannerstone-ypm-ant-013993.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -275,21 +291,33 @@
   <url><loc>https://unearthedfinds.com/reference/r/light-grey-buff-chipped-chert-knife-with-a-slight-ypm-ant-259452.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/long-flint-scraper-ypm-ant-029182.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/long-stone-axe-head-ypm-ant-137129.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/long-stone-pestle-ypm-ant-019986.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/long-tapered-pestle-ypm-ant-010474.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/mace-head-met-310686.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/medium-grey-chipped-stone-incomplete-drill-length-ypm-ant-259600.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/mottled-green-and-tan-saddleback-bannerstone-with-ypm-ant-246134.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/native-american-pestle-ypm-ant-019051.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/one-flint-drill-ypm-ant-016266.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/one-flint-drill-ypm-ant-021841.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/one-flint-scraper-ypm-ant-025397.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/one-hundred-and-forty-nine-bifaces-mostly-fragment-ypm-ant-247493.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/one-large-quartz-scraper-ypm-ant-020005.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/one-pestle-ypm-ant-016274.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/one-polished-stone-celt-ypm-ant-016279.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/one-polished-stone-celt-ypm-ant-016289.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/one-polished-stone-celt-ypm-ant-016290.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/one-polished-stone-celt-ypm-ant-016411.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/one-quartz-arrowhead-one-knife-two-quartz-blanks-ypm-ant-013093.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/one-quartz-drill-ypm-ant-025502.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/one-quartz-stemmed-arrowhead-ypm-ant-025499.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/one-stemmed-arrowhead-ypm-ant-025600.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/one-stemmed-quartz-arrowhead-ypm-ant-025506.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/one-stone-pestle-and-one-piece-of-stone-pestle-ypm-ant-013207.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/one-stone-pestle-with-the-base-flared-ypm-ant-016174.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/orange-ochre-triangular-stone-point-levanna-type-d-ypm-ant-239888.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/partially-polished-stone-celt-ypm-ant-019790.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/partially-worked-stone-pestle-ypm-ant-019988.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/perfect-drill-west-of-sandy-point-s-ypm-ant-014799.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/perforated-bannerstone-ypm-ant-020756.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pestle-cma-134947.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pestle-met-310690.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -298,7 +326,9 @@
   <url><loc>https://unearthedfinds.com/reference/r/pestle-ypm-ant-010427.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pestle-ypm-ant-014080.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pestle-of-stone-8-8-in-long-conn-ypm-ant-008431.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/pestle-stones-ypm-ant-014715.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pestles-two-ypm-ant-001547.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/piece-of-large-bannerstone-ypm-ant-019935.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pink-chipped-chert-drill-with-winged-base-drill-bi-ypm-ant-259888.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/plain-triangular-arrowheads-some-unfinished-ypm-ant-012096.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/polished-stone-celt-ypm-ant-016149.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -334,7 +364,9 @@
   <url><loc>https://unearthedfinds.com/reference/r/quartzite-scraper-ypm-ant-001349.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/red-hematite-celt-ypm-ant-013985.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/red-mottled-with-buff-grey-yellow-and-pink-chipped-ypm-ant-259566.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/rough-sandstone-pestle-ypm-ant-020773.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/scraper-ypm-ant-010494-001.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/scraper-ypm-ant-010509.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/scraper-of-white-quartz-bifacial-chipping-unifacia-ypm-ant-222384.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/scraper-or-knife-ypm-ant-231083.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/scraper-or-small-knife-ypm-ant-231210.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -343,9 +375,11 @@
   <url><loc>https://unearthedfinds.com/reference/r/shouldered-projectile-point-of-obsidian-ypm-ant-229518.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/sinker-or-axe-ypm-ant-002625.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/six-flint-drills-or-borers-ypm-ant-011006.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/six-quartz-scrapers-ypm-ant-023026.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/six-stone-pestles-native-american-ypm-ant-003212.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/small-arrowhead-with-tang-and-barb-ypm-ant-011002.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/small-celt-ypm-ant-010418.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/small-celt-ypm-ant-010451.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/small-celt-native-american-ypm-ant-002671.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/small-crude-celt-ypm-ant-010467.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/small-flake-of-white-quartz-lenticular-shape-with-ypm-ant-222405.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -392,6 +426,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/stone-drill-ypm-ant-143255.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-ypm-ant-015579.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-ypm-ant-021710.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-broken-ypm-ant-023003.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-and-spheroidal-stone-native-american-ypm-ant-003813.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-with-a-large-hole-drilled-in-one-end-ypm-ant-016164.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-16-7-cm-long-ypm-ant-003639.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -400,11 +435,13 @@
   <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-native-american-ypm-ant-003809.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-native-american-ypm-ant-003816.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-plainville-conn-ypm-ant-013035.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/stone-pestle-plainville-conn-ypm-ant-013037.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stone-scraper-ypm-ant-015548.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stone-scraper-ypm-ant-137130.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/tan-quartz-hourglass-bannerstone-with-longitudinal-ypm-ant-246133.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/ten-flint-drills-ypm-ant-003447.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/ten-polished-stone-celts-some-incomplete-ypm-ant-003755.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/ten-quartz-scrapers-and-chips-ypm-ant-021899.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/thirteen-drills-ypm-ant-002604.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/three-flint-drills-conn-ypm-ant-019160.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/three-scrapers-ypm-ant-002605.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -420,10 +457,13 @@
   <url><loc>https://unearthedfinds.com/reference/r/two-bannerstones-native-american-ypm-ant-003914.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/two-bell-shaped-pestles-ypm-ant-003171.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/two-bell-shaped-stone-pestles-one-broken-ypm-ant-003184.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/two-blunt-stemmed-flint-bird-arrowheads-ypm-ant-021840.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/two-broken-bannerstones-ypm-ant-002640.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/two-celts-of-dark-stone-volcanic-and-slate-clinton-ypm-ant-008350.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/two-drills-ypm-ant-029043.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/two-drills-one-with-point-missing-ypm-ant-013072.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/two-flint-scrapers-ypm-ant-020769.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/two-flint-stemmed-arrowheads-ypm-ant-025368.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/two-fragments-of-bannerstones-ypm-ant-003793.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/two-stone-celts-native-american-ypm-ant-003810.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/two-stone-pestles-ypm-ant-003187.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -443,6 +483,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/acanthocythereis-howe-1963-gbif-1316580260.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/acanthocythereis-howe-1963-gbif-1316620163.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/acanthocythereis-howe-1963-gbif-1316872503.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/acanthocythereis-howe-1963-gbif-1316949313.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/acanthocythereis-stenzeli-stephenson-1946-howe-196-gbif-1316586781.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/acanthodes-agassiz-1833-gbif-1316854035.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/acosarina-cooper-grant-1969-gbif-415690430.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -459,6 +500,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/amphicytherura-pandicosta-carina-crane-1965-gbif-1316610764.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/amphiscapha-catilloides-conrad-1842-gbif-1275092773.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/amphiscapha-catilloides-conrad-1842-gbif-1275092832.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/amphiscapha-catilloides-conrad-1842-gbif-1275092834.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/amphiscapha-subrugosa-meek-worthen-1873-gbif-1275092776.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/amphiscapha-subrugosa-meek-worthen-1873-gbif-1275092781.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/amphiscapha-subrugosa-meek-worthen-1873-gbif-1275092783.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -470,10 +512,12 @@
   <url><loc>https://unearthedfinds.com/reference/r/anomia-simplex-d-orbigny-1853-gbif-1315956073.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/anomia-simplex-d-orbigny-1853-gbif-1315956106.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/anomia-simplex-d-orbigny-1853-gbif-1315956113.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/anomia-simplex-d-orbigny-1853-gbif-1315956114.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/applinocrinus-cretacea-bather-1924-gbif-1316583756.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/applinocrinus-cretacea-bather-1924-gbif-1317027635.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/applinocrinus-texanus-peck-1973-gbif-1317020457.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/applinocrinus-texanus-peck-1973-gbif-1317036666.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/applinocrinus-texanus-peck-1973-gbif-1317073919.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/aspidosaurus-chiton-broili-1904-gbif-1316921137.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/astartella-hall-1858-gbif-812165637.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/astegosia-cooper-grant-1969-gbif-351274579.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -481,11 +525,13 @@
   <url><loc>https://unearthedfinds.com/reference/r/astegosia-cooper-grant-1969-gbif-351274581.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/astegosia-cooper-grant-1969-gbif-351274582.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/astegosia-cooper-grant-1969-gbif-351274583.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/astegosia-cooper-grant-1969-gbif-351274584.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/athleta-petrosus-conrad-1833-gbif-1291639568.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/athleta-petrosus-conrad-1833-gbif-1291639569.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/athleta-petrosus-conrad-1833-gbif-1291639574.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/athleta-petrosus-conrad-1833-gbif-1291639585.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/athleta-petrosus-conrad-1833-gbif-1291639586.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/athleta-petrosus-conrad-1833-gbif-1291639589.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/bairdia-guadalupiana-hamilton-1942-gbif-1317064899.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/bairdia-permiana-hamilton-1942-gbif-1316669321.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/bairdia-wordensis-hamilton-1942-gbif-1316798741.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -557,6 +603,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/cladochonus-m-coy-1847-gbif-351310110.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cladochonus-m-coy-1847-gbif-351310111.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cladochonus-m-coy-1847-gbif-351310112.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/cladochonus-m-coy-1847-gbif-351310113.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cladopora-hall-1851-gbif-351310105.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cladopora-hall-1851-gbif-351310106.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/clavicosta-echinata-newell-1938-gbif-351311100.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -585,8 +632,10 @@
   <url><loc>https://unearthedfinds.com/reference/r/cythereis-hannai-stephenson-1944-gbif-1316734222.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cythereis-jones-1849-gbif-1316588375.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cythereis-jones-1849-gbif-1316644687.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/cythereis-jones-1849-gbif-1316708101.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cythereis-midwayensis-alexander-1934-gbif-1316581928.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cythereis-ornatissima-reuss-1846-gbif-1316722176.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/cythereis-ornatissima-reuss-1846-gbif-1316842087.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cythereis-pustulosissima-alexander-1933-gbif-1316593653.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/cythereis-winniana-gooch-1939-gbif-1316908411.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/derbyia-waagen-1884-gbif-351334732.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -594,6 +643,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/derbyia-waagen-1884-gbif-351334911.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/derbyia-waagen-1884-gbif-351334912.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/derbyia-waagen-1884-gbif-351334913.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/derbyia-waagen-1884-gbif-351334914.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/diadectes-cope-1878-gbif-1316608995.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/diadectes-cope-1878-gbif-1316712684.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/diadectes-cope-1878-gbif-1316891618.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -609,6 +659,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/dimetrodon-cope-1878-gbif-1316728955.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/dimetrodon-cope-1878-gbif-1316984125.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/dimetrodon-cope-1878-gbif-1317086803.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/dimetrodon-cope-1878-gbif-1317135203.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/dimetrodon-grandis-case-1907-gbif-1316599054.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/dimetrodon-grandis-case-1907-gbif-1317075458.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/dimorphoceras-hyatt-1884-gbif-351337862.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -617,6 +668,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/diplocaulus-cope-1877-gbif-1316728565.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/diplocaulus-cope-1877-gbif-1316790603.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/diplocaulus-cope-1877-gbif-1317060901.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/diplocaulus-cope-1877-gbif-1317166400.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/diplocaulus-copei-broili-1904-gbif-1316991839.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/diplocaulus-magnicornis-cope-1882-gbif-1316622410.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/dissorophus-cope-1895-gbif-1317173748.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -627,6 +679,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/echinauris-muir-wood-cooper-1960-gbif-351342974.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/echinauris-muir-wood-cooper-1960-gbif-351342975.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/echinauris-muir-wood-cooper-1960-gbif-351342976.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/echinauris-muir-wood-cooper-1960-gbif-351342977.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/echinoderm-echinodermata-gbif-1039206736.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/echinosteges-guadalupensis-shumard-1858-gbif-1316563994.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/echinosteges-guadalupensis-shumard-1858-gbif-1316745763.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -648,6 +701,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/euphemites-carbonarius-cox-1857-gbif-812166657.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/euphemites-carbonarius-cox-1857-gbif-812166665.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/exogyra-say-1820-gbif-1563183043.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/exogyra-say-1820-gbif-1563183133.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/exogyra-say-1820-gbif-1563455822.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/exogyra-say-1820-gbif-1563455824.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/exogyra-say-1820-gbif-1563455832.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -662,6 +716,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/girtycoelia-king-1932-gbif-351366553.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/girtycoelia-king-1932-gbif-351366554.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/girtycoelia-king-1932-gbif-351366555.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/girtycoelia-king-1932-gbif-351366556.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/girtyocoelia-cossmann-1909-gbif-351366819.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/girtyocoelia-cossmann-1909-gbif-351366820.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/girtyocoelia-cossmann-1909-gbif-351366822.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -685,6 +740,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/hercosia-cooper-grant-1969-gbif-351373597.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/hercosia-cooper-grant-1969-gbif-351373598.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/hercosia-cooper-grant-1969-gbif-351373599.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/hercosia-cooper-grant-1969-gbif-351373600.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/hermanites-puri-1955-gbif-1316942971.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/heteralosia-hystricula-girty-1908-gbif-1316691422.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/heteralosia-hystricula-girty-1908-gbif-1316920074.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -699,6 +755,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/hustedia-hall-clarke-1894-gbif-351382804.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/hustedia-trita-cooper-grant-1976-gbif-351383007.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/hustedia-trita-cooper-grant-1976-gbif-351383008.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/hustedia-trita-cooper-grant-1976-gbif-351383009.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/hydriocrinus-trautschold-1867-gbif-1316854122.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/inoceramus-j-sowerby-1814-gbif-1275090903.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/isoallagecrinus-strimple-1966-gbif-1316585131.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -718,6 +775,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/lapparia-conrad-1855-gbif-1291639588.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/lapparia-conrad-1855-gbif-1291639602.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/lapparia-conrad-1855-gbif-1291639604.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/lapparia-conrad-1855-gbif-1291639618.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/lecobasicrinus-strimple-watkins-1969-gbif-1316810384.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/leiorhynchoidea-cloud-1944-gbif-351388231.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/leiorhynchoidea-cloud-1944-gbif-351388322.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -737,6 +795,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/linoproductus-chao-1927-gbif-351395718.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/linoproductus-cora-d-orbigny-1842-gbif-351395675.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/linoproductus-cora-d-orbigny-1842-gbif-351395721.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/linthia-variabilis-slocom-1909-gbif-1317061365.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/linthia-variabilis-slocum-si-ld1-1643414855765-1643414870195-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/liosotella-cooper-1953-gbif-351397347.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/liosotella-cooper-1953-gbif-351397348.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -806,9 +865,11 @@
   <url><loc>https://unearthedfinds.com/reference/r/niviconia-cooper-grant-1974-gbif-415690561.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/niviconia-cooper-grant-1974-gbif-415690566.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/nothrotherium-texanum-hay-1916-gbif-1317007201.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/nucleospira-cunctata-cooper-grant-1976-gbif-1317061872.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/odontaspis-exilis-leriche-1942-gbif-1316962576.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/odontaspis-exilis-leriche-1942-gbif-1316996880.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/odontaspis-macrota-semistriata-leriche-1942-gbif-1316913521.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/odontaspis-macrota-semistriata-leriche-1942-gbif-1317087432.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/orbiculoidea-d-orbigny-1847-gbif-351429971.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/orthoceras-brugui-re-1789-gbif-865656540.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/orthoceras-brugui-re-1789-gbif-865656543.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -826,16 +887,19 @@
   <url><loc>https://unearthedfinds.com/reference/r/pegophysema-schrammi-crosse-1876-gbif-1063872782.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pegophysema-schrammi-crosse-1876-gbif-1063872788.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pegophysema-schrammi-crosse-1876-gbif-1063873122.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/phanocrinus-kirk-1937-gbif-1317063834.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pharkidonotus-girty-1912-gbif-812168411.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pharkidonotus-percarinatus-conrad-1842-gbif-812168412.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pharkidonotus-percarinatus-conrad-1842-gbif-812168413.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pharkidonotus-percarinatus-conrad-1842-gbif-812168414.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/phlebopteris-a-t-brongniart-1837-gbif-1317067059.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/phonerpeton-pricei-olson-1941-gbif-1316902380.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/phonerpeton-pricei-olson-1941-gbif-1317118264.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/phricodothyris-george-1932-gbif-351444707.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/phricodothyris-george-1932-gbif-351444708.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/phricodothyris-george-1932-gbif-351444709.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/phricodothyris-george-1932-gbif-351444710.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/phricodothyris-george-1932-gbif-351444711.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/platecarpus-cope-1869-gbif-1039421621.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/platyceras-parvus-shumard-swallow-1858-gbif-865657789.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/platycrinites-miller-1821-gbif-1316923241.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -845,6 +909,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/priscomactra-stephenson-1953-gbif-1316707333.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/priscomactra-stephenson-1953-gbif-1316755631.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/priscomactra-stephenson-1953-gbif-1316937886.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/priscomactra-stephenson-1953-gbif-1316965563.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/productus-ivesi-newberry-1861-gbif-1039206544.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/productus-semireticularis-martin-1809-gbif-351458134.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/productus-sowerby-1814-gbif-351457940.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -880,6 +945,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/pulchrilamina-toomey-ham-1967-gbif-1316627241.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pulchrilamina-toomey-ham-1967-gbif-1316627344.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pulchrilamina-toomey-ham-1967-gbif-1316664226.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/pulchrilamina-toomey-ham-1967-gbif-1316683783.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/punctospirifer-north-1920-gbif-351463921.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/punctospirifer-north-1920-gbif-351463922.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/punctospirifer-north-1920-gbif-351463923.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -985,6 +1051,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/worthenia-tabulata-conrad-1835-gbif-351562526.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/worthenia-tabulata-conrad-1835-gbif-812173868.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/xenacanthus-beyrich-1848-gbif-1316812874.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/xiphactinus-audax-leidy-1870-gbif-1317080877.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/allantodiopsis-knowlton-maxon-1919-gbif-1039324227.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/allantodiopsis-knowlton-maxon-1919-gbif-1039348047.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/anemia-sw-gbif-1039359414.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -1079,10 +1146,12 @@
   <url><loc>https://unearthedfinds.com/reference/r/topaz-si-ld1-1643406210907-1643406230651-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/unidentified-rock-si-ld1-1643406268859-1643406280334-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/yttrialite-si-ld1-1643406210907-1643406217857-2.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/actinolite-si-ld1-1643406126934-1643406143854-2.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/actinolite-si-ld1-1643406210907-1643406214668-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/albite-si-ld1-1643406210907-1643406217497-2.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/albite-var-moonstone-si-ld1-1643406126934-1643406127215-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/almandine-si-ld1-1643406126934-1643406127149-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/almandine-si-ld1-1643406126934-1643406130291-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/amblygonite-si-ld1-1643406268859-1643406278535-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/analcime-si-ld1-1643406126934-1643406152512-2.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/analcime-si-ld1-1643406210907-1643406219877-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -1099,9 +1168,13 @@
   <url><loc>https://unearthedfinds.com/reference/r/benitoite-si-ld1-1643406126934-1643406127289-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/beryl-si-ld1-1643406126934-1643406129121-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/beryl-var-aquamarine-si-ld1-1643406126934-1643406129246-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/beryl-var-emerald-si-ld1-1643406126934-1643406130166-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/beryl-var-morganite-si-ld1-1643406126934-1643406130411-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/beryllonite-si-ld1-1643406126934-1643406130948-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/bisbeeite-si-ld1-1643406210907-1643406218781-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/bomb-tephra-si-ld1-1643406268859-1643406295008-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/breadcrust-volcanic-bomb-si-ld1-1643406335345-1643406339965-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/calcite-si-ld1-1643406126934-1643406130926-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/calcite-si-ld1-1643406126934-1643406151925-2.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/calcite-si-ld1-1643406126934-1643406158849-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/calcite-si-ld1-1643406210907-1643406215650-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -1132,9 +1205,12 @@
   <url><loc>https://unearthedfinds.com/reference/r/diopside-si-ld1-1643406210907-1643406216474-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/diorite-si-ld1-1643406268859-1643406280242-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/dumortierite-si-ld1-1643406126934-1643406127244-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/elbaite-si-ld1-1643406126934-1643406130147-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/elbaite-var-rubellite-si-ld1-1643406126934-1643406129243-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/elbaite-var-rubellite-si-ld1-1643406126934-1643406130449-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/epidote-si-ld1-1643406210907-1643406245681-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/fluorite-si-ld1-1643406126934-1643406129294-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/fluorite-si-ld1-1643406126934-1643406129747-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/fluorite-si-ld1-1643406210907-1643406214622-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/fluorite-si-ld1-1643406210907-1643406235350-2.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/forsterite-var-peridot-si-ld1-1643406126934-1643406129565-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -1145,6 +1221,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/geyserite-si-ld1-1643406268859-1643406299027-2.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/gmelinite-si-ld1-1643406210907-1643406230963-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/gneiss-si-ld1-1643406268859-1643406294892-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/goethite-si-ld1-1643406126934-1643406144949-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/gold-si-ld1-1643406126934-1643406149955-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/gold-si-ld1-1643406126934-1643406161705-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/gold-si-ld1-1643406210907-1643406219221-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -1173,6 +1250,7 @@
   <url><loc>https://unearthedfinds.com/reference/r/limonite-si-ld1-1643406126934-1643406144624-2.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/limonite-concretion-si-ld1-1643406268859-1643406280976-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/magnetite-si-ld1-1643406268859-1643406278567-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/malachite-si-ld1-1643406126934-1643406144761-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/manganese-ore-si-ld1-1643406268859-1643406278882-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/marble-si-ld1-1643406268859-1643406278415-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/marble-si-ld1-1643406268859-1643406278723-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -1184,19 +1262,25 @@
   <url><loc>https://unearthedfinds.com/reference/r/metamorphosed-sandstone-si-ld1-1643406268859-1643406296522-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/microcline-si-ld1-1643406210907-1643406232651-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/microcline-si-ld1-1643406210907-1643406241523-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/microcline-var-amazonite-si-ld1-1643406126934-1643406130338-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/miserite-si-ld1-1643406268859-1643406278788-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/natrolite-si-ld1-1643406126934-1643406149267-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/natrolite-si-ld1-1643406210907-1643406242146-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/nephrite-si-ld1-1643406126934-1643406127777-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/obsidian-si-ld1-1643406268859-1643406278490-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/olivine-gabbro-si-ld1-1643406335345-1643406362210-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/palygorskite-si-ld1-1643406126934-1643406144264-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/pearl-si-ld1-1643406126934-1643406130550-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/phlogopite-si-ld1-1643406210907-1643406231266-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pyrite-si-ld1-1643406126934-1643406161837-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/pyrite-si-ld1-1643406268859-1643406294767-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/pyrope-var-rhodolite-si-ld1-1643406126934-1643406130446-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/quartz-si-ld1-1643406126934-1643406127061-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/quartz-si-ld1-1643406126934-1643406127361-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/quartz-si-ld1-1643406268859-1643406278489-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/quartz-var-agate-si-ld1-1643406126934-1643406127960-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/quartz-var-amethyst-si-ld1-1643406126934-1643406127227-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/quartz-var-amethyst-si-ld1-1643406126934-1643406130774-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/quartz-var-chalcedony-petrified-wood-si-ld1-1643406126934-1643406127980-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/quartz-var-fire-agate-si-ld1-1643406126934-1643406126977-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/quartz-var-jasper-si-ld1-1643406126934-1643406128436-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -1214,6 +1298,9 @@
   <url><loc>https://unearthedfinds.com/reference/r/silver-si-ld1-1643406210907-1643406237063-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/silver-ore-si-ld1-1643406268859-1643406278270-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/smithsonite-si-ld1-1643406126934-1643406127003-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/smithsonite-si-ld1-1643406126934-1643406128871-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/spessartine-si-ld1-1643406126934-1643406130125-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unearthedfinds.com/reference/r/sphalerite-si-ld1-1643406126934-1643406144605-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stalactite-si-ld1-1643406268859-1643406294862-1.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/stalagmite-si-ld1-1643406268859-1643406295123-0.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://unearthedfinds.com/reference/r/staurolite-si-ld1-1643406210907-1643406215222-2.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
