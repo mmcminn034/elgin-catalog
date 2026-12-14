@@ -4,14 +4,16 @@ import ThemeToggle from '../components/ThemeToggle.jsx'
 import { useStore } from '../store.jsx'
 import { APP_VERSION } from '../config.js'
 import VeteranBadge from '../components/VeteranBadge.jsx'
+import { BrandBackdrop } from '../components/Logo.jsx'
 
 export default function Login() {
   const { setSignedIn, view } = useStore()
   const enter = () => { try { sessionStorage.setItem('polforge.demo', '1') } catch (e) { /* ignore */ } setSignedIn(true) }
   return (
-    <main id="main" className="relative grid min-h-screen place-items-center px-4 py-10">
+    <main id="main" className="relative isolate grid min-h-screen place-items-center overflow-hidden px-4 py-10">
+      <BrandBackdrop />
       <div className="absolute right-4 top-4"><ThemeToggle /></div>
-      <div className="w-full max-w-5xl">
+      <div className="relative z-10 w-full max-w-5xl">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <section aria-labelledby="hero">
             <Logo size={60} />
@@ -29,7 +31,7 @@ export default function Login() {
             <p className="mt-2 text-slate-300">Explore with sample data. No account needed, nothing is stored, and bot responses are simulated.</p>
             <button type="button" onClick={enter} className="btn-primary mt-6 w-full py-3 text-lg" autoFocus>Enter demo <ArrowRight size={19} aria-hidden="true" /></button>
             <p className="mt-4 text-sm text-slate-300">Opening the <strong className="text-white">{view === 'owner' ? 'Owner (multi-tenant)' : 'Customer'}</strong> view. Switch any time from the footer.</p>
-            <p className="mt-6 border-t border-white/10 pt-4 text-sm text-slate-300">Polforge Virtual SOC {APP_VERSION} · © Polforge LLC · Demo environment</p>
+            <p className="mt-6 border-t border-white/10 pt-4 text-sm text-slate-300">PolForge Virtual SOC {APP_VERSION} · © PolForge LLC · Demo environment</p>
           </section>
         </div>
       </div>

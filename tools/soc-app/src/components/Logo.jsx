@@ -1,30 +1,51 @@
 import { useId } from 'react'
+import { useTheme } from '../lib/theme.jsx'
 
-// Original mark: a pointy-top hexagon (shield) with a geometric "P" cut out of it and a small "eye" dot in the bowl.
-// A solid shape with a single counter, so it stays legible at 16px. The same path is used for favicon.svg.
-export const MARK_PATH = 'M32 3 57 17.5v29L32 61 7 46.5v-29L32 3Z M22 16H35A11 11 0 0 1 35 38H29V48H22Z M34.5 23.2a3.8 3.8 0 1 1 0 7.6 3.8 3.8 0 0 1 0-7.6Z'
+// ============================================================================
+// BRAND MARK (Variant 5): asymmetric hexagonal shield, flowing neural pathways,
+// offset amber forge spark. No letter.
+// To swap in Mark's original artwork later, replace the four *_MARK strings
+// below with the inner markup of his SVG (keep the viewBox in MARK_VIEWBOX in
+// sync), or replace the files in tools/soc-app/brand/ and re-run the export.
+// Master SVGs: tools/soc-app/brand/.
+// ============================================================================
+export const MARK_VIEWBOX = '-2 -4 106 106'
+const MARK_DARK = "<defs><linearGradient id=\"edge\" x1=\"13\" y1=\"10\" x2=\"86\" y2=\"90\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#67e8f9\"/><stop offset=\"1\" stop-color=\"#0891b2\"/></linearGradient><linearGradient id=\"fill\" x1=\"30\" y1=\"10\" x2=\"66\" y2=\"90\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#1b2a5c\"/><stop offset=\".55\" stop-color=\"#101a3d\"/><stop offset=\"1\" stop-color=\"#070c1d\"/></linearGradient><linearGradient id=\"sheen\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffffff\" stop-opacity=\".10\"/><stop offset=\"1\" stop-color=\"#ffffff\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"path\" x1=\"16\" y1=\"80\" x2=\"82\" y2=\"18\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#22d3ee\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient><radialGradient id=\"glow\"><stop stop-color=\"#ffb547\" stop-opacity=\".8\"/><stop offset=\".4\" stop-color=\"#ffb547\" stop-opacity=\".3\"/><stop offset=\"1\" stop-color=\"#ffb547\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"spark\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#ffffff\"/><stop offset=\".5\" stop-color=\"#fff1cf\"/><stop offset=\"1\" stop-color=\"#ffb547\"/></linearGradient><clipPath id=\"clip\"><path d=\"M30 10 H72 L86 24 L84 60 L52 90 L24 70 L13 43 L18 22 Z\"/></clipPath></defs><path d=\"M30 10 H72 L86 24 L84 60 L52 90 L24 70 L13 43 L18 22 Z\" fill=\"url(#fill)\" stroke=\"url(#edge)\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><path d=\"M0 0 H100 V46 H0 Z\" fill=\"url(#sheen)\" clip-path=\"url(#clip)\"/><g fill=\"none\" stroke=\"url(#path)\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M21 63 C32 64 36 52 46 48 C56 44 60 34 70 29 C74 27 76 25 78 22\"/><path d=\"M27 34 C35 35 40 43 46 48\"/><path d=\"M29 77 C39 76 43 67 52 64 C61 61 66 55 74 50\"/><path d=\"M44 21 C46 27 52 28 56 33\"/></g><g fill=\"#cffafe\"><circle cx=\"21\" cy=\"63\" r=\"3.4\"/><circle cx=\"27\" cy=\"34\" r=\"3.1\"/><circle cx=\"29\" cy=\"77\" r=\"3.1\"/><circle cx=\"44\" cy=\"21\" r=\"2.7\"/><circle cx=\"46\" cy=\"48\" r=\"3.7\"/><circle cx=\"52\" cy=\"64\" r=\"2.9\"/><circle cx=\"56\" cy=\"33\" r=\"2.6\"/><circle cx=\"74\" cy=\"50\" r=\"2.9\"/></g><circle cx=\"80\" cy=\"20\" r=\"21\" fill=\"url(#glow)\"/><path d=\"M80.00 3.50 L83.25 16.75 L96.50 20.00 L83.25 23.25 L80.00 36.50 L76.75 23.25 L63.50 20.00 L76.75 16.75 Z\" fill=\"url(#spark)\"/><path d=\"M64.00 9.70 L64.78 12.72 L67.80 13.50 L64.78 14.28 L64.00 17.30 L63.22 14.28 L60.20 13.50 L63.22 12.72 Z\" fill=\"#ffd58a\" opacity=\".95\"/>"
+const MARK_LIGHT = "<defs><linearGradient id=\"edge\" x1=\"13\" y1=\"10\" x2=\"86\" y2=\"90\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#0e7490\"/><stop offset=\"1\" stop-color=\"#155e75\"/></linearGradient><linearGradient id=\"fill\" x1=\"30\" y1=\"10\" x2=\"66\" y2=\"90\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#1b2a5c\"/><stop offset=\".55\" stop-color=\"#101a3d\"/><stop offset=\"1\" stop-color=\"#070c1d\"/></linearGradient><linearGradient id=\"sheen\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffffff\" stop-opacity=\".10\"/><stop offset=\"1\" stop-color=\"#ffffff\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"path\" x1=\"16\" y1=\"80\" x2=\"82\" y2=\"18\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#22d3ee\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient><radialGradient id=\"glow\"><stop stop-color=\"#ffb547\" stop-opacity=\".8\"/><stop offset=\".4\" stop-color=\"#ffb547\" stop-opacity=\".3\"/><stop offset=\"1\" stop-color=\"#ffb547\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"spark\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#ffffff\"/><stop offset=\".5\" stop-color=\"#fff1cf\"/><stop offset=\"1\" stop-color=\"#ffb547\"/></linearGradient><clipPath id=\"clip\"><path d=\"M30 10 H72 L86 24 L84 60 L52 90 L24 70 L13 43 L18 22 Z\"/></clipPath></defs><path d=\"M30 10 H72 L86 24 L84 60 L52 90 L24 70 L13 43 L18 22 Z\" fill=\"url(#fill)\" stroke=\"url(#edge)\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><path d=\"M0 0 H100 V46 H0 Z\" fill=\"url(#sheen)\" clip-path=\"url(#clip)\"/><g fill=\"none\" stroke=\"url(#path)\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M21 63 C32 64 36 52 46 48 C56 44 60 34 70 29 C74 27 76 25 78 22\"/><path d=\"M27 34 C35 35 40 43 46 48\"/><path d=\"M29 77 C39 76 43 67 52 64 C61 61 66 55 74 50\"/><path d=\"M44 21 C46 27 52 28 56 33\"/></g><g fill=\"#cffafe\"><circle cx=\"21\" cy=\"63\" r=\"3.4\"/><circle cx=\"27\" cy=\"34\" r=\"3.1\"/><circle cx=\"29\" cy=\"77\" r=\"3.1\"/><circle cx=\"44\" cy=\"21\" r=\"2.7\"/><circle cx=\"46\" cy=\"48\" r=\"3.7\"/><circle cx=\"52\" cy=\"64\" r=\"2.9\"/><circle cx=\"56\" cy=\"33\" r=\"2.6\"/><circle cx=\"74\" cy=\"50\" r=\"2.9\"/></g><circle cx=\"80\" cy=\"20\" r=\"21\" fill=\"url(#glow)\"/><path d=\"M80.00 3.50 L83.25 16.75 L96.50 20.00 L83.25 23.25 L80.00 36.50 L76.75 23.25 L63.50 20.00 L76.75 16.75 Z\" fill=\"url(#spark)\" stroke=\"#9a4a06\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M64.00 9.70 L64.78 12.72 L67.80 13.50 L64.78 14.28 L64.00 17.30 L63.22 14.28 L60.20 13.50 L63.22 12.72 Z\" fill=\"#ffd58a\" opacity=\".95\"/>"
+const SMALL_DARK = "<defs><linearGradient id=\"edge\" x1=\"13\" y1=\"10\" x2=\"86\" y2=\"90\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#67e8f9\"/><stop offset=\"1\" stop-color=\"#0891b2\"/></linearGradient><linearGradient id=\"fill\" x1=\"30\" y1=\"10\" x2=\"66\" y2=\"90\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#1b2a5c\"/><stop offset=\".55\" stop-color=\"#101a3d\"/><stop offset=\"1\" stop-color=\"#070c1d\"/></linearGradient><linearGradient id=\"sheen\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffffff\" stop-opacity=\".10\"/><stop offset=\"1\" stop-color=\"#ffffff\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"path\" x1=\"16\" y1=\"80\" x2=\"82\" y2=\"18\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#22d3ee\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient><radialGradient id=\"glow\"><stop stop-color=\"#ffb547\" stop-opacity=\".8\"/><stop offset=\".4\" stop-color=\"#ffb547\" stop-opacity=\".3\"/><stop offset=\"1\" stop-color=\"#ffb547\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"spark\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#ffffff\"/><stop offset=\".5\" stop-color=\"#fff1cf\"/><stop offset=\"1\" stop-color=\"#ffb547\"/></linearGradient><clipPath id=\"clip\"><path d=\"M30 10 H72 L86 24 L84 60 L52 90 L24 70 L13 43 L18 22 Z\"/></clipPath></defs><path d=\"M30 10 H72 L86 24 L84 60 L52 90 L24 70 L13 43 L18 22 Z\" fill=\"url(#fill)\" stroke=\"url(#edge)\" stroke-width=\"4.6\" stroke-linejoin=\"round\"/><g fill=\"none\" stroke=\"url(#path)\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M24 64 C36 62 42 50 54 46 C63 43 68 36 75 28\"/><path d=\"M30 78 C40 75 46 68 56 65\"/></g><g fill=\"#cffafe\"><circle cx=\"24\" cy=\"64\" r=\"5\"/><circle cx=\"30\" cy=\"78\" r=\"5\"/></g><circle cx=\"80\" cy=\"20\" r=\"23\" fill=\"url(#glow)\"/><path d=\"M80.00 1.50 L83.96 16.04 L98.50 20.00 L83.96 23.96 L80.00 38.50 L76.04 23.96 L61.50 20.00 L76.04 16.04 Z\" fill=\"url(#spark)\"/>"
+const SMALL_LIGHT = "<defs><linearGradient id=\"edge\" x1=\"13\" y1=\"10\" x2=\"86\" y2=\"90\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#0e7490\"/><stop offset=\"1\" stop-color=\"#155e75\"/></linearGradient><linearGradient id=\"fill\" x1=\"30\" y1=\"10\" x2=\"66\" y2=\"90\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#1b2a5c\"/><stop offset=\".55\" stop-color=\"#101a3d\"/><stop offset=\"1\" stop-color=\"#070c1d\"/></linearGradient><linearGradient id=\"sheen\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffffff\" stop-opacity=\".10\"/><stop offset=\"1\" stop-color=\"#ffffff\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"path\" x1=\"16\" y1=\"80\" x2=\"82\" y2=\"18\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#22d3ee\"/><stop offset=\"1\" stop-color=\"#38bdf8\"/></linearGradient><radialGradient id=\"glow\"><stop stop-color=\"#ffb547\" stop-opacity=\".8\"/><stop offset=\".4\" stop-color=\"#ffb547\" stop-opacity=\".3\"/><stop offset=\"1\" stop-color=\"#ffb547\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"spark\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#ffffff\"/><stop offset=\".5\" stop-color=\"#fff1cf\"/><stop offset=\"1\" stop-color=\"#ffb547\"/></linearGradient><clipPath id=\"clip\"><path d=\"M30 10 H72 L86 24 L84 60 L52 90 L24 70 L13 43 L18 22 Z\"/></clipPath></defs><path d=\"M30 10 H72 L86 24 L84 60 L52 90 L24 70 L13 43 L18 22 Z\" fill=\"url(#fill)\" stroke=\"url(#edge)\" stroke-width=\"4.6\" stroke-linejoin=\"round\"/><g fill=\"none\" stroke=\"url(#path)\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M24 64 C36 62 42 50 54 46 C63 43 68 36 75 28\"/><path d=\"M30 78 C40 75 46 68 56 65\"/></g><g fill=\"#cffafe\"><circle cx=\"24\" cy=\"64\" r=\"5\"/><circle cx=\"30\" cy=\"78\" r=\"5\"/></g><circle cx=\"80\" cy=\"20\" r=\"23\" fill=\"url(#glow)\"/><path d=\"M80.00 1.50 L83.96 16.04 L98.50 20.00 L83.96 23.96 L80.00 38.50 L76.04 23.96 L61.50 20.00 L76.04 16.04 Z\" fill=\"url(#spark)\" stroke=\"#9a4a06\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>"
 
-export function LogoMark({ size = 36, title }) {
-  const gid = 'pf-' + useId().replace(/[^a-zA-Z0-9]/g, '')
+function scopeIds(markup, uid) {
+  return markup.replace(/id="([a-z]+)"/g, (m, n) => 'id="' + n + uid + '"').replace(/url\(#([a-z]+)\)/g, (m, n) => 'url(#' + n + uid + ')')
+}
+
+// size: rendered px. simplified: use the small-size artwork (favicon style). By default it is used at 24px and below.
+export function LogoMark({ size = 36, title, simplified }) {
+  const { isDark } = useTheme()
+  const uid = 'm' + useId().replace(/[^a-zA-Z0-9]/g, '')
+  const small = simplified === undefined ? size <= 24 : simplified
+  const art = small ? (isDark ? SMALL_DARK : SMALL_LIGHT) : (isDark ? MARK_DARK : MARK_LIGHT)
   return (
-    <svg width={size} height={size} viewBox="0 0 64 64" role={title ? 'img' : undefined} aria-hidden={title ? undefined : true} aria-label={title} className="shrink-0">
-      <defs>
-        <linearGradient id={gid} x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#22d3ee" /><stop offset="1" stopColor="#0e7490" />
-        </linearGradient>
-      </defs>
-      <path fill={'url(#' + gid + ')'} fillRule="evenodd" d={MARK_PATH} />
-    </svg>
+    <svg width={size} height={size} viewBox={MARK_VIEWBOX} role={title ? 'img' : undefined} aria-hidden={title ? undefined : true} aria-label={title} className="shrink-0 overflow-visible" dangerouslySetInnerHTML={{ __html: scopeIds(art, uid) }} />
   )
 }
 
-// Lockup: mark + "Polforge" wordmark with a small spaced "VIRTUAL SOC" line. Text colours come from the theme.
+// Decorative oversized mark for backgrounds. Purely visual: hidden from assistive tech, ignores pointer events.
+export function BrandBackdrop({ className = '' }) {
+  return (
+    <div aria-hidden="true" className={'brand-backdrop pointer-events-none absolute inset-0 -z-10 overflow-hidden ' + className}>
+      <LogoMark size={760} simplified={false} />
+    </div>
+  )
+}
+
+// Lockup: mark + "PolForge" wordmark with a small spaced "VIRTUAL SOC" line. Text colours come from the theme.
 export function Logo({ size = 36, tagline = false, className = '' }) {
   return (
     <span className={'flex items-center gap-2.5 ' + className}>
-      <LogoMark size={size} />
+      <LogoMark size={size} simplified={false} />
       <span className="leading-none">
-        <span className="block text-xl font-bold tracking-tight text-white" style={{ fontSize: size * 0.58 }}>Polforge</span>
+        <span className="block text-xl font-bold tracking-tight text-white" style={{ fontSize: size * 0.58 }}>PolForge</span>
         <span className="mt-1 block text-[11px] font-semibold uppercase tracking-[0.22em] text-cyan-300">Virtual SOC</span>
         {tagline && <span className="mt-2 block text-sm font-normal normal-case tracking-normal text-slate-300">Your Virtual SOC Team, Powered by AI</span>}
       </span>

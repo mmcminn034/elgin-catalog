@@ -1,4 +1,4 @@
-// Illustrative example figures, US 2026 market estimates, not a quote. Supplied by Polforge LLC.
+// Illustrative example figures, US 2026 market estimates, not a quote. Supplied by PolForge LLC.
 // Fully loaded = base x 1.3, rounded to the nearest $5k.
 export const ILLUSTRATIVE = 'Illustrative example figures, US 2026 market estimates, not a quote'
 export const LOAD = 1.3

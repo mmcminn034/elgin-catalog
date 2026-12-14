@@ -6,6 +6,8 @@
 }
 
 html { font-size: 100%; color-scheme: dark; --focus: #22d3ee; --glow1: rgba(6, 182, 212, 0.13); --glow2: rgba(34, 211, 238, 0.07); --page: #020617; --code-bg: rgba(0, 0, 0, 0.4); --dot: #67e8f9; }
+html { font-family: var(--font-sans); }
+button, input, select, textarea { font-family: inherit; }
 body { @apply bg-slate-950 text-slate-100 font-sans antialiased; font-size: 1rem; line-height: 1.55; }
 body::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
@@ -132,3 +134,11 @@ html.light .code-block { border: 1px solid rgba(15, 23, 42, 0.12); }
 @keyframes feed-new { 0% { background: color-mix(in srgb, var(--color-cyan-400) 22%, transparent) } 100% { background: transparent } }
 .feed-new { animation: feed-new 3.5s ease-out 1; }
 .feed-row:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+/* Decorative brand mark behind the sign-in / landing content and the Value & Plans hero */
+.brand-backdrop { z-index: 0; display: grid; place-items: center; }
+.brand-backdrop svg { width: min(120vw, 760px); height: auto; opacity: .06; }
+html.light .brand-backdrop svg { opacity: .05; }
+.brand-backdrop-soft svg { opacity: .05; }
+html.light .brand-backdrop-soft svg { opacity: .04; }
+@media (max-width: 640px) { .brand-backdrop svg { width: 135vw; } }

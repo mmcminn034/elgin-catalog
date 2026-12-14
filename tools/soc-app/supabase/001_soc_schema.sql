@@ -1,4 +1,4 @@
--- Polforge Virtual SOC demo: multi-tenant schema (001) 
+-- PolForge Virtual SOC demo: multi-tenant schema (001) 
 -- Lives in the existing project as soc_-prefixed tables in schema public (exposing a new schema would
 -- have meant changing the project's API settings). Additive only; undo with 001_soc_schema_down.sql.
 -- Every table has RLS on, no anon access, and an authenticated user only sees/writes rows of tenants they belong to.

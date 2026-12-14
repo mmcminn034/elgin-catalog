@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Users, Building2, Bot, ArrowRight } from 'lucide-react'
 import ContactButton from './Contact.jsx'
+import { BrandBackdrop } from './Logo.jsx'
 import VeteranBadge from './VeteranBadge.jsx'
 import { ROLES, TOTAL_BASE, TOTAL_LOADED, MSSP, ILLUSTRATIVE, k, usd, range, money } from '../data/costs.js'
 
@@ -11,7 +12,9 @@ export function IllustrativeLabel({ className = '' }) {
 
 export function MarketingHero() {
   return (
-    <section aria-labelledby="mkt-hero" className="glass relative mb-6 overflow-hidden bg-gradient-to-br from-cyan-500/15 via-transparent to-violet-500/10 p-6 sm:p-8 lg:p-10">
+    <section aria-labelledby="mkt-hero" className="glass relative isolate mb-6 overflow-hidden bg-gradient-to-br from-cyan-500/15 via-transparent to-violet-500/10 p-6 sm:p-8 lg:p-10">
+      <BrandBackdrop className="brand-backdrop-soft" />
+      <div className="relative z-10">
       <div className="flex flex-wrap items-center gap-3"><VeteranBadge size="lg" /></div>
       <h1 id="mkt-hero" className="mt-4 max-w-4xl text-3xl font-semibold tracking-tight text-white sm:text-4xl lg:text-5xl">Enterprise-grade SOC coverage without enterprise SOC pricing</h1>
       <p className="mt-4 max-w-3xl text-lg text-slate-200">Specialist AI agents for every SOC role, for less than a traditional MSSP or a single senior hire.</p>
@@ -21,7 +24,8 @@ export function MarketingHero() {
         <ContactButton size="lg" />
         <button type="button" className="btn-ghost" onClick={() => { const el = document.getElementById('cost-compare'); if (el) { el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); el.setAttribute('tabindex', '-1'); el.focus({ preventScroll: true }) } }}>Compare costs</button>
       </div>
-      <p className="mt-4 text-sm text-slate-300">Pricing: Contact Polforge LLC for pricing. Cost figures below are illustrative examples.</p>
+      <p className="mt-4 text-sm text-slate-300">Pricing: Contact PolForge LLC for pricing. Cost figures below are illustrative examples.</p>
+    </div>
     </section>
   )
 }
@@ -89,8 +93,8 @@ export function CostComparison() {
         <Bar label="Traditional MSSP for SMBs" icon={Building2} width={msspWidth} text={'Typically ' + money(MSSP.month) + '+/month, about ' + money(MSSP.year) + '+/year'} tone="bg-amber-500/70 text-slate-950" />
         <li>
           <div className="mb-1.5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-            <span className="flex items-center gap-2 font-semibold text-white"><Bot size={18} aria-hidden="true" className="text-cyan-300" />Polforge Virtual SOC</span>
-            <span className="text-slate-200">Contact Polforge LLC for pricing</span>
+            <span className="flex items-center gap-2 font-semibold text-white"><Bot size={18} aria-hidden="true" className="text-cyan-300" />PolForge Virtual SOC</span>
+            <span className="text-slate-200">Contact PolForge LLC for pricing</span>
           </div>
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-cyan-400/50 bg-gradient-to-r from-cyan-400/25 to-cyan-400/5 p-3">
             <span className="font-semibold text-cyan-100">Full virtual SOC team at a fraction of the cost</span>
@@ -98,7 +102,7 @@ export function CostComparison() {
           </div>
         </li>
       </ul>
-      <p className="mt-3 text-sm text-slate-300">Bars compare the midpoints of the annual ranges for the human team and a traditional MSSP. Polforge pricing is not shown as a number; <span className="whitespace-nowrap">Contact Polforge LLC for pricing</span>. Traditional MSSP pricing for SMBs is typically $2,000–$7,000+/month depending on size. {ILLUSTRATIVE}.</p>
+      <p className="mt-3 text-sm text-slate-300">Bars compare the midpoints of the annual ranges for the human team and a traditional MSSP. PolForge pricing is not shown as a number; <span className="whitespace-nowrap">Contact PolForge LLC for pricing</span>. Traditional MSSP pricing for SMBs is typically $2,000–$7,000+/month depending on size. {ILLUSTRATIVE}.</p>
     </section>
   )
 }
@@ -116,7 +120,7 @@ export function TeamBuilder() {
         <h2 id="build" className="text-xl font-semibold text-white">Build your team</h2>
         <IllustrativeLabel />
       </div>
-      <p className="mt-2 max-w-3xl text-slate-300">Choose the specialist roles you would otherwise hire. The total uses the midpoint of each role’s fully loaded range. Polforge covers these roles with specialist AI agents, and your people approve every action.</p>
+      <p className="mt-2 max-w-3xl text-slate-300">Choose the specialist roles you would otherwise hire. The total uses the midpoint of each role’s fully loaded range. PolForge covers these roles with specialist AI agents, and your people approve every action.</p>
       <fieldset className="mt-4">
         <legend className="label mb-2">Roles to include</legend>
         <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
@@ -141,9 +145,9 @@ export function TeamBuilder() {
           {picked.length > 0 && <p className="mt-1 text-sm text-slate-300">Range: {k(lo)}–{k(hi)}+ per year, fully loaded</p>}
         </div>
         <div className="flex flex-col justify-center rounded-xl border border-white/10 bg-white/[0.03] p-5">
-          <p className="font-semibold text-white">Polforge Virtual SOC</p>
+          <p className="font-semibold text-white">PolForge Virtual SOC</p>
           <p className="mt-1 text-slate-300">Specialist AI agents for the roles you selected, at a fraction of the cost of hiring.</p>
-          <p className="mt-1 font-medium text-cyan-100">Contact Polforge LLC for pricing</p>
+          <p className="mt-1 font-medium text-cyan-100">Contact PolForge LLC for pricing</p>
           <ContactButton size="sm" className="mt-3 self-start" />
         </div>
       </div>

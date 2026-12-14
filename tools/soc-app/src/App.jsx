@@ -18,7 +18,7 @@ const Coverage = lazy(() => import('./pages/Coverage.jsx'))
 const Value = lazy(() => import('./pages/Value.jsx'))
 
 const TITLES = { '/overview': 'Overview', '/alerts': 'Alerts', '/bots': 'Bot Team', '/activity': 'Activity', '/coverage': 'ATT&CK Coverage', '/value': 'Value & Plans' }
-const BASE_TITLE = 'Polforge Virtual SOC — Your Virtual SOC Team, Powered by AI'
+const BASE_TITLE = 'PolForge Virtual SOC — Your Virtual SOC Team, Powered by AI'
 function Title() {
   const { pathname } = useLocation()
   useEffect(() => { document.title = (TITLES[pathname] ? TITLES[pathname] + ' · ' : '') + BASE_TITLE }, [pathname])

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 import { Activity, Bot, Grid3x3, LayoutDashboard, LogOut, Menu, Siren, TrendingUp, X, Lock, Building2 } from 'lucide-react'
-import { Logo, LogoMark } from './Logo.jsx'
+import { Logo } from './Logo.jsx'
 import TenantSwitcher, { TenantBadge, PlanBadge } from './TenantSwitcher.jsx'
 import ThemeToggle from './ThemeToggle.jsx'
 import ContactButton from './Contact.jsx'
@@ -37,7 +37,7 @@ function Sidebar({ onNavigate }) {
       <div className="mt-auto space-y-3">
         <div className="rounded-xl border border-cyan-400/25 bg-cyan-400/5 p-3">
           <p className="font-semibold text-white">Ready to see it on your data?</p>
-          <p className="mt-1 text-sm text-slate-300">Talk to Polforge about a walkthrough.</p>
+          <p className="mt-1 text-sm text-slate-300">Talk to PolForge about a walkthrough.</p>
           <ContactButton className="mt-3 w-full" onClick={onNavigate} />
         </div>
         <div className="rounded-xl border border-white/10 bg-white/[0.03] p-3 text-sm text-slate-300">
@@ -146,7 +146,7 @@ export default function Layout({ children }) {
           {children}
           <footer className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-5 text-sm text-slate-300 md:flex-row md:items-center md:justify-between">
             <div>
-              <p>Polforge Virtual SOC <span className="mono">{APP_VERSION}</span> · © Polforge LLC</p>
+              <p>PolForge Virtual SOC <span>{APP_VERSION}</span> · © PolForge LLC</p>
               <p>Demo with sample data. Bot responses in this demo are simulated. AI agents provide recommendations. Human approval is required for all actions.</p>
               <VeteranBadge className="mt-2" />
             </div>

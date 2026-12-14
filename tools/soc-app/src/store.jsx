@@ -93,6 +93,6 @@ export function StoreProvider({ children }) {
       chatBot, setChatBot, chats, pushChat, addActivity, live, setLive, botById }
   }, [data, view, tenantId, signedIn, toasts, selected, chatBot, chats, live])
 
-  if (!value) return <div className="mx-auto grid min-h-screen max-w-5xl content-center gap-4 p-6" role="status" aria-label="Loading Polforge Virtual SOC"><Skeleton className="h-10 w-64" /><Skeleton className="h-28" /><Skeleton className="h-64" /></div>
+  if (!value) return <div className="mx-auto grid min-h-screen max-w-5xl content-center gap-4 p-6" role="status" aria-label="Loading PolForge Virtual SOC"><Skeleton className="h-10 w-64" /><Skeleton className="h-28" /><Skeleton className="h-64" /></div>
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
 }

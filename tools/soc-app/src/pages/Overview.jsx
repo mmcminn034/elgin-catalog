@@ -16,7 +16,7 @@ import { OverviewValueStrip } from '../components/Marketing.jsx'
 function ValueStrip() {
   const items = [[Bot, '6 AI agents'], [Clock, '24/7 triage'], [UserCheck, 'Human-approved actions']]
   return (
-    <ul aria-label="What Polforge Virtual SOC delivers" className="mb-6 flex flex-wrap gap-2 sm:gap-3">
+    <ul aria-label="What PolForge Virtual SOC delivers" className="mb-6 flex flex-wrap gap-2 sm:gap-3">
       {items.map(([I, t]) => <li key={t} className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-1.5 font-medium text-cyan-100"><I size={17} aria-hidden="true" />{t}</li>)}
     </ul>
   )

@@ -50,7 +50,7 @@ export const INTENTS = {
   approvals: { owner: 'analyst', kw: /approv|pending|waiting/i, run: ({ alerts }) => {
     const p = open(alerts).filter((a) => a.status !== 'Contained').slice(0, 4)
     return R({ text: p.length + ' actions are waiting for a human decision:\n' + p.map((a) => '• ' + a.id + ': ' + a.recs[0].text + ' (' + a.recs[0].confidence + '% confidence)').join('\n') + '\nOpen an alert to approve or reject each action.',
-      confidence: 93, why: ['Polforge never changes your environment without approval'], followups: ['Triage the critical alert'] })
+      confidence: 93, why: ['PolForge never changes your environment without approval'], followups: ['Triage the critical alert'] })
   } },
 
   hunt_spray: { owner: 'hunter', kw: /spray|brute|password/i, run: ({ t, alerts }) => {

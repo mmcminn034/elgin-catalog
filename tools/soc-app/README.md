@@ -1,11 +1,12 @@
-# Polforge Virtual SOC (soc-v2.1.0)
+# PolForge Virtual SOC (soc-v2.3.0)
 
-"Your Virtual SOC Team, Powered by AI". An interactive demo of Polforge LLC's virtual SOC, built on sample data and simulated agent responses. Served at https://unearthedfinds.com/soc/.
+"Your Virtual SOC Team, Powered by AI". An interactive demo of PolForge LLC's virtual SOC, built on sample data and simulated agent responses. Served at https://unearthedfinds.com/soc/.
 AI agents provide recommendations. Human approval is required for all actions.
 
 ## Layout
 - `src/`: application source (React pages, components, sample data, themes).
 - `public/`: favicon and logo files copied as-is into the build.
+- `brand/`: master logo files for the Variant 5 mark (asymmetric hexagonal shield, flowing neural pathways, offset forge spark): `mark-dark.svg`, `mark-light.svg`, simplified `mark-small-*.svg`, `favicon.svg`, lockups with outlined "PolForge" / "VIRTUAL SOC" text, and 512px PNG renders. In `public/`: `favicon.ico` (16/32/48), `apple-touch-icon.png` (180px) and `icon-512.png`. To swap in a different mark, replace these files and the four artwork strings in `src/components/Logo.jsx` (the single component that draws the mark in the app).
 - `supabase/`: the multi-tenant schema for the `soc_` tables (`001_soc_schema.sql`, its down script, and an RLS isolation test). These files are not served from the site.
 - `dist/`: build output (generated, not committed).
 
@@ -30,10 +31,10 @@ The main site's service worker (`/sw.js`) ignores everything under `/soc/`.
 Light and dark themes. The header toggle saves the choice in localStorage (`polforge.theme`); with no saved choice the browser's color-scheme preference is used, then dark. An inline script in `index.html` applies the class before the app loads to avoid a flash.
 
 ## Contact link
-`src/config.js` has `CONTACT_URL`. Leave it empty to show the in-app "Request a demo" panel (collects nothing). Set it to a real `mailto:` or `https:` address to turn every "Contact Polforge" button into a link.
+`src/config.js` has `CONTACT_URL`. Leave it empty to show the in-app "Request a demo" panel (collects nothing). Set it to a real `mailto:` or `https:` address to turn every "Contact PolForge" button into a link.
 
 ## Data layer
 `src/config.js` has `DEMO_MODE = true` (sample data in `src/data/`). With `DEMO_MODE = false`, `src/data/api.js` reads the `soc_` tables through supabase-js (loaded lazily) using only the public project URL and publishable key. Row-level security limits each user to their own tenants. Never put a service-role key in the front end.
 
 ## Honesty notes
-All alerts, KPIs, value figures and bot answers are sample data or canned, simulated responses. No AI model is called in the demo. Value figures are labeled illustrative. Plans show no prices ("Contact Polforge LLC for pricing").
+All alerts, KPIs, value figures and bot answers are sample data or canned, simulated responses. No AI model is called in the demo. Value figures are labeled illustrative. Plans show no prices ("Contact PolForge LLC for pricing").

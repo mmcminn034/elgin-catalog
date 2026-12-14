@@ -111,10 +111,10 @@ export function CtaBand({ id, className = '' }) {
   return (
     <section aria-labelledby={id} className={'glass flex flex-col items-start gap-4 bg-gradient-to-r from-cyan-500/15 to-transparent p-6 md:flex-row md:items-center ' + className}>
       <div className="flex-1">
-        <h2 id={id} className="text-xl font-semibold text-white">See Polforge Virtual SOC on your environment</h2>
-        <p className="mt-1 text-slate-200">Contact Polforge LLC for a walkthrough and pricing. This demo uses sample data only.</p>
+        <h2 id={id} className="text-xl font-semibold text-white">See PolForge Virtual SOC on your environment</h2>
+        <p className="mt-1 text-slate-200">Contact PolForge LLC for a walkthrough and pricing. This demo uses sample data only.</p>
       </div>
-      <ContactButton size="lg" label="Contact Polforge" />
+      <ContactButton size="lg" label="Contact PolForge" />
     </section>
   )
 }

@@ -39,7 +39,7 @@ export default function Value() {
   return (
     <>
       <MarketingHero />
-      <ul className="mb-6 grid gap-4 md:grid-cols-3" aria-label="Why teams choose Polforge Virtual SOC">
+      <ul className="mb-6 grid gap-4 md:grid-cols-3" aria-label="Why teams choose PolForge Virtual SOC">
         {[[Clock, 'Always-on triage', 'Agents look at every alert as it arrives and prepare the next step.'], [ShieldCheck, 'Evidence behind every answer', 'Each recommendation shows its confidence, log lines and MITRE ATT&CK mapping.'], [UserCheck, 'People stay in control', 'Containment and changes wait for a human to approve them.']].map(([I, t, d]) => (
           <li key={t} className="glass flex gap-3 p-5"><I size={24} className="mt-0.5 shrink-0 text-cyan-300" aria-hidden="true" /><div><h2 className="font-semibold text-white">{t}</h2><p className="mt-1 text-slate-300">{d}</p></div></li>
         ))}
@@ -105,7 +105,7 @@ export default function Value() {
               <h3 className="text-xl font-semibold text-white">{p.name}</h3>
               <p className="mt-1 text-slate-300">{p.who}</p>
               <ul className="mt-4 flex-1 space-y-2">{p.f.map((f) => <li key={f} className="flex items-start gap-2 text-slate-200"><Check size={17} className="mt-0.5 shrink-0 text-cyan-300" aria-hidden="true" />{f}</li>)}</ul>
-              <p className="mt-5 font-medium text-cyan-100">Contact Polforge LLC for pricing</p>
+              <p className="mt-5 font-medium text-cyan-100">Contact PolForge LLC for pricing</p>
             </li>
           ))}
         </ul>
@@ -115,9 +115,9 @@ export default function Value() {
         <div className="flex-1">
           <VeteranBadge className="mb-3" />
           <h2 id="cta" className="text-2xl font-semibold text-white">Request a demo</h2>
-          <p className="mt-1 text-slate-200">Contact Polforge LLC to see the agents working on your own environment and to discuss pricing. This page collects no personal data.</p>
+          <p className="mt-1 text-slate-200">Contact PolForge LLC to see the agents working on your own environment and to discuss pricing. This page collects no personal data.</p>
         </div>
-        {CONTACT_URL ? <ContactButton size="lg" label="Contact Polforge LLC" /> : <p className="inline-flex items-center gap-2 rounded-xl border border-cyan-400/40 bg-cyan-400/10 px-5 py-3 text-lg font-semibold text-cyan-100"><Mail size={19} aria-hidden="true" />Contact Polforge LLC</p>}
+        {CONTACT_URL ? <ContactButton size="lg" label="Contact PolForge LLC" /> : <p className="inline-flex items-center gap-2 rounded-xl border border-cyan-400/40 bg-cyan-400/10 px-5 py-3 text-lg font-semibold text-cyan-100"><Mail size={19} aria-hidden="true" />Contact PolForge LLC</p>}
       </section>
     </>
   )
