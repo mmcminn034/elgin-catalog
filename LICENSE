@@ -2,20 +2,16 @@ PolForge LLC Proprietary Software License Notice
 
 Copyright © 2026 PolForge LLC. All rights reserved.
 
-[DRAFT for Legal Counsel review. Legal entity name per Mark McMinn: "PolForge LLC". State of formation not yet confirmed.]
-
 1. Ownership. This software, including its source code, object code, build output, prompts, agent definitions, playbooks, detection content, sample data, schemas, designs, documentation and all associated materials (the "Software"), is the proprietary and confidential property of PolForge LLC and its licensors.
 
 2. No license granted. No license, right or permission of any kind, express or implied, by estoppel or otherwise, is granted to any person to use, copy, modify, merge, publish, distribute, sublicense, host, sell, create derivative works of, reverse engineer, decompile or extract the Software, or to use the Software or its outputs to train, fine-tune or evaluate any machine-learning model, except under a separate written agreement signed by an authorized officer of PolForge LLC.
 
-3. Public availability is not a license. The fact that the Software, or any part of it, is accessible on a public website, in a public repository or in a public archive does not grant any license. Viewing a public demo is permitted only as set out in the applicable Terms of Use.
+3. Public availability is not a license. The fact that the Software, or any part of it, is accessible on a public website, in a public repository or in a public archive does not grant any license.
 
 4. Third-party components. The Software includes third-party components that are licensed to PolForge LLC under their own terms. Those components remain the property of their owners and are identified in THIRD_PARTY_NOTICES.txt. Nothing in this notice limits any right you have under those third-party licenses.
 
 5. Trademarks. "PolForge", "PolForge Virtual SOC" and related names and logos are trademarks of PolForge LLC. No right to use them is granted.
 
-6. Earlier versions. [LEGAL TO CONFIRM wording: PolForge LLC does not grant any license to the current Software under this notice. Rights that recipients may already hold in copies of earlier versions that were published with a different notice are not affected by this notice, and PolForge LLC reserves all other rights and remedies.]
+6. Earlier versions. PolForge LLC does not grant any license to the current Software under this notice. Rights that recipients may already hold in copies of earlier versions that were published with a different notice are not affected by this notice, and PolForge LLC reserves all other rights and remedies.
 
 7. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL POLFORGE LLC BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
-
-Licensing and permissions inquiries: [contact address to be supplied by PolForge LLC].
