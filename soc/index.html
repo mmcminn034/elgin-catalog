@@ -1,32 +1,31 @@
 <!doctype html>
-<html lang="en" class="dark" style="color-scheme: dark">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" href="/soc/favicon.ico" sizes="16x16 32x32 48x48" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/soc/favicon-32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/soc/favicon-16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/soc/apple-touch-icon.png" />
-    <meta property="og:image" content="https://unearthedfinds.com/soc/icon-512.png" />
-    <meta property="og:title" content="PolForge Virtual SOC" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0f1115" />
-    <script>
-      // Set the theme class before React loads (no flash of the wrong theme). Saved choice > system preference > dark.
-      (function () {
-        var t = null;
-        try { t = localStorage.getItem('polforge.theme'); } catch (e) {}
-        if (t !== 'light' && t !== 'dark') t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-        var r = document.documentElement; r.classList.remove('dark', 'light'); r.classList.add(t); r.style.colorScheme = t;
-        var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', t === 'light' ? '#f7f7f5' : '#0f1115');
-      })();
-    </script>
-
-    <meta name="description" content="PolForge Virtual SOC — Your Virtual SOC Team, Powered by AI. Interactive demo with simulated data." />
-    <title>PolForge Virtual SOC — Your Virtual SOC Team, Powered by AI</title>
-    <script type="module" crossorigin src="/soc/assets/index-BK9iQp2o.js"></script>
-    <link rel="stylesheet" crossorigin href="/soc/assets/index-CcoKF4OD.css">
-  </head>
-  <body class="bg-slate-950">
-    <div id="root"></div>
-  </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PolForge Virtual SOC has moved</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://demo.polforge.com/">
+<!-- Fallback for visitors without JavaScript. The script below fires first and keeps the #hash and ?query, which a meta refresh cannot. -->
+<meta http-equiv="refresh" content="2; url=https://demo.polforge.com/">
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f1115;color:#f1f1ee}
+  main{max-width:32rem;padding:2rem;text-align:center}
+  a{color:#f0a04b;font-weight:600}
+  @media (prefers-color-scheme: light){body{background:#f7f7f5;color:#1a1a18}a{color:#8a4b0f}}
+</style>
+<script>
+  (function () {
+    var target = "https://demo.polforge.com/" + (location.search || "") + (location.hash || "");
+    location.replace(target);
+  })();
+</script>
+</head>
+<body>
+<main>
+  <h1>PolForge Virtual SOC has moved</h1>
+  <p>The demo now lives at <a id="go" href="https://demo.polforge.com/">demo.polforge.com</a>. You are being redirected.</p>
+  <script>document.getElementById("go").href = "https://demo.polforge.com/" + (location.search || "") + (location.hash || "");</script>
+</main>
+</body>
 </html>
