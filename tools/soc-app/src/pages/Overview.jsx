@@ -11,6 +11,7 @@ import { BotIcon } from '../components/BotIcon.jsx'
 import { TenantBadge, PlanBadge } from '../components/TenantSwitcher.jsx'
 import { fmtAge } from '../lib/hooks.js'
 import ActivityList from '../components/ActivityList.jsx'
+import { OverviewValueStrip } from '../components/Marketing.jsx'
 
 function ValueStrip() {
   const items = [[Bot, '6 AI agents'], [Clock, '24/7 triage'], [UserCheck, 'Human-approved actions']]
@@ -51,6 +52,7 @@ function MsspView() {
   return (
     <>
       <PageHeader title="All tenants" subtitle="MSSP view: a cross-tenant summary. Open a tenant to work inside its isolated scope." />
+      <OverviewValueStrip />
       <KpiRow k={all} />
       <Card title="Tenant summary" id="mssp-title" className="mt-6">
         <div className="overflow-x-auto">
@@ -95,6 +97,7 @@ export default function Overview() {
         <span className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-slate-200"><span className="live-dot h-2.5 w-2.5 rounded-full bg-emerald-400" aria-hidden="true" />6 agents on watch · sample data</span>
       </PageHeader>
       <ValueStrip />
+      <OverviewValueStrip />
       <KpiRow k={kpisFor(t)} />
       <div className="mt-6 grid gap-6 xl:grid-cols-3">
         <Card title="Alert trend · last 7 days" id="ov-trend" className="xl:col-span-2"><TrendChart data={trendSeries(t)} /></Card>

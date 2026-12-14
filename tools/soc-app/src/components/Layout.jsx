@@ -10,6 +10,7 @@ import { APP_VERSION } from '../config.js'
 import Toasts from './Toasts.jsx'
 import { useDialog } from '../lib/hooks.js'
 import { botById } from '../data/bots.js'
+import VeteranBadge from './VeteranBadge.jsx'
 
 const NAV = [
   { to: '/overview', label: 'Overview', icon: LayoutDashboard },
@@ -101,14 +102,14 @@ export default function Layout({ children }) {
   const first = useRef(true)
   useEffect(() => {
     if (first.current) { first.current = false; return }
-    const m = document.getElementById('main'); if (m) m.focus({ preventScroll: true }); window.scrollTo(0, 0)
+    const m = document.getElementById('main'); if (m) { m.focus({ preventScroll: true }); m.scrollTo(0, 0) }
   }, [loc.pathname])
   const signOut = () => { try { sessionStorage.removeItem('polforge.demo') } catch (e) { /* ignore */ } setSignedIn(false) }
 
   return (
-    <div className="min-h-screen">
+    <div className="flex h-dvh flex-col overflow-hidden">
       <a href="#main" className="skip-link" onClick={(e) => { e.preventDefault(); document.getElementById('main').focus() }}>Skip to content</a>
-      <header className="sticky top-0 z-40 border-b border-white/10 bg-slate-950/85 backdrop-blur-xl">
+      <header className="z-40 shrink-0 border-b border-white/10 bg-slate-950/85 backdrop-blur-xl">
         <div className="flex items-center gap-2 px-3 py-2.5 sm:gap-3 sm:px-4 lg:px-6">
           <button type="button" className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-slate-100 hover:bg-white/10 lg:hidden" aria-label="Open navigation menu" aria-expanded={menu} aria-controls="mobile-nav" onClick={() => setMenu(true)}><Menu size={22} aria-hidden="true" /></button>
           <div className="hidden sm:block"><Logo size={38} /></div>
@@ -138,15 +139,16 @@ export default function Layout({ children }) {
         )}
       </header>
 
-      <div className="flex">
-        <aside aria-label="Sidebar" className="sticky top-[61px] hidden h-[calc(100vh-61px)] w-64 shrink-0 overflow-y-auto border-r border-white/10 lg:block"><Sidebar /></aside>
+      <div className="flex min-h-0 flex-1">
+        <aside aria-label="Sidebar" className="hidden h-full w-64 shrink-0 overflow-y-auto overscroll-contain border-r border-white/10 lg:block"><Sidebar /></aside>
         {menu && <MobileNav onClose={() => setMenu(false)} />}
-        <main id="main" tabIndex={-1} className="min-w-0 flex-1 px-4 py-6 outline-none lg:px-8" key={loc.pathname}>
+        <main id="main" tabIndex={-1} className="min-w-0 flex-1 overflow-y-auto overscroll-contain px-4 py-6 outline-none lg:px-8" key={loc.pathname}>
           {children}
           <footer className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-5 text-sm text-slate-300 md:flex-row md:items-center md:justify-between">
             <div>
               <p>Polforge Virtual SOC <span className="mono">{APP_VERSION}</span> · © Polforge LLC</p>
               <p>Demo with sample data. Bot responses in this demo are simulated. AI agents provide recommendations. Human approval is required for all actions.</p>
+              <VeteranBadge className="mt-2" />
             </div>
             <ViewToggle />
           </footer>

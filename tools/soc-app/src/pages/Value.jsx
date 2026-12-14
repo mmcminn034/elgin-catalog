@@ -3,8 +3,10 @@ import { useLocation } from 'react-router-dom'
 import { Plug, Radar, Bot, UserCheck, FileText, Check, Mail, Clock, ShieldCheck } from 'lucide-react'
 import ContactButton from '../components/Contact.jsx'
 import { CONTACT_URL } from '../config.js'
+import VeteranBadge from '../components/VeteranBadge.jsx'
 import { useStore } from '../store.jsx'
-import { Card, PageHeader } from '../components/ui.jsx'
+import { Card } from '../components/ui.jsx'
+import { MarketingHero, CostComparison, TeamBuilder } from '../components/Marketing.jsx'
 import { BOTS } from '../data/bots.js'
 import { BotIcon } from '../components/BotIcon.jsx'
 
@@ -36,7 +38,7 @@ export default function Value() {
   const fte = (hours / hoursPerFte).toFixed(1)
   return (
     <>
-      <PageHeader title="Value & plans" subtitle="A team of specialist AI agents that triage, hunt and report around the clock, while your people approve every action." />
+      <MarketingHero />
       <ul className="mb-6 grid gap-4 md:grid-cols-3" aria-label="Why teams choose Polforge Virtual SOC">
         {[[Clock, 'Always-on triage', 'Agents look at every alert as it arrives and prepare the next step.'], [ShieldCheck, 'Evidence behind every answer', 'Each recommendation shows its confidence, log lines and MITRE ATT&CK mapping.'], [UserCheck, 'People stay in control', 'Containment and changes wait for a human to approve them.']].map(([I, t, d]) => (
           <li key={t} className="glass flex gap-3 p-5"><I size={24} className="mt-0.5 shrink-0 text-cyan-300" aria-hidden="true" /><div><h2 className="font-semibold text-white">{t}</h2><p className="mt-1 text-slate-300">{d}</p></div></li>
@@ -53,6 +55,9 @@ export default function Value() {
           <p className="mt-3 text-sm text-slate-300">Sample data for this demo tenant. These are not real customer results.</p>
         </Card>
       )}
+
+      <CostComparison />
+      <TeamBuilder />
 
       <Card title="Your virtual SOC team" id="val-team" className="mt-6">
         <ul className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
@@ -108,6 +113,7 @@ export default function Value() {
 
       <section aria-labelledby="cta" ref={cta} tabIndex={-1} className="glass mt-6 flex flex-col items-start gap-4 bg-gradient-to-r from-cyan-500/15 to-transparent p-8 outline-none md:flex-row md:items-center">
         <div className="flex-1">
+          <VeteranBadge className="mb-3" />
           <h2 id="cta" className="text-2xl font-semibold text-white">Request a demo</h2>
           <p className="mt-1 text-slate-200">Contact Polforge LLC to see the agents working on your own environment and to discuss pricing. This page collects no personal data.</p>
         </div>

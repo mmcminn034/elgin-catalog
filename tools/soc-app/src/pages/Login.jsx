@@ -3,6 +3,7 @@ import { Logo } from '../components/Logo.jsx'
 import ThemeToggle from '../components/ThemeToggle.jsx'
 import { useStore } from '../store.jsx'
 import { APP_VERSION } from '../config.js'
+import VeteranBadge from '../components/VeteranBadge.jsx'
 
 export default function Login() {
   const { setSignedIn, view } = useStore()
@@ -14,6 +15,7 @@ export default function Login() {
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <section aria-labelledby="hero">
             <Logo size={60} />
+            <div className="mt-5"><VeteranBadge /></div>
             <h1 id="hero" className="mt-6 text-4xl font-semibold tracking-tight text-white sm:text-5xl">Your Virtual SOC Team, <span className="bg-gradient-to-r from-cyan-300 to-cyan-500 bg-clip-text text-transparent">Powered by AI</span></h1>
             <p className="mt-4 text-lg text-slate-300">AI SOC Agents That Work Like Your Best Analysts. Six specialist agents triage, hunt, test and report, and every action waits for a person to approve it.</p>
             <ul className="mt-6 space-y-2 text-slate-200">
