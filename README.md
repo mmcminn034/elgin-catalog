@@ -50,8 +50,8 @@ images/ELG-xxx/       owner photos (EXIF stripped, max 1600px, NN.jpg + NN_thumb
 ## Updating the public catalog
 Edit `data/catalog.json` (or export JSON from the app **without** private location), commit, and push.
 
-## License
-MIT © 2026 PolForge, LLC
+## Legal
+Proprietary. Copyright © 2026 PolForge LLC. All rights reserved. No license is granted; see LICENSE. Third-party components are credited in THIRD_PARTY_NOTICES.txt.
 
 Visitor-location statistics use IP geolocation by [DB-IP](https://db-ip.com) (IP to City Lite, CC BY 4.0); only country and state/region are kept.
 
