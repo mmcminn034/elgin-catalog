@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polforge Virtual SOC — Multi-Tenant Dashboard</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=soc-v1.0.0">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">🛡️</span>
+        <h1>Polforge Virtual SOC</h1>
+      </div>
+      <div class="header-actions">
+        <select id="tenant-select" class="tenant-select" style="display:none;">
+          <option value="">Select Company</option>
+        </select>
+        <div id="user-info"></div>
+        <button id="login-btn" class="btn">Sign In</button>
+        <button id="logout-btn" class="btn btn-secondary" style="display:none;">Sign Out</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="login-view" class="view">
+        <div class="login-card">
+          <h2>Welcome to Polforge Virtual SOC</h2>
+          <p>Multi-tenant AI-powered cybersecurity team dashboard powered by Grok.</p>
+          <div id="login-form">
+            <input type="email" id="email" placeholder="Email" class="input">
+            <input type="password" id="password" placeholder="Password" class="input">
+            <button id="email-login" class="btn btn-primary">Sign in with Email</button>
+            <button id="google-login" class="btn">Sign in with Google</button>
+          </div>
+          <p class="note">Demo mode available after sign-in. Sample data loads automatically.</p>
+        </div>
+      </section>
+
+      <section id="dashboard-view" class="view" style="display:none;">
+        <div class="kpi-row">
+          <div class="kpi-card">
+            <div class="kpi-value" id="open-alerts">12</div>
+            <div class="kpi-label">Open Alerts</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value" id="bots-active">4</div>
+            <div class="kpi-label">Active Bots</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value" id="mttd">14m</div>
+            <div class="kpi-label">Avg MTTD</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value" id="risk-score">Medium</div>
+            <div class="kpi-label">Risk Posture</div>
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <h3>Bot Status</h3>
+            <div id="bot-list" class="bot-list"></div>
+          </div>
+          <div class="card">
+            <h3>Recent Alerts</h3>
+            <table class="alert-table" id="alert-table">
+              <thead>
+                <tr>
+                  <th>Severity</th>
+                  <th>Title</th>
+                  <th>Source</th>
+                  <th>Status</th>
+                  <th>Age</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Activity Feed</h3>
+          <div id="activity-feed" class="activity-feed"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/config.js?v=soc-v1.0.0"></script>
+  <script src="assets/js/supabase.js?v=soc-v1.0.0"></script>
+  <script src="assets/js/auth.js?v=soc-v1.0.0"></script>
+  <script src="assets/js/dashboard.js?v=soc-v1.0.0"></script>
+  <script src="assets/js/app.js?v=soc-v1.0.0"></script>
+</body>
+</html>
