@@ -1,6 +1,6 @@
 // Starter template library. Files live in public/templates and are served statically at /soc/templates/.
-// They are original PolForge LLC starter documents. They name public frameworks (NIST, CISA) but copy no one's template.
-export const TEMPLATE_CATEGORIES = ['Policies', 'Plans', 'Registers & Checklists', 'Communications']
+// They are original PolForge LLC starter documents. They name public frameworks (NIST, CISA) and cite public statutes and rules, but copy no one's template.
+export const TEMPLATE_CATEGORIES = ['Policies', 'Plans', 'Registers & Checklists', 'Communications', 'Regulatory Reporting', 'Financial Services']
 
 export const TEMPLATES = [
   { id: 'irp', file: 'incident-response-plan.md', title: 'Incident Response Plan', category: 'Plans', format: 'Markdown', tags: ['NIST SP 800-61', 'NIST CSF 2.0 RS'], description: 'Roles, the four NIST incident handling phases, severity levels, communications and post-incident review.' },
@@ -15,5 +15,10 @@ export const TEMPLATES = [
   { id: 'data', file: 'data-classification-handling-policy.md', title: 'Data Classification and Handling Policy', category: 'Policies', format: 'Markdown', tags: ['NIST CSF 2.0 ID.AM', 'PR.DS'], description: 'Four classification levels with examples and a handling matrix for storing, sharing and deleting data.' },
   { id: 'comms', file: 'incident-communication-templates.md', title: 'Incident Communication Templates', category: 'Communications', format: 'Markdown', tags: ['NIST SP 800-61', 'CISA'], description: 'Ready-to-edit internal, executive, customer, media and vendor notices plus a pre-send checklist.' },
   { id: 'tabletop', file: 'tabletop-exercise-scenario.md', title: 'Tabletop Exercise Scenario', category: 'Plans', format: 'Markdown', tags: ['NIST SP 800-84', 'CISA'], description: 'A ransomware and data theft scenario with timed injects, discussion prompts and a findings table.' },
+  { id: 'ic3', file: 'ic3-complaint-preparation-worksheet.md', title: 'IC3 Complaint Preparation Worksheet', category: 'Regulatory Reporting', format: 'Markdown', tags: ['FBI IC3', 'BEC / wire recall'], description: 'Gather victim, transaction, subject and incident details before filing at ic3.gov, with evidence and bank recall steps. The complaint itself is filed only at ic3.gov.' },
+  { id: 'statebreach', file: 'state-breach-notification-checklist.md', title: 'State Breach Notification Checklist and Template', category: 'Regulatory Reporting', format: 'Markdown', tags: ['Texas BCC 521.053', 'Multi-state'], description: 'Texas deadlines and Attorney General report, common multi-state rules, a response checklist, a draft consumer notice and an AG fact sheet.' },
+  { id: 'glba', file: 'ftc-safeguards-rule-notification-outline.md', title: 'FTC Safeguards Rule Notification Outline (GLBA)', category: 'Financial Services', format: 'Markdown', tags: ['16 CFR 314.4(j)', 'GLBA'], description: 'For non-bank lenders and brokers: the 500-consumer and 30-day notice rule, an event assessment, deadline tracker and the data the FTC form asks for.' },
+  { id: 'regulator', file: 'state-banking-mortgage-regulator-notification.md', title: 'State Banking and Mortgage Regulator Notification Template', category: 'Financial Services', format: 'Markdown', tags: ['Texas SML', 'Texas DOB', 'NY DFS 500.17'], description: 'Which Texas regulator and rule applies, what could not be verified, a notice letter and a deadline tracker, with NY DFS 72-hour notice as an example.' },
+  { id: 'exec', file: 'executive-incident-summary.md', title: 'Executive Incident Summary', category: 'Financial Services', format: 'Markdown', tags: ['Board brief', 'NIST SP 800-61'], description: 'A one-page leadership brief: what happened, impact, status, actions, notification deadlines, decisions needed and the next update.' },
 ]
 export const templateUrl = (file) => import.meta.env.BASE_URL + 'templates/' + file

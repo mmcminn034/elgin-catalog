@@ -65,7 +65,7 @@ export default function Templates() {
   return (
     <>
       <PageHeader title="Templates" subtitle="Starter templates for common security and compliance documents. Preview, download, then make them yours." />
-      <div className="mb-4 rounded-xl border border-accent-400/25 bg-accent-400/5 px-4 py-3 text-slate-100"><strong className="text-white">{NOTICE}</strong> Original PolForge starter content; framework names refer to public NIST and CISA guidance. Each file uses [Company Name] placeholders.</div>
+      <div className="mb-4 rounded-xl border border-accent-400/25 bg-accent-400/5 px-4 py-3 text-slate-100"><strong className="text-white">{NOTICE}</strong> Original PolForge starter content; framework names refer to public NIST and CISA guidance, and legal citations refer to public statutes and rules. Each file uses [Company Name] placeholders.</div>
       <div className="glass mb-5 flex flex-wrap items-end gap-4 p-4" role="search" aria-label="Filter templates">
         <label className="flex min-w-[16rem] flex-1 flex-col gap-1"><span className="label">Search</span>
           <span className="flex items-center gap-2 rounded-xl border border-white/15 bg-slate-950/60 px-3"><Search size={16} className="text-slate-300" aria-hidden="true" />
