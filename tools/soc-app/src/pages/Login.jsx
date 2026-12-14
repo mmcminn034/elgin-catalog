@@ -1,5 +1,6 @@
 import { Bot, ShieldCheck, Grid3x3, ArrowRight } from 'lucide-react'
-import { LogoMark } from '../components/Logo.jsx'
+import { Logo } from '../components/Logo.jsx'
+import ThemeToggle from '../components/ThemeToggle.jsx'
 import { useStore } from '../store.jsx'
 import { APP_VERSION } from '../config.js'
 
@@ -7,11 +8,12 @@ export default function Login() {
   const { setSignedIn, view } = useStore()
   const enter = () => { try { sessionStorage.setItem('polforge.demo', '1') } catch (e) { /* ignore */ } setSignedIn(true) }
   return (
-    <main id="main" className="grid min-h-screen place-items-center px-4 py-10">
+    <main id="main" className="relative grid min-h-screen place-items-center px-4 py-10">
+      <div className="absolute right-4 top-4"><ThemeToggle /></div>
       <div className="w-full max-w-5xl">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <section aria-labelledby="hero">
-            <div className="flex items-center gap-3"><LogoMark size={56} title="Polforge logo" /><p className="text-2xl font-semibold text-white">Polforge <span className="text-cyan-300">Virtual SOC</span></p></div>
+            <Logo size={60} />
             <h1 id="hero" className="mt-6 text-4xl font-semibold tracking-tight text-white sm:text-5xl">Your Virtual SOC Team, <span className="bg-gradient-to-r from-cyan-300 to-cyan-500 bg-clip-text text-transparent">Powered by AI</span></h1>
             <p className="mt-4 text-lg text-slate-300">AI SOC Agents That Work Like Your Best Analysts. Six specialist agents triage, hunt, test and report, and every action waits for a person to approve it.</p>
             <ul className="mt-6 space-y-2 text-slate-200">

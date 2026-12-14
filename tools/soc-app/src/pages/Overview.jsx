@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom'
-import { Siren, Timer, Wrench, Gauge, Bot, ShieldBan, ChevronRight, Lock } from 'lucide-react'
+import { Siren, Timer, Wrench, Gauge, Bot, ShieldBan, ChevronRight, Lock, Clock, UserCheck, CheckCircle2 } from 'lucide-react'
 import { useStore } from '../store.jsx'
 import Kpi from '../components/Kpi.jsx'
-import { TrendChart, SeverityDonut, TacticBars } from '../components/Charts.jsx'
-import { Card, PageHeader, Severity, Status, Mitre } from '../components/ui.jsx'
+import { TrendChart, SeverityDonut, TacticBars } from '../components/ChartsLazy.jsx'
+import { Card, PageHeader, Severity, Status, EmptyState, CtaBand } from '../components/ui.jsx'
 import { trendSeries, riskColor } from '../data/sample.js'
 import { BOTS } from '../data/bots.js'
 import { botState, STATUS_LABEL, STATUS_CLS } from '../data/botstate.js'
@@ -12,9 +12,19 @@ import { TenantBadge, PlanBadge } from '../components/TenantSwitcher.jsx'
 import { fmtAge } from '../lib/hooks.js'
 import ActivityList from '../components/ActivityList.jsx'
 
+function ValueStrip() {
+  const items = [[Bot, '6 AI agents'], [Clock, '24/7 triage'], [UserCheck, 'Human-approved actions']]
+  return (
+    <ul aria-label="What Polforge Virtual SOC delivers" className="mb-6 flex flex-wrap gap-2 sm:gap-3">
+      {items.map(([I, t]) => <li key={t} className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-1.5 font-medium text-cyan-100"><I size={17} aria-hidden="true" />{t}</li>)}
+    </ul>
+  )
+}
+
 function KpiRow({ k }) {
   return (
-    <section aria-label="Key metrics" className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-6">
+    <section aria-labelledby="kpi-h" className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-6">
+      <h2 id="kpi-h" className="sr-only">Key metrics</h2>
       <Kpi label="Open alerts" value={k.open} prev={k.prev.open} lowerIsBetter icon={Siren} spark={k.sparkOpen} />
       <Kpi label="Mean time to detect" value={k.mttd} prev={k.prev.mttd} unit=" min" lowerIsBetter icon={Timer} spark={k.sparkMttd} />
       <Kpi label="Mean time to respond" value={k.mttr} prev={k.prev.mttr} unit=" min" lowerIsBetter icon={Wrench} spark={k.sparkMttr} />
@@ -84,6 +94,7 @@ export default function Overview() {
       <PageHeader title={'Good evening, ' + t.name} subtitle="AI SOC Agents That Work Like Your Best Analysts — here is your security posture right now.">
         <span className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-slate-200"><span className="live-dot h-2.5 w-2.5 rounded-full bg-emerald-400" aria-hidden="true" />6 agents on watch · sample data</span>
       </PageHeader>
+      <ValueStrip />
       <KpiRow k={kpisFor(t)} />
       <div className="mt-6 grid gap-6 xl:grid-cols-3">
         <Card title="Alert trend · last 7 days" id="ov-trend" className="xl:col-span-2"><TrendChart data={trendSeries(t)} /></Card>
@@ -91,6 +102,7 @@ export default function Overview() {
       </div>
       <div className="mt-6 grid gap-6 xl:grid-cols-3">
         <Card title="Priority alerts" id="ov-pri" className="xl:col-span-2" action={<Link to="/alerts" className="text-sm text-cyan-200 hover:text-cyan-100">View all alerts →</Link>}>
+          {!top.length && <EmptyState icon={CheckCircle2} title="All clear" action={<Link to="/alerts" className="btn-ghost">Review alert history</Link>}>No open alerts right now. Your agents keep watching and will list new ones here.</EmptyState>}
           <ul className="divide-y divide-white/5">
             {top.map((a) => (
               <li key={a.id}>
@@ -124,6 +136,7 @@ export default function Overview() {
         </Card>
         <Card title="Live activity" id="ov-live" action={<Link to="/activity" className="text-sm text-cyan-200 hover:text-cyan-100">All activity →</Link>}><ActivityList limit={7} /></Card>
       </div>
+      <CtaBand id="ov-cta" className="mt-6" />
     </>
   )
 }

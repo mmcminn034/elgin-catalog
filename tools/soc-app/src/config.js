@@ -4,4 +4,9 @@
 export const DEMO_MODE = true
 export const SUPABASE_URL = 'https://qqllbazrwfebpnqhdwox.supabase.co'
 export const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_AgbAHVD0pUYDrXpdgjTFig_yQmSOPpr'
-export const APP_VERSION = 'soc-v2.0.0'
+export const APP_VERSION = 'soc-v2.1.0'
+
+// Where "Contact Polforge" buttons go. Leave empty until Polforge LLC supplies a real contact link
+// (for example 'mailto:<address>' or an https:// page). While empty, the buttons open the in-app
+// "Request a demo" panel, which collects nothing.
+export const CONTACT_URL = ''

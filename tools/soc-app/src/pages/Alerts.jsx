@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
-import { ArrowUpDown, Search } from 'lucide-react'
+import { ArrowUpDown, Search, SearchX } from 'lucide-react'
 import { useStore } from '../store.jsx'
-import { PageHeader, Severity, Status } from '../components/ui.jsx'
+import { PageHeader, Severity, Status, EmptyState } from '../components/ui.jsx'
 import { techName } from '../data/mitre.js'
 import { botById } from '../data/bots.js'
 import { fmtAge } from '../lib/hooks.js'
@@ -80,7 +80,7 @@ export default function Alerts() {
                 </tr>
               )
             })}
-            {!rows.length && <tr><td colSpan={8} className="px-4 py-10 text-center text-slate-300">No alerts match these filters.</td></tr>}
+            {!rows.length && <tr><td colSpan={8}><EmptyState icon={SearchX} title="No alerts match these filters" action={<button type="button" className="btn-primary" onClick={() => { setQ(''); setSev('all'); setSt('open') }}>Clear filters</button>}>Try a different search, severity or status, or clear the filters to see all open alerts.</EmptyState></td></tr>}
           </tbody>
         </table>
       </div>

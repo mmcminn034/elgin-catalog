@@ -3,6 +3,7 @@ import { loadAll } from './data/api.js'
 import { LIVE, coverageFor, riskLabel } from './data/sample.js'
 import { botById } from './data/bots.js'
 import { initialView, saveView, readViewFromUrl } from './lib/view.js'
+import { Skeleton } from './components/ui.jsx'
 
 const Ctx = createContext(null)
 export const useStore = () => useContext(Ctx)
@@ -39,8 +40,8 @@ export function StoreProvider({ children }) {
     setTimeout(() => setToasts((t) => t.filter((x) => x.id !== id)), 4200)
   }, [])
 
-  const addActivity = useCallback((tid, bot, text, kind) => {
-    setData((d) => d && ({ ...d, activity: [{ id: 'a' + (++n.current) + '-' + Date.now(), tenantId: tid, bot, text, kind, ts: Date.now() }, ...d.activity].slice(0, 200) }))
+  const addActivity = useCallback((tid, bot, text, kind, alertId) => {
+    setData((d) => d && ({ ...d, activity: [{ id: 'a' + (++n.current) + '-' + Date.now(), tenantId: tid, bot, text, kind, alertId, ts: Date.now() }, ...d.activity].slice(0, 200) }))
   }, [])
 
   // live feed: a new simulated event every ~5 seconds
@@ -49,6 +50,14 @@ export function StoreProvider({ children }) {
     const iv = setInterval(() => {
       const ids = data.tenants.map((t) => t.id)
       const tid = view === 'owner' && tenantId === 'all' ? ids[Math.floor(Math.random() * ids.length)] : tenantId
+      const open = (data.alerts[tid] || []).filter((x) => x.status !== 'Closed' && x.status !== 'Contained')
+      if (open.length && Math.random() < 0.3) {
+        const al = open[Math.floor(Math.random() * open.length)]
+        const opts = [['analyst', 'Added threat-intel enrichment to ' + al.id + ': ' + al.title], ['hunter', 'Linked ' + al.id + ' to ' + al.techniques[0] + ' hunt results'], ['analyst', 'Re-scored ' + al.id + ' with new evidence; recommendation unchanged']]
+        const [b2, t2] = opts[Math.floor(Math.random() * opts.length)]
+        addActivity(tid, b2, t2, undefined, al.id)
+        return
+      }
       const pool = [...LIVE.common, ...(LIVE[tid] || [])]
       const [bot, text] = pool[Math.floor(Math.random() * pool.length)]
       addActivity(tid, bot, text.replace('{n}', String(2 + Math.floor(Math.random() * 30))))
@@ -84,6 +93,6 @@ export function StoreProvider({ children }) {
       chatBot, setChatBot, chats, pushChat, addActivity, live, setLive, botById }
   }, [data, view, tenantId, signedIn, toasts, selected, chatBot, chats, live])
 
-  if (!value) return <div className="grid min-h-screen place-items-center text-slate-300" role="status">Loading Polforge Virtual SOC…</div>
+  if (!value) return <div className="mx-auto grid min-h-screen max-w-5xl content-center gap-4 p-6" role="status" aria-label="Loading Polforge Virtual SOC"><Skeleton className="h-10 w-64" /><Skeleton className="h-28" /><Skeleton className="h-64" /></div>
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
 }

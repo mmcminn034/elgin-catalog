@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { ChevronDown, ExternalLink, Info } from 'lucide-react'
+import ContactButton from './Contact.jsx'
 import { mitreUrl, techName } from '../data/mitre.js'
 
 export const SEV_STYLE = {
@@ -90,5 +91,30 @@ export function PageHeader({ title, subtitle, children }) {
       </div>
       {children}
     </div>
+  )
+}
+
+export function EmptyState({ icon: Icon, title, children, action, className = '' }) {
+  return (
+    <div className={'flex flex-col items-center px-4 py-10 text-center ' + className} role="status">
+      <span className="grid h-14 w-14 place-items-center rounded-2xl border border-cyan-400/30 bg-cyan-400/10 text-cyan-300"><Icon size={26} aria-hidden="true" /></span>
+      <p className="mt-4 text-lg font-semibold text-white">{title}</p>
+      {children && <p className="mt-1 max-w-md text-slate-300">{children}</p>}
+      {action && <div className="mt-4">{action}</div>}
+    </div>
+  )
+}
+
+export function Skeleton({ className = '' }) { return <div className={'skeleton ' + className} aria-hidden="true" /> }
+
+export function CtaBand({ id, className = '' }) {
+  return (
+    <section aria-labelledby={id} className={'glass flex flex-col items-start gap-4 bg-gradient-to-r from-cyan-500/15 to-transparent p-6 md:flex-row md:items-center ' + className}>
+      <div className="flex-1">
+        <h2 id={id} className="text-xl font-semibold text-white">See Polforge Virtual SOC on your environment</h2>
+        <p className="mt-1 text-slate-200">Contact Polforge LLC for a walkthrough and pricing. This demo uses sample data only.</p>
+      </div>
+      <ContactButton size="lg" label="Contact Polforge" />
+    </section>
   )
 }

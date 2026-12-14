@@ -1,11 +1,15 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 import { Activity, Bot, Grid3x3, LayoutDashboard, LogOut, Menu, Siren, TrendingUp, X, Lock, Building2 } from 'lucide-react'
 import { Logo, LogoMark } from './Logo.jsx'
 import TenantSwitcher, { TenantBadge, PlanBadge } from './TenantSwitcher.jsx'
+import ThemeToggle from './ThemeToggle.jsx'
+import ContactButton from './Contact.jsx'
 import { useStore } from '../store.jsx'
 import { APP_VERSION } from '../config.js'
 import Toasts from './Toasts.jsx'
+import { useDialog } from '../lib/hooks.js'
+import { botById } from '../data/bots.js'
 
 const NAV = [
   { to: '/overview', label: 'Overview', icon: LayoutDashboard },
@@ -29,9 +33,16 @@ function Sidebar({ onNavigate }) {
           {to === '/alerts' && <span className="rounded-full bg-cyan-400/20 px-2 text-sm text-cyan-100" aria-label={openCount + ' open alerts'}>{openCount}</span>}
         </NavLink>
       ))}
-      <div className="mt-auto rounded-xl border border-cyan-400/20 bg-cyan-400/5 p-3 text-sm text-slate-300">
-        <p className="font-semibold text-cyan-100">Demo environment</p>
-        <p className="mt-1">Sample data and simulated bot responses. AI agents provide recommendations. Human approval is required for all actions.</p>
+      <div className="mt-auto space-y-3">
+        <div className="rounded-xl border border-cyan-400/25 bg-cyan-400/5 p-3">
+          <p className="font-semibold text-white">Ready to see it on your data?</p>
+          <p className="mt-1 text-sm text-slate-300">Talk to Polforge about a walkthrough.</p>
+          <ContactButton className="mt-3 w-full" onClick={onNavigate} />
+        </div>
+        <div className="rounded-xl border border-white/10 bg-white/[0.03] p-3 text-sm text-slate-300">
+          <p className="font-semibold text-white">Demo environment</p>
+          <p className="mt-1">Sample data and simulated bot responses. AI agents provide recommendations. Human approval is required for all actions.</p>
+        </div>
       </div>
     </nav>
   )
@@ -51,53 +62,85 @@ function ViewToggle() {
   )
 }
 
+// Announces the newest feed event to screen readers at most every 30 s, and only while the live feed is running.
+function FeedAnnouncer() {
+  const { activity, live } = useStore()
+  const [msg, setMsg] = useState('')
+  const last = useRef(null)
+  const latest = useRef(null)
+  latest.current = activity[0]
+  useEffect(() => {
+    if (!live) return
+    const iv = setInterval(() => {
+      const a = latest.current
+      if (a && a.id !== last.current) { last.current = a.id; const b = botById(a.bot); setMsg('Latest activity from ' + (b ? b.name : 'an agent') + ': ' + a.text) }
+    }, 30000)
+    return () => clearInterval(iv)
+  }, [live])
+  return <div className="sr-only" role="status" aria-live="polite">{msg}</div>
+}
+
+function MobileNav({ onClose }) {
+  const ref = useDialog(true, onClose)
+  return (
+    <div className="fixed inset-0 z-50 lg:hidden">
+      <div className="absolute inset-0 bg-black/60" onClick={onClose} />
+      <aside ref={ref} id="mobile-nav" role="dialog" aria-modal="true" aria-label="Navigation" className="absolute inset-y-0 left-0 flex w-72 max-w-[88vw] flex-col overflow-y-auto border-r border-white/10 bg-slate-950">
+        <div className="flex items-center justify-between border-b border-white/10 p-3"><Logo size={30} /><button type="button" className="inline-flex h-10 w-10 items-center justify-center rounded-lg hover:bg-white/10" aria-label="Close navigation menu" onClick={onClose} data-autofocus><X size={20} aria-hidden="true" /></button></div>
+        <p className="px-4 pt-3 text-sm text-slate-300">Your Virtual SOC Team, Powered by AI</p>
+        <div className="min-h-0 flex-1"><Sidebar onNavigate={onClose} /></div>
+      </aside>
+    </div>
+  )
+}
+
 export default function Layout({ children }) {
   const { view, tenant, tenantId, setSignedIn } = useStore()
   const [menu, setMenu] = useState(false)
   const loc = useLocation()
+  const first = useRef(true)
+  useEffect(() => {
+    if (first.current) { first.current = false; return }
+    const m = document.getElementById('main'); if (m) m.focus({ preventScroll: true }); window.scrollTo(0, 0)
+  }, [loc.pathname])
   const signOut = () => { try { sessionStorage.removeItem('polforge.demo') } catch (e) { /* ignore */ } setSignedIn(false) }
 
   return (
     <div className="min-h-screen">
       <a href="#main" className="skip-link" onClick={(e) => { e.preventDefault(); document.getElementById('main').focus() }}>Skip to content</a>
-      <header className="sticky top-0 z-40 border-b border-white/10 bg-slate-950/80 backdrop-blur-xl">
-        <div className="flex items-center gap-3 px-4 py-3 lg:px-6">
-          <button type="button" className="rounded-lg p-2 text-slate-200 hover:bg-white/10 lg:hidden" aria-label="Open navigation menu" aria-expanded={menu} aria-controls="mobile-nav" onClick={() => setMenu(true)}><Menu size={22} aria-hidden="true" /></button>
-          <div className="hidden sm:block"><Logo /></div>
-          <div className="sm:hidden"><Logo compact size={30} /></div>
-          <div className="ml-auto flex items-center gap-3">
+      <header className="sticky top-0 z-40 border-b border-white/10 bg-slate-950/85 backdrop-blur-xl">
+        <div className="flex items-center gap-2 px-3 py-2.5 sm:gap-3 sm:px-4 lg:px-6">
+          <button type="button" className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-slate-100 hover:bg-white/10 lg:hidden" aria-label="Open navigation menu" aria-expanded={menu} aria-controls="mobile-nav" onClick={() => setMenu(true)}><Menu size={22} aria-hidden="true" /></button>
+          <div className="hidden sm:block"><Logo size={38} /></div>
+          <div className="min-w-0 sm:hidden"><Logo size={30} /></div>
+          <p className="ml-3 hidden border-l border-white/15 pl-4 text-slate-300 xl:block">Your Virtual SOC Team, Powered by AI</p>
+          <div className="ml-auto flex shrink-0 items-center gap-1.5 sm:gap-3">
             {view === 'owner' ? (
               <>
-                <span className="hidden items-center gap-1.5 rounded-lg border border-violet-300/40 bg-violet-400/10 px-2 py-1 text-sm text-violet-100 md:inline-flex"><Lock size={14} aria-hidden="true" />Owner · multi-tenant</span>
+                <span className="hidden items-center gap-1.5 rounded-lg border border-violet-300/40 bg-violet-400/10 px-2 py-1 text-sm text-violet-100 xl:inline-flex"><Lock size={14} aria-hidden="true" />Owner · multi-tenant</span>
                 <TenantSwitcher />
               </>
             ) : tenant && (
-              <div className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-2.5 py-1.5" aria-label={'Company: ' + tenant.name}>
+              <div className="flex max-w-[11rem] items-center gap-2 rounded-xl border border-white/10 bg-white/5 p-1 sm:px-2.5 sm:py-1.5" role="group" aria-label={'Company: ' + tenant.name} title={tenant.name}>
                 <TenantBadge t={tenant} size={28} />
-                <span className="font-medium text-white">{tenant.name}</span>
+                <span className="hidden truncate font-medium text-white sm:inline">{tenant.name}</span>
               </div>
             )}
-            <button type="button" onClick={signOut} className="rounded-lg p-2 text-slate-200 hover:bg-white/10" aria-label="Sign out of demo"><LogOut size={20} aria-hidden="true" /></button>
+            <ContactButton size="sm" className="hidden md:inline-flex" />
+            <ThemeToggle />
+            <button type="button" onClick={signOut} className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-slate-100 hover:bg-white/10" aria-label="Sign out of demo" title="Sign out of demo"><LogOut size={20} aria-hidden="true" /></button>
           </div>
         </div>
         {view === 'owner' && tenantId !== 'all' && tenant && (
           <div className="flex items-center gap-2 border-t border-white/5 bg-violet-500/5 px-4 py-1.5 text-sm text-violet-100 lg:px-6" role="note">
-            <Building2 size={14} aria-hidden="true" /> Viewing <strong className="font-semibold">{tenant.name}</strong> only — <PlanBadge plan={tenant.plan} /> — other tenants' data is not loaded in this scope.
+            <Building2 size={14} aria-hidden="true" className="shrink-0" /> <span>Viewing <strong className="font-semibold">{tenant.name}</strong> only — <PlanBadge plan={tenant.plan} /> — other tenants' data is not loaded in this scope.</span>
           </div>
         )}
       </header>
 
       <div className="flex">
-        <aside aria-label="Sidebar" className="sticky top-[65px] hidden h-[calc(100vh-65px)] w-64 shrink-0 border-r border-white/10 lg:block"><Sidebar /></aside>
-        {menu && (
-          <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Navigation">
-            <div className="absolute inset-0 bg-black/60" onClick={() => setMenu(false)} />
-            <aside id="mobile-nav" className="absolute inset-y-0 left-0 w-72 border-r border-white/10 bg-slate-950">
-              <div className="flex items-center justify-between border-b border-white/10 p-3"><LogoMark size={30} /><button type="button" className="rounded-lg p-2 hover:bg-white/10" aria-label="Close navigation menu" onClick={() => setMenu(false)}><X size={20} aria-hidden="true" /></button></div>
-              <Sidebar onNavigate={() => setMenu(false)} />
-            </aside>
-          </div>
-        )}
+        <aside aria-label="Sidebar" className="sticky top-[61px] hidden h-[calc(100vh-61px)] w-64 shrink-0 overflow-y-auto border-r border-white/10 lg:block"><Sidebar /></aside>
+        {menu && <MobileNav onClose={() => setMenu(false)} />}
         <main id="main" tabIndex={-1} className="min-w-0 flex-1 px-4 py-6 outline-none lg:px-8" key={loc.pathname}>
           {children}
           <footer className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-5 text-sm text-slate-300 md:flex-row md:items-center md:justify-between">
@@ -109,6 +152,7 @@ export default function Layout({ children }) {
           </footer>
         </main>
       </div>
+      <FeedAnnouncer />
       <Toasts />
     </div>
   )

@@ -1,5 +1,8 @@
-import { useState } from 'react'
-import { Plug, Radar, Bot, UserCheck, FileText, Check, Mail } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { useLocation } from 'react-router-dom'
+import { Plug, Radar, Bot, UserCheck, FileText, Check, Mail, Clock, ShieldCheck } from 'lucide-react'
+import ContactButton from '../components/Contact.jsx'
+import { CONTACT_URL } from '../config.js'
 import { useStore } from '../store.jsx'
 import { Card, PageHeader } from '../components/ui.jsx'
 import { BOTS } from '../data/bots.js'
@@ -20,6 +23,9 @@ const PLANS = [
 
 export default function Value() {
   const { tenant, tenants, tenantId } = useStore()
+  const loc = useLocation()
+  const cta = useRef(null)
+  useEffect(() => { if (loc.state && loc.state.cta && cta.current) { cta.current.scrollIntoView({ behavior: 'smooth', block: 'center' }); cta.current.focus({ preventScroll: true }) } }, [loc.state])
   const t = tenant || tenants[0]
   const v = tenantId === 'all' ? null : t.value
   const [alerts, setAlerts] = useState(1500)
@@ -30,7 +36,12 @@ export default function Value() {
   const fte = (hours / hoursPerFte).toFixed(1)
   return (
     <>
-      <PageHeader title="Value & plans" subtitle="What you get with Polforge Virtual SOC and how it saves your team time." />
+      <PageHeader title="Value & plans" subtitle="A team of specialist AI agents that triage, hunt and report around the clock, while your people approve every action." />
+      <ul className="mb-6 grid gap-4 md:grid-cols-3" aria-label="Why teams choose Polforge Virtual SOC">
+        {[[Clock, 'Always-on triage', 'Agents look at every alert as it arrives and prepare the next step.'], [ShieldCheck, 'Evidence behind every answer', 'Each recommendation shows its confidence, log lines and MITRE ATT&CK mapping.'], [UserCheck, 'People stay in control', 'Containment and changes wait for a human to approve them.']].map(([I, t, d]) => (
+          <li key={t} className="glass flex gap-3 p-5"><I size={24} className="mt-0.5 shrink-0 text-cyan-300" aria-hidden="true" /><div><h2 className="font-semibold text-white">{t}</h2><p className="mt-1 text-slate-300">{d}</p></div></li>
+        ))}
+      </ul>
 
       {v && (
         <Card title={'Example outcomes · ' + t.name} id="val-kpis" action={<span className="rounded-md border border-amber-300/50 bg-amber-400/10 px-2 py-0.5 text-sm text-amber-100">Illustrative example figures</span>}>
@@ -95,12 +106,12 @@ export default function Value() {
         </ul>
       </section>
 
-      <section aria-labelledby="cta" className="glass mt-6 flex flex-col items-start gap-4 bg-gradient-to-r from-cyan-500/15 to-transparent p-8 md:flex-row md:items-center">
+      <section aria-labelledby="cta" ref={cta} tabIndex={-1} className="glass mt-6 flex flex-col items-start gap-4 bg-gradient-to-r from-cyan-500/15 to-transparent p-8 outline-none md:flex-row md:items-center">
         <div className="flex-1">
           <h2 id="cta" className="text-2xl font-semibold text-white">Request a demo</h2>
-          <p className="mt-1 text-slate-200">See the agents working on your own environment. No data is collected on this page.</p>
+          <p className="mt-1 text-slate-200">Contact Polforge LLC to see the agents working on your own environment and to discuss pricing. This page collects no personal data.</p>
         </div>
-        <p className="inline-flex items-center gap-2 rounded-xl bg-cyan-400 px-5 py-3 text-lg font-semibold text-slate-950"><Mail size={19} aria-hidden="true" />Contact Polforge LLC</p>
+        {CONTACT_URL ? <ContactButton size="lg" label="Contact Polforge LLC" /> : <p className="inline-flex items-center gap-2 rounded-xl border border-cyan-400/40 bg-cyan-400/10 px-5 py-3 text-lg font-semibold text-cyan-100"><Mail size={19} aria-hidden="true" />Contact Polforge LLC</p>}
       </section>
     </>
   )

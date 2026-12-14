@@ -100,7 +100,7 @@ export default function AlertDrawer() {
                 <ul className="space-y-2">
                   {a.evidence.map((e, i) => (
                     <li key={i}><span className="text-sm uppercase tracking-wide text-slate-300">{e.kind === 'kql' ? 'KQL query' : 'Log line'}</span>
-                      <pre className="mono mt-1 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-white/10 bg-black/40 p-3 text-sm text-cyan-50">{e.text}</pre></li>
+                      <pre className="mono mt-1 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-white/10 code-block p-3 text-sm text-cyan-50">{e.text}</pre></li>
                   ))}
                 </ul>
               </section>

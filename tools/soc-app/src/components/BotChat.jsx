@@ -1,17 +1,17 @@
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { X, Send, Sparkles, ArrowRightLeft } from 'lucide-react'
+import { X, Send, Sparkles, ArrowRightLeft, MessageSquareText } from 'lucide-react'
 import { useStore } from '../store.jsx'
 import { useDialog } from '../lib/hooks.js'
 import { BOTS, botById } from '../data/bots.js'
 import { answer } from '../data/brain.js'
-import { Confidence, WhyTrail, DemoNote } from './ui.jsx'
+import { Confidence, WhyTrail, DemoNote, EmptyState } from './ui.jsx'
 import { BotIcon } from './BotIcon.jsx'
 
 function Artifact({ a }) {
   const label = a.kind === 'kql' ? 'KQL' : a.kind === 'log' ? 'Log' : a.kind === 'mitre' ? 'MITRE' : a.label
   if (a.kind === 'kql' || a.kind === 'log') {
-    return <div><span className="text-sm text-slate-300">{a.label || label}</span><pre className="mono mt-1 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-white/10 bg-black/40 p-2.5 text-sm text-cyan-50">{a.text}</pre></div>
+    return <div><span className="text-sm text-slate-300">{a.label || label}</span><pre className="mono mt-1 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-white/10 code-block p-2.5 text-sm text-cyan-50">{a.text}</pre></div>
   }
   return <span className="inline-flex items-center gap-1.5 rounded-md border border-white/15 bg-white/5 px-2 py-1 text-sm"><span className="text-slate-300">{a.label}:</span><span className="mono text-slate-100">{a.text}</span></span>
 }
@@ -24,6 +24,7 @@ export default function BotChat() {
   const msgs = chats[key] || []
   const [typing, setTyping] = useState(false)
   const [text, setText] = useState('')
+  const [announce, setAnnounce] = useState('')
   const ref = useDialog(!!bot, () => setChatBot(null))
   const end = useRef(null)
   useEffect(() => { if (end.current) end.current.scrollIntoView({ block: 'end' }) }, [msgs.length, typing])
@@ -36,6 +37,8 @@ export default function BotChat() {
     const { response, handoff } = answer(chatBot, q, ctx)
     setTimeout(() => {
       setTyping(false)
+      const who = botById(handoff || chatBot)
+      setAnnounce(who.name + ' replied' + (response.confidence ? ' with ' + response.confidence + ' percent confidence' : '') + ': ' + response.text.replace(/\s+/g, ' ').slice(0, 160))
       if (handoff) {
         const to = botById(handoff)
         pushChat(key, { from: 'system', text: bot.name + ' handed off to ' + to.name })
@@ -66,11 +69,12 @@ export default function BotChat() {
             </div>
             <p id="chat-note" className="border-b border-white/10 bg-amber-300/5 px-4 py-2 text-sm text-amber-50">Simulated responses (no live AI). AI agents provide recommendations. Human approval is required for all actions.</p>
 
-            <div className="flex-1 space-y-4 overflow-y-auto p-4" aria-live="polite" aria-label="Conversation">
+            <div className="flex-1 space-y-4 overflow-y-auto p-4" role="log" aria-label="Conversation">
               {!msgs.length && (
                 <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4 text-slate-200">
                   <p className="flex items-center gap-2 font-medium text-white"><Sparkles size={17} className="text-cyan-300" aria-hidden="true" />Hi, I'm your {bot.title}.</p>
                   <p className="mt-1">{bot.does}</p>
+                  <EmptyState icon={MessageSquareText} title="No conversation yet" className="pb-2 pt-6" action={<button type="button" className="btn-primary" onClick={() => ask(bot.chips[0])} disabled={typing}>{bot.chips[0]}</button>}>Pick a quick action, or type a question below.</EmptyState>
                 </div>
               )}
               {msgs.map((m, i) => {
@@ -88,11 +92,12 @@ export default function BotChat() {
                   </div>
                 )
               })}
-              {typing && <div className="flex items-center gap-2 text-sm text-slate-300" role="status"><span className="typing" aria-hidden="true"><span /><span /><span /></span>{bot.name} is typing…</div>}
+              {typing && <div className="flex items-center gap-2 text-sm text-slate-300"><span className="typing" aria-hidden="true"><span /><span /><span /></span>{bot.name} is typing…</div>}
               <div ref={end} />
             </div>
 
             <div className="border-t border-white/10 p-4">
+              <div className="sr-only" role="status" aria-live="polite">{announce}</div>
               <div className="mb-3 flex flex-wrap gap-2" aria-label="Quick actions">{bot.chips.map((c) => <button key={c} type="button" className="chip" onClick={() => ask(c)} disabled={typing}>{c}</button>)}</div>
               <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); ask(text); setText('') }}>
                 <label htmlFor="chat-input" className="sr-only">Message {bot.name}</label>

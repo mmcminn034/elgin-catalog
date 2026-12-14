@@ -31,16 +31,20 @@ export function useCountUp(target, ms = 900) {
 }
 
 // Focus trap + Escape for dialogs; restores focus to the opener on close.
+const dialogStack = []
 export function useDialog(open, onClose) {
   const ref = useRef(null)
   useEffect(() => {
     if (!open) return
     const opener = document.activeElement
+    const id = {}
+    dialogStack.push(id)
     const node = ref.current
     const sel = 'a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])'
     const first = () => node && node.querySelector('[data-autofocus]') || (node && node.querySelector(sel))
     setTimeout(() => { const f = first(); if (f) f.focus() }, 30)
     const onKey = (e) => {
+      if (dialogStack[dialogStack.length - 1] !== id) return // only the top-most dialog reacts
       if (e.key === 'Escape') { e.stopPropagation(); onClose() }
       if (e.key === 'Tab' && node) {
         const els = [...node.querySelectorAll(sel)].filter((el) => el.offsetParent !== null)
@@ -51,7 +55,7 @@ export function useDialog(open, onClose) {
       }
     }
     document.addEventListener('keydown', onKey)
-    return () => { document.removeEventListener('keydown', onKey); if (opener && opener.focus) opener.focus() }
+    return () => { const i = dialogStack.indexOf(id); if (i >= 0) dialogStack.splice(i, 1); document.removeEventListener('keydown', onKey); if (opener && opener.focus) opener.focus() }
   }, [open])
   return ref
 }

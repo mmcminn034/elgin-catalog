@@ -5,7 +5,7 @@ import { riskColor } from '../data/sample.js'
 
 export function TenantBadge({ t, size = 32 }) {
   return (
-    <span aria-hidden="true" className="grid shrink-0 place-items-center rounded-lg font-bold text-slate-950" style={{ width: size, height: size, background: t.color, fontSize: size * 0.4 }}>{t.initials}</span>
+    <span aria-hidden="true" className="grid shrink-0 place-items-center rounded-lg font-bold" style={{ width: size, height: size, background: t.color, color: '#020617', fontSize: size * 0.4 }}>{t.initials}</span>
   )
 }
 
@@ -42,16 +42,16 @@ export default function TenantSwitcher() {
   }
 
   return (
-    <div className="relative" ref={box}>
-      <button type="button" className="flex min-w-[14rem] items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-2.5 py-1.5 text-left hover:bg-white/10"
-        aria-haspopup="listbox" aria-expanded={open} aria-label={'Tenant: ' + (cur ? cur.name : 'All tenants') + '. Change tenant'} onClick={() => setOpen(!open)}>
+    <div className="sm:relative" ref={box}>
+      <button type="button" className="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 p-1 text-left hover:bg-white/10 sm:min-w-[14rem] sm:px-2.5 sm:py-1.5"
+        aria-haspopup="listbox" aria-expanded={open} onClick={() => setOpen(!open)}>
         {cur ? <TenantBadge t={cur} size={28} /> : <span className="grid h-7 w-7 place-items-center rounded-lg bg-cyan-400/20 text-cyan-200"><Layers size={16} aria-hidden="true" /></span>}
-        <span className="flex-1 truncate font-medium">{cur ? cur.name : 'All tenants'}</span>
-        {cur && <PlanBadge plan={cur.plan} />}
-        <ChevronDown size={16} aria-hidden="true" />
+        <span className="sr-only">Tenant: </span><span className="sr-only flex-1 truncate font-medium sm:not-sr-only sm:inline">{cur ? cur.name : 'All tenants'}</span>
+        {cur && <span className="hidden sm:inline"><PlanBadge plan={cur.plan} /></span>}
+        <ChevronDown size={16} aria-hidden="true" className="hidden sm:block" />
       </button>
       {open && (
-        <div className="glass absolute right-0 z-50 mt-2 w-80 p-2" onKeyDown={onKey}>
+        <div className="glass absolute right-3 top-full z-50 mt-2 w-[min(20rem,calc(100vw-1.5rem))] bg-slate-950/95 p-2 sm:right-0" onKeyDown={onKey}>
           <label className="flex items-center gap-2 rounded-lg border border-white/10 bg-slate-950/60 px-2">
             <Search size={16} aria-hidden="true" className="text-slate-300" />
             <span className="sr-only">Search tenants</span>

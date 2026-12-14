@@ -1,5 +1,7 @@
 import { useState } from 'react'
+import { ShieldQuestion } from 'lucide-react'
 import { useStore } from '../store.jsx'
+import { EmptyState } from '../components/ui.jsx'
 import { Card, PageHeader, Mitre } from '../components/ui.jsx'
 import { TACTIC_ORDER, TECHNIQUES } from '../data/mitre.js'
 import PickTenant from '../components/PickTenant.jsx'
@@ -11,7 +13,7 @@ const ST = {
 }
 
 export default function Coverage() {
-  const { tenant, tenantId, alerts } = useStore()
+  const { tenant, tenantId, alerts, setChatBot } = useStore()
   const [sel, setSel] = useState(null)
   if (tenantId === 'all') return <PickTenant what="ATT&CK coverage" />
   const cov = tenant.coverage
@@ -26,6 +28,7 @@ export default function Coverage() {
         <div className="glass p-4"><p className="text-sm text-slate-300">Coverage</p><p className="text-3xl font-semibold text-white">{Math.round(((total - counts.gap) / total) * 100)}%</p><p className="text-sm text-slate-300">{total - counts.gap} of {total} tracked techniques</p></div>
         {Object.entries(ST).map(([k, s]) => <div key={k} className="glass p-4"><p className="text-sm text-slate-300"><span aria-hidden="true">{s.mark} </span>{s.label}</p><p className="text-3xl font-semibold text-white">{counts[k]}</p><p className="text-sm text-slate-300">{k === 'detected' ? 'seen in alerts' : k === 'covered' ? 'rule in place, not seen' : 'no detection yet'}</p></div>)}
       </section>
+      {counts.detected === 0 && <section className="glass mb-6" aria-label="No detections"><EmptyState icon={ShieldQuestion} title="No techniques detected in this period" action={<button type="button" className="btn-primary" onClick={() => setChatBot('detection')}>Ask the Detection Engineer about gaps</button>}>That can be good news, but review the gaps below: a technique with no rule can't be detected.</EmptyState></section>}
       <Card title="Technique grid" id="cov-grid" action={<ul className="flex flex-wrap gap-3 text-sm" aria-label="Legend">{Object.values(ST).map((s) => <li key={s.label} className={'rounded-md border px-2 py-0.5 ' + s.cls}><span aria-hidden="true">{s.mark} </span>{s.label}</li>)}</ul>}>
         <div className="overflow-x-auto pb-2">
           <div className="grid min-w-[1100px] grid-cols-10 gap-2">
