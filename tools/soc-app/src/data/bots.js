@@ -1,0 +1,28 @@
+// The six virtual SOC team members. Responses in the demo are simulated (see brain.js).
+export const BOTS = [
+  { id: 'ciso', name: 'CISO', title: 'Virtual CISO', icon: 'Crown', color: '#22d3ee',
+    does: 'Owns risk posture, board-ready reporting, policy and priorities. Turns alerts and findings into business risk and decisions.',
+    outcomes: ['Daily and weekly risk summaries', 'Board / executive reports', 'Risk register and policy upkeep'],
+    chips: ["Summarize today's risk", 'Draft the board update', 'What should we fix first?', 'Explain our risk score'] },
+  { id: 'analyst', name: 'Cyber Analyst', title: 'Tier 1–2 SOC Analyst', icon: 'Search', color: '#38bdf8',
+    does: 'Triages every alert around the clock, enriches it, decides true/false positive and recommends or prepares containment.',
+    outcomes: ['24x7 alert triage', 'Enrichment and evidence', 'Containment playbooks for approval'],
+    chips: ['Triage the critical alert', 'Summarize open alerts', 'Is this phishing real?', 'What needs my approval?'] },
+  { id: 'hunter', name: 'Threat Hunter', title: 'Proactive Threat Hunter', icon: 'Crosshair', color: '#a78bfa',
+    does: 'Runs hypothesis-driven hunts across identity, email and endpoint telemetry to find what alerts missed.',
+    outcomes: ['Weekly hunt campaigns', 'KQL hunt queries', 'New detection ideas'],
+    chips: ['Run a hunt for password spray', 'Hunt for inbox forwarding rules', 'Any signs of token theft?', 'Show the hunt plan'] },
+  { id: 'redteam', name: 'Red Team', title: 'Adversary Simulation', icon: 'Swords', color: '#f87171',
+    does: 'Plans safe, authorized simulations and configuration assessments to prove which defenses actually work.',
+    outcomes: ['Phishing simulations', 'Attack-path reviews', 'Control validation'],
+    chips: ['Plan a phishing simulation', 'Top attack paths right now', 'Test our MFA fatigue defenses', 'Rules of engagement'] },
+  { id: 'detection', name: 'Detection Engineer', title: 'Detection & Tuning', icon: 'Radar', color: '#34d399',
+    does: 'Turns hunt findings into detection rules, tunes noisy alerts and maps coverage to MITRE ATT&CK.',
+    outcomes: ['New and tuned detection rules', 'False-positive reduction', 'ATT&CK coverage map'],
+    chips: ['Show our ATT&CK coverage gaps', 'Tune the noisiest rule', 'Write a rule for MFA fatigue', 'False positive report'] },
+  { id: 'compliance', name: 'Compliance & Governance', title: 'GRC Specialist', icon: 'ScrollText', color: '#fbbf24',
+    does: 'Maps controls to frameworks like NIST CSF 2.0, collects evidence and keeps audits and policies current.',
+    outcomes: ['NIST CSF 2.0 gap map', 'Audit evidence packs', 'Policy reviews'],
+    chips: ['Map our NIST CSF gaps', 'Prepare audit evidence', 'Which policies are overdue?', 'Cyber insurance checklist'] },
+]
+export const botById = (id) => BOTS.find((b) => b.id === id)
