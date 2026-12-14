@@ -1,4 +1,4 @@
-# Generates the Polforge "Variant 5" mark SVGs (original artwork, hand-authored paths).
+# Generates the PolForge "Variant 5" mark SVGs (original artwork, hand-authored paths).
 import sys, math
 OUT = sys.argv[1] if len(sys.argv) > 1 else '/workspace/soc_work/brand'
 
