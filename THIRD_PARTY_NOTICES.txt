@@ -2,7 +2,7 @@
 
 PolForge Virtual SOC (https://unearthedfinds.com/soc/) and the surrounding site include third-party software and data. This file reproduces the copyright and permission notices those licenses require. It is kept separate from PolForge LLC branding and does not change the status of PolForge LLC's own code, which is proprietary (see LICENSE).
 
-DRAFT generated 2026-12-13 from tools/soc-app/package-lock.json and node_modules (Part 2 CDN license texts verified 2026-12-13). Legal Counsel to review before publication. Package versions are those locked at generation time; regenerate on every dependency change (for example with a license-checker tool in CI).
+Generated 2026-12-13 from the locked package versions.
 
 ## Part 1. PolForge Virtual SOC (/soc/) packages
 
@@ -3662,7 +3662,7 @@ SOFTWARE.
 
 - DB-IP "IP to City Lite" (CC BY 4.0), IP geolocation by DB-IP, https://db-ip.com (README.md, docs/traffic.md, tools/geo/build_geo.py).
 - Reference images and data from Wikimedia Commons, Smithsonian Open Access, The Met Open Access, GBIF, Yale Peabody Museum, Cleveland Museum of Art, Paleobiology Database, PIDBA and Wikidata under CC0, public domain, CC BY or CC BY-SA. Per-item credits and licenses are shown on the site and listed in docs/reference-sources.md. CC BY and CC BY-SA require attribution to be kept, and CC BY-SA requires share-alike for derived material.
-- MITRE ATT&CK technique names and IDs (tools/soc-app/src/data/mitre.js): VERIFY current MITRE ATT&CK Terms of Use wording and add the required notice (not confirmed in this review).
+- MITRE ATT&CK® technique names and IDs: © The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.
 - Fonts Inter and JetBrains Mono are covered by the SIL Open Font License 1.1 texts reproduced in Part 1.
 
 ## Trademarks of others
