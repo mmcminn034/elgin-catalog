@@ -1,0 +1,991 @@
+[
+  {
+    "catalog_id": "ELG-001",
+    "category": "artifact",
+    "object_type": "Stemmed dart point",
+    "material": "Chert",
+    "color": "Cream/white, tan-orange streaks, reddish tip",
+    "length_mm": "80-85",
+    "width_mm": "25-28",
+    "thickness_mm": "7-8",
+    "measure_method": "Photo estimate",
+    "condition": "Complete",
+    "key_features": "Long narrow blade, weak shoulders, short straight stem, thin lenticular section, fine edge retouch",
+    "suggestion_1": "Nolan/Travis (Middle Archaic, ~4000-2500 BC)",
+    "suggestion_2": "Bulverde",
+    "suggestion_3": "",
+    "confidence": "Moderate",
+    "owner_observations": "Stem edges chipped and sharp, not ground (confirmed by owner)",
+    "open_questions": "Stem beveling? Possible heat treatment (red tip)",
+    "status": "Reviewed",
+    "photos": [
+      {
+        "path": "images/ELG-001/01.jpg",
+        "thumb": "images/ELG-001/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view",
+        "annotations": [
+          {
+            "type": "box",
+            "coords": [
+              0.76,
+              0.26,
+              0.91,
+              0.64
+            ],
+            "label": "Stem",
+            "explanation": "Hafting element at the base: a short, roughly straight-sided stem. It is not clearly expanding in this view.",
+            "links_to": {
+              "kind": "feature",
+              "ref": "Hafting element (stem or notches)"
+            }
+          },
+          {
+            "type": "arrow",
+            "coords": [
+              0.95,
+              0.8,
+              0.87,
+              0.62
+            ],
+            "label": "Stem edges chipped, not ground",
+            "explanation": "Small flake removals run along the stem edges. Mark confirmed by touch that they are sharp, not smoothed by grinding. Ground stems point toward Paleoindian/Early Archaic types, so their absence fits Nolan/Travis better.",
+            "links_to": {
+              "kind": "feature",
+              "ref": "Basal / stem grinding"
+            }
+          },
+          {
+            "type": "circle",
+            "coords": [
+              0.73,
+              0.67,
+              0.035
+            ],
+            "label": "Weak shoulder",
+            "explanation": "The outline steps in only slightly where blade meets stem: a weak shoulder, a trait listed for Nolan and Travis.",
+            "links_to": {
+              "kind": "candidate",
+              "ref": "travis"
+            }
+          },
+          {
+            "type": "arrow",
+            "coords": [
+              0.3,
+              0.88,
+              0.33,
+              0.7
+            ],
+            "label": "Long narrow blade, retouched edge",
+            "explanation": "The blade is long relative to its width, with fine retouch along the edge. Long narrow blades are typical of Middle Archaic Nolan/Travis points.",
+            "links_to": {
+              "kind": "candidate",
+              "ref": "nolan"
+            }
+          },
+          {
+            "type": "circle",
+            "coords": [
+              0.05,
+              0.52,
+              0.035
+            ],
+            "label": "Tip",
+            "explanation": "Intact pointed tip at the distal end."
+          },
+          {
+            "type": "circle",
+            "coords": [
+              0.5,
+              0.44,
+              0.07
+            ],
+            "label": "Flake scars",
+            "explanation": "Broad, overlapping flake scars across the face show deliberate bifacial thinning.",
+            "links_to": {
+              "kind": "feature",
+              "ref": "Bifacial flaking / flake scars"
+            }
+          }
+        ]
+      },
+      {
+        "path": "images/ELG-001/02.jpg",
+        "thumb": "images/ELG-001/02_thumb.jpg",
+        "view": "scale",
+        "label": "Scale view",
+        "annotations": [
+          {
+            "type": "box",
+            "coords": [
+              0.0,
+              0.19,
+              1.0,
+              0.36
+            ],
+            "label": "Ruler for scale",
+            "explanation": "Two rulers in the frame. The upper one has centimetre numbers about 0.083 of the frame width apart."
+          },
+          {
+            "type": "measure",
+            "coords": [
+              0.1,
+              0.63,
+              0.83,
+              0.63
+            ],
+            "label": "Length ≈ 85–90 mm (approx.)",
+            "explanation": "Tip to base, about 0.73 of the frame width ÷ ~0.083 per cm ≈ 8.8 cm. Approximate: the piece is not in the same plane as the ruler. The record keeps 80–85 mm until a caliper reading is taken.",
+            "links_to": {
+              "kind": "date",
+              "ref": "Typical Nolan/Travis length range (~45–110 mm) includes this size."
+            }
+          },
+          {
+            "type": "box",
+            "coords": [
+              0.66,
+              0.44,
+              0.84,
+              0.59
+            ],
+            "label": "Stem",
+            "explanation": "A short stem with straight to slightly contracting sides; it does not expand.",
+            "links_to": {
+              "kind": "feature",
+              "ref": "Hafting element (stem or notches)"
+            }
+          },
+          {
+            "type": "circle",
+            "coords": [
+              0.71,
+              0.59,
+              0.03
+            ],
+            "label": "Weak shoulder",
+            "explanation": "Slight step where the blade meets the stem.",
+            "links_to": {
+              "kind": "candidate",
+              "ref": "travis"
+            }
+          }
+        ]
+      },
+      {
+        "path": "images/ELG-001/03.jpg",
+        "thumb": "images/ELG-001/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-001/04.jpg",
+        "thumb": "images/ELG-001/04_thumb.jpg",
+        "view": "scale",
+        "label": "Scale view"
+      },
+      {
+        "path": "images/ELG-001/05.jpg",
+        "thumb": "images/ELG-001/05_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-001/06.jpg",
+        "thumb": "images/ELG-001/06_thumb.jpg",
+        "view": "back",
+        "label": "Back view"
+      },
+      {
+        "path": "images/ELG-001/07.jpg",
+        "thumb": "images/ELG-001/07_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-001/08.jpg",
+        "thumb": "images/ELG-001/08_thumb.jpg",
+        "view": "base",
+        "label": "Base view"
+      },
+      {
+        "path": "images/ELG-001/09.jpg",
+        "thumb": "images/ELG-001/09_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-001/10.jpg",
+        "thumb": "images/ELG-001/10_thumb.jpg",
+        "view": "case",
+        "label": "In display case"
+      }
+    ],
+    "era": "Middle Archaic"
+  },
+  {
+    "catalog_id": "ELG-002",
+    "category": "artifact",
+    "object_type": "Corner-notched dart point",
+    "material": "Chert (likely Edwards)",
+    "color": "Gray-lavender, mottled",
+    "length_mm": "60-70",
+    "width_mm": "35-40",
+    "thickness_mm": "8-10",
+    "measure_method": "Photo estimate (two readings disagree)",
+    "condition": "Complete",
+    "key_features": "Triangular blade, barbed shoulders, deep corner notches, expanding stem, fine serration one edge",
+    "suggestion_1": "Castroville (Late Archaic)",
+    "suggestion_2": "Marcos",
+    "suggestion_3": "Ensor",
+    "confidence": "Moderate-low",
+    "owner_observations": "",
+    "open_questions": "Base edge shape (straight/convex/concave); exact length",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-002/01.jpg",
+        "thumb": "images/ELG-002/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view",
+        "annotations": [
+          {
+            "type": "circle",
+            "coords": [
+              0.41,
+              0.315,
+              0.03
+            ],
+            "label": "Tip",
+            "explanation": "Pointed distal tip."
+          },
+          {
+            "type": "circle",
+            "coords": [
+              0.285,
+              0.52,
+              0.035
+            ],
+            "label": "Barb",
+            "explanation": "The shoulder extends down and out into a barb. Barbed shoulders are typical of Castroville and Marcos.",
+            "links_to": {
+              "kind": "candidate",
+              "ref": "castroville"
+            }
+          },
+          {
+            "type": "circle",
+            "coords": [
+              0.545,
+              0.515,
+              0.035
+            ],
+            "label": "Barb",
+            "explanation": "Second barb on the opposite shoulder.",
+            "links_to": {
+              "kind": "candidate",
+              "ref": "castroville"
+            }
+          },
+          {
+            "type": "arrow",
+            "coords": [
+              0.18,
+              0.6,
+              0.315,
+              0.555
+            ],
+            "label": "Corner notch",
+            "explanation": "A notch cut in at the corner between barb and stem. Corner notching (rather than side or basal notching) favours Castroville and Marcos over Ensor.",
+            "links_to": {
+              "kind": "feature",
+              "ref": "Notching (corner, side or basal)"
+            }
+          },
+          {
+            "type": "arrow",
+            "coords": [
+              0.64,
+              0.6,
+              0.495,
+              0.56
+            ],
+            "label": "Corner notch",
+            "explanation": "Matching notch on the other corner.",
+            "links_to": {
+              "kind": "feature",
+              "ref": "Notching (corner, side or basal)"
+            }
+          },
+          {
+            "type": "box",
+            "coords": [
+              0.33,
+              0.555,
+              0.49,
+              0.625
+            ],
+            "label": "Stem / base",
+            "explanation": "Short stem below the notches that widens toward the base, with a roughly straight base edge.",
+            "links_to": {
+              "kind": "candidate",
+              "ref": "marcos"
+            }
+          },
+          {
+            "type": "measure",
+            "coords": [
+              0.24,
+              0.31,
+              0.24,
+              0.625
+            ],
+            "label": "Length ≈ 53–55 mm (approx.)",
+            "explanation": "The tip-to-base span is about 0.31 of the frame height. The right-hand scale's numbers are about 0.06 of the height apart (the left scale's are 2.54× wider, so the right one is centimetres), giving ≈ 5.3 cm. Earlier photo readings gave 60–70 mm, so a caliper check is needed.",
+            "links_to": {
+              "kind": "date",
+              "ref": "Castroville points are typically larger (~50–110 mm); Marcos ~40–80 mm."
+            }
+          },
+          {
+            "type": "box",
+            "coords": [
+              0.64,
+              0.02,
+              0.86,
+              0.98
+            ],
+            "label": "Ruler for scale",
+            "explanation": "Folding ruler with inch (left) and cm (right) scales."
+          }
+        ]
+      },
+      {
+        "path": "images/ELG-002/02.jpg",
+        "thumb": "images/ELG-002/02_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-002/03.jpg",
+        "thumb": "images/ELG-002/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-002/04.jpg",
+        "thumb": "images/ELG-002/04_thumb.jpg",
+        "view": "back",
+        "label": "Back view",
+        "annotations": [
+          {
+            "type": "circle",
+            "coords": [
+              0.845,
+              0.555,
+              0.035
+            ],
+            "label": "Tip",
+            "explanation": "Distal tip (piece rotated in this view)."
+          },
+          {
+            "type": "circle",
+            "coords": [
+              0.445,
+              0.42,
+              0.035
+            ],
+            "label": "Barb",
+            "explanation": "Barbed shoulder seen from the back.",
+            "links_to": {
+              "kind": "candidate",
+              "ref": "castroville"
+            }
+          },
+          {
+            "type": "circle",
+            "coords": [
+              0.255,
+              0.63,
+              0.035
+            ],
+            "label": "Barb",
+            "explanation": "The opposite barb.",
+            "links_to": {
+              "kind": "candidate",
+              "ref": "castroville"
+            }
+          }
+        ]
+      },
+      {
+        "path": "images/ELG-002/05.jpg",
+        "thumb": "images/ELG-002/05_thumb.jpg",
+        "view": "case",
+        "label": "In display case"
+      }
+    ],
+    "era": "Late Archaic"
+  },
+  {
+    "catalog_id": "ELG-003",
+    "category": "artifact",
+    "object_type": "Triangular biface",
+    "material": "Chert",
+    "color": "Pale cream-pink, tan mineral spots",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Complete",
+    "key_features": "Triangular outline, sharp tip, thin flat profile, edge retouch, straight base",
+    "suggestion_1": "Triangular knife/biface",
+    "suggestion_2": "Tortugas/Matamoros",
+    "suggestion_3": "Late-stage preform",
+    "confidence": "Low-moderate",
+    "owner_observations": "",
+    "open_questions": "Base close-up; size",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-003/01.jpg",
+        "thumb": "images/ELG-003/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      },
+      {
+        "path": "images/ELG-003/02.jpg",
+        "thumb": "images/ELG-003/02_thumb.jpg",
+        "view": "back",
+        "label": "Back view"
+      },
+      {
+        "path": "images/ELG-003/03.jpg",
+        "thumb": "images/ELG-003/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-003/04.jpg",
+        "thumb": "images/ELG-003/04_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-003/05.jpg",
+        "thumb": "images/ELG-003/05_thumb.jpg",
+        "view": "case",
+        "label": "In display case"
+      }
+    ],
+    "era": "Undetermined"
+  },
+  {
+    "catalog_id": "ELG-004",
+    "category": "artifact",
+    "object_type": "Small point",
+    "material": "Chert",
+    "color": "Blue-gray",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Complete?",
+    "key_features": "Leaf/triangular outline, rounded base, fine edge retouch",
+    "suggestion_1": "Leaf-shaped biface / dart (period undetermined)",
+    "suggestion_2": "Resharpened knife tip",
+    "suggestion_3": "",
+    "confidence": "Low",
+    "owner_observations": "",
+    "open_questions": "Needs scaled multi-view photos",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-004/01.jpg",
+        "thumb": "images/ELG-004/01_thumb.jpg",
+        "view": "case",
+        "label": "In display case"
+      }
+    ],
+    "era": "Undetermined",
+    "context_notes": "Re-review 2026-10-16: refined from \"Late Archaic triangular/leaf dart\". Leaf-shaped outline with no diagnostic haft, so the Late Archaic dating is not supported."
+  },
+  {
+    "catalog_id": "ELG-005",
+    "category": "artifact",
+    "object_type": "Large biface",
+    "material": "Chert",
+    "color": "Cream-white",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Complete?",
+    "key_features": "Broad asymmetric outline, some cortex",
+    "suggestion_1": "Large biface, possible preform (knife use unconfirmed)",
+    "suggestion_2": "Scraper",
+    "suggestion_3": "Large preform",
+    "confidence": "Low",
+    "owner_observations": "",
+    "open_questions": "Needs scaled multi-view photos; use-wear check",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-005/01.jpg",
+        "thumb": "images/ELG-005/01_thumb.jpg",
+        "view": "case",
+        "label": "In display case"
+      }
+    ],
+    "era": "Undetermined",
+    "context_notes": "Re-review 2026-10-16: refined from \"Knife\". Thick, irregular edges and no visible use-wear. A preform scores close to a knife."
+  },
+  {
+    "catalog_id": "ELG-006",
+    "category": "artifact",
+    "object_type": "Flake / flake tool",
+    "material": "Chert (likely Edwards)",
+    "color": "Translucent gray-brown, white inclusions",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Fragment",
+    "key_features": "Cortex on one face, notched edge",
+    "suggestion_1": "Debitage",
+    "suggestion_2": "Expedient flake tool",
+    "suggestion_3": "",
+    "confidence": "Moderate (human-made); Low (tool)",
+    "owner_observations": "",
+    "open_questions": "Magnifier check of notched edge for wear",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-006/01.jpg",
+        "thumb": "images/ELG-006/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      },
+      {
+        "path": "images/ELG-006/02.jpg",
+        "thumb": "images/ELG-006/02_thumb.jpg",
+        "view": "back",
+        "label": "Back view"
+      },
+      {
+        "path": "images/ELG-006/03.jpg",
+        "thumb": "images/ELG-006/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-006/04.jpg",
+        "thumb": "images/ELG-006/04_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      }
+    ],
+    "era": "Undetermined"
+  },
+  {
+    "catalog_id": "ELG-007",
+    "category": "rock",
+    "object_type": "Natural rose quartz pebble",
+    "material": "Rose quartz",
+    "color": "Pink",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Whole",
+    "key_features": "Smooth water-rounded, no flake scars seen",
+    "suggestion_1": "Natural rose quartz pebble (water-worn)",
+    "suggestion_2": "Quartzite pebble",
+    "suggestion_3": "Hammerstone/polisher (unlikely: no pecking or polish seen)",
+    "confidence": "Moderate",
+    "owner_observations": "",
+    "open_questions": "Sharper photo; look for pecking or polish",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-007/01.jpg",
+        "thumb": "images/ELG-007/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      }
+    ],
+    "era": "Undetermined",
+    "category_note": "Moved from Artifacts to Rocks & Minerals in the 2026-10-16 re-review. Previous ID: Natural creek pebble.",
+    "category_kept": "rock",
+    "category_history": [
+      {
+        "from": "artifact",
+        "to": "rock",
+        "date": "2026-10-16",
+        "ts": "2026-10-16T16:40:00Z",
+        "reason": "Owner correction: re-review against the reference layers (previous ID: Natural creek pebble)"
+      }
+    ],
+    "context_notes": "Re-review 2026-10-16: reclassified from \"Natural creek pebble\". Water-rounded quartz pebble with no flake scars, pecking or polish. Artifact rules top out at 28%; it matches the rocks layer entries for rose quartz and natural pebbles."
+  },
+  {
+    "catalog_id": "ELG-008",
+    "category": "artifact",
+    "object_type": "Core",
+    "material": "Chert",
+    "color": "Translucent blue-gray, white speckles, cream cortex",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Whole",
+    "key_features": "Multiple flake scars meeting at ridges, partial cortex",
+    "suggestion_1": "Core / tested cobble",
+    "suggestion_2": "Natural fracture",
+    "suggestion_3": "",
+    "confidence": "Moderate",
+    "owner_observations": "",
+    "open_questions": "Look for strike points and ripple lines; size",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-008/01.jpg",
+        "thumb": "images/ELG-008/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      }
+    ],
+    "era": "Undetermined"
+  },
+  {
+    "catalog_id": "ELG-009",
+    "category": "artifact",
+    "object_type": "Biface fragment",
+    "material": "Chert",
+    "color": "Pale pink-lavender, darker pink spots",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Broken (squared base)",
+    "key_features": "Leaf-shaped, retouched edges, thick curved section, possible snap break",
+    "suggestion_1": "Broken biface/point tip",
+    "suggestion_2": "Scraper/knife",
+    "suggestion_3": "Mid-stage preform",
+    "confidence": "Low-moderate",
+    "owner_observations": "",
+    "open_questions": "Close-up of break surface; size; heat treatment?",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-009/01.jpg",
+        "thumb": "images/ELG-009/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      },
+      {
+        "path": "images/ELG-009/02.jpg",
+        "thumb": "images/ELG-009/02_thumb.jpg",
+        "view": "back",
+        "label": "Back view"
+      },
+      {
+        "path": "images/ELG-009/03.jpg",
+        "thumb": "images/ELG-009/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-009/04.jpg",
+        "thumb": "images/ELG-009/04_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-009/05.jpg",
+        "thumb": "images/ELG-009/05_thumb.jpg",
+        "view": "base",
+        "label": "Base view"
+      }
+    ],
+    "era": "Undetermined"
+  },
+  {
+    "catalog_id": "ELG-010",
+    "category": "artifact",
+    "object_type": "Biface fragment (tip section)",
+    "material": "Chert",
+    "color": "Cream-white, orange-brown staining, dark speckles",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Broken (straight snap base)",
+    "key_features": "Triangular outline, blunt/rounded tip, straight transverse break at base, thin-moderate section, light edge retouch",
+    "suggestion_1": "Distal (tip) fragment of a broken dart point or knife",
+    "suggestion_2": "Triangular biface/preform fragment",
+    "suggestion_3": "Scraper",
+    "confidence": "Low-moderate",
+    "owner_observations": "",
+    "open_questions": "Close-up of break surface; size; check tip for impact damage",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-010/01.jpg",
+        "thumb": "images/ELG-010/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      },
+      {
+        "path": "images/ELG-010/02.jpg",
+        "thumb": "images/ELG-010/02_thumb.jpg",
+        "view": "back",
+        "label": "Back view"
+      },
+      {
+        "path": "images/ELG-010/03.jpg",
+        "thumb": "images/ELG-010/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-010/04.jpg",
+        "thumb": "images/ELG-010/04_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-010/05.jpg",
+        "thumb": "images/ELG-010/05_thumb.jpg",
+        "view": "base",
+        "label": "Base view"
+      }
+    ],
+    "era": "Undetermined"
+  },
+  {
+    "catalog_id": "ELG-011",
+    "category": "artifact",
+    "object_type": "Biface fragment (tip section), serrated",
+    "material": "Chert",
+    "color": "Translucent blue-gray to lavender",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Broken (straight snap base)",
+    "key_features": "Finely serrated edges, pointed tip, thin flat lenticular section, snap break at wide end",
+    "suggestion_1": "Tip fragment of a serrated dart point (e.g., Darl/Bulverde-family)",
+    "suggestion_2": "Serrated knife fragment",
+    "suggestion_3": "",
+    "confidence": "Low-moderate",
+    "owner_observations": "",
+    "open_questions": "Size; break close-up; serration wear",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-011/01.jpg",
+        "thumb": "images/ELG-011/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      },
+      {
+        "path": "images/ELG-011/02.jpg",
+        "thumb": "images/ELG-011/02_thumb.jpg",
+        "view": "back",
+        "label": "Back view"
+      },
+      {
+        "path": "images/ELG-011/03.jpg",
+        "thumb": "images/ELG-011/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-011/04.jpg",
+        "thumb": "images/ELG-011/04_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-011/05.jpg",
+        "thumb": "images/ELG-011/05_thumb.jpg",
+        "view": "base",
+        "label": "Base view"
+      }
+    ],
+    "era": "Undetermined"
+  },
+  {
+    "catalog_id": "ELG-012",
+    "category": "artifact",
+    "object_type": "Flake tool / biface fragment",
+    "material": "Chert",
+    "color": "Pinkish-tan to gray",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Fragment",
+    "key_features": "Irregular outline with a deep concave notch on one side, multiple flake scars, thick irregular section",
+    "suggestion_1": "Notched flake tool (spokeshave)",
+    "suggestion_2": "Broken biface/preform fragment",
+    "suggestion_3": "Debitage",
+    "confidence": "Low",
+    "owner_observations": "",
+    "open_questions": "Size; magnifier check of concave notch edge for wear/retouch",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-012/01.jpg",
+        "thumb": "images/ELG-012/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      },
+      {
+        "path": "images/ELG-012/02.jpg",
+        "thumb": "images/ELG-012/02_thumb.jpg",
+        "view": "back",
+        "label": "Back view"
+      },
+      {
+        "path": "images/ELG-012/03.jpg",
+        "thumb": "images/ELG-012/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-012/04.jpg",
+        "thumb": "images/ELG-012/04_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-012/05.jpg",
+        "thumb": "images/ELG-012/05_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      }
+    ],
+    "era": "Undetermined"
+  },
+  {
+    "catalog_id": "ELG-013",
+    "category": "artifact",
+    "object_type": "Biface fragment (midsection/base)",
+    "material": "Chert",
+    "color": "Pale pink-cream",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Broken (snap break at one end)",
+    "key_features": "Roughly rectangular fragment, one straight snapped end, retouched edges, thin tapering wedge-shaped section",
+    "suggestion_1": "Midsection or base fragment of a broken dart point or knife",
+    "suggestion_2": "Biface thinning flake or preform fragment",
+    "suggestion_3": "Debitage",
+    "confidence": "Low",
+    "owner_observations": "",
+    "open_questions": "Size; break surface close-up; is the opposite end a finished base?",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-013/01.jpg",
+        "thumb": "images/ELG-013/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      },
+      {
+        "path": "images/ELG-013/02.jpg",
+        "thumb": "images/ELG-013/02_thumb.jpg",
+        "view": "back",
+        "label": "Back view"
+      },
+      {
+        "path": "images/ELG-013/03.jpg",
+        "thumb": "images/ELG-013/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-013/04.jpg",
+        "thumb": "images/ELG-013/04_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-013/05.jpg",
+        "thumb": "images/ELG-013/05_thumb.jpg",
+        "view": "base",
+        "label": "Base view"
+      }
+    ],
+    "era": "Undetermined"
+  },
+  {
+    "catalog_id": "ELG-014",
+    "category": "artifact",
+    "object_type": "Biface / flake tool",
+    "material": "Chert",
+    "color": "Translucent gray-pink to lavender",
+    "length_mm": "",
+    "width_mm": "",
+    "thickness_mm": "",
+    "measure_method": "Not measured",
+    "condition": "Complete?",
+    "key_features": "Broad, roughly square-oval outline, multiple flake scars over one face, flatter other face, thin plano-convex section, edges with small retouch",
+    "suggestion_1": "Unifacial or bifacial scraper / flake knife",
+    "suggestion_2": "Early-stage biface or preform",
+    "suggestion_3": "Large thinning flake (debitage)",
+    "confidence": "Low-moderate",
+    "owner_observations": "",
+    "open_questions": "Size; check edges for steep retouch or use polish; is the flat face a single flake scar?",
+    "status": "Draft",
+    "photos": [
+      {
+        "path": "images/ELG-014/01.jpg",
+        "thumb": "images/ELG-014/01_thumb.jpg",
+        "view": "front",
+        "label": "Front view"
+      },
+      {
+        "path": "images/ELG-014/02.jpg",
+        "thumb": "images/ELG-014/02_thumb.jpg",
+        "view": "back",
+        "label": "Back view"
+      },
+      {
+        "path": "images/ELG-014/03.jpg",
+        "thumb": "images/ELG-014/03_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-014/04.jpg",
+        "thumb": "images/ELG-014/04_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-014/05.jpg",
+        "thumb": "images/ELG-014/05_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-014/06.jpg",
+        "thumb": "images/ELG-014/06_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      },
+      {
+        "path": "images/ELG-014/07.jpg",
+        "thumb": "images/ELG-014/07_thumb.jpg",
+        "view": "edge",
+        "label": "Edge view"
+      }
+    ],
+    "era": "Undetermined"
+  }
+]

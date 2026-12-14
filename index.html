@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-brand="{name} — {motto}">UnEarthed Finds — Discover. Catalog. Preserve.</title>
+<meta name="description" content="UnEarthed Finds, the AI-Powered Catalog Tool: a research catalog of artifacts, fossils, rocks and minerals from anywhere in the world. AI suggestions are possibilities, not identifications.">
+<meta property="og:title" content="UnEarthed Finds" data-brand="{name}" data-brand-attr="content">
+<meta property="og:description" content="Discover. Catalog. Preserve. Artifacts, fossils, rocks and minerals from anywhere in the world.">
+<meta name="application-name" content="UnEarthed Finds" data-brand="{name}" data-brand-attr="content">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/brand/icon-32.png" type="image/png" sizes="32x32"><link rel="icon" href="assets/brand/icon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://unearthedfinds.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<!-- Search Console / Bing verification: paste the meta tags they give you here (or verify by DNS TXT at Porkbun instead).
+     e.g. <meta name="google-site-verification" content="..."> and <meta name="msvalidate.01" content="..."> -->
+<meta property="og:site_name" content="UnEarthed Finds">
+<meta name="twitter:title" content="UnEarthed Finds: Discover. Catalog. Preserve.">
+<meta name="twitter:description" content="Catalog your artifacts, fossils and minerals, and browse a free reference catalog of 1,100+ museum specimens. Free to try, no sign-up.">
+<meta name="twitter:image:alt" content="UnEarthed Finds">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"UnEarthed Finds","url":"https://unearthedfinds.com/","publisher":{"@type":"Organization","name":"PolForge, LLC"}},{"@type":"WebApplication","name":"UnEarthed Finds","url":"https://unearthedfinds.com/","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","description":"A research catalog for artifacts, fossils, rocks and minerals, with a free public reference catalog of museum specimens. AI suggestions are possibilities, not identifications.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free to try"}}]}</script>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://unearthedfinds.com/">
+<meta property="og:image" content="https://unearthedfinds.com/assets/brand/og-image.png">
+<meta property="og:image:alt" content="UnEarthed Finds">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://unearthedfinds.com/assets/brand/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap">
+<meta name="theme-color" content="#16110D">
+<link rel="stylesheet" href="assets/css/styles.css?v=ro-v9.18.2">
+<link rel="stylesheet" href="assets/css/redesign.css?v=ro-v9.18.2">
+<link rel="stylesheet" href="assets/css/rebuild.css?v=ro-v9.18.2">
+<link rel="stylesheet" href="assets/css/membership.css?v=ro-v9.18.2">
+<link rel="stylesheet" href="assets/css/site.css?v=ro-v9.18.2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<noscript><p><a href="reference/">Free Reference Catalog</a> · <a href="reference/artifacts.html">Artifacts</a> · <a href="reference/fossils.html">Fossils</a> · <a href="reference/minerals.html">Minerals</a> · <a href="reference/texas.html">Texas</a></p></noscript>
+<aside class="side-nav" aria-label="Sections">
+  <a class="side-brand" href="#/catalog" aria-label="UnEarthed Finds home"><span class="logo-swap side-logo" data-logo-spot="sidebar"><picture class="logo-d"><source srcset="assets/brand/icon.webp" type="image/webp"><img src="assets/brand/icon.png" alt="" width="44" height="44"></picture><picture class="logo-l"><source srcset="assets/brand/logo-light.webp" type="image/webp"><img src="assets/brand/logo-light.png" alt="" width="208" height="77"></picture></span><span class="side-words"><strong class="side-title" data-brand="{name}">UnEarthed Finds</strong><span class="side-sub side-motto" data-brand="{motto}">Discover. Catalog. Preserve.</span></span></a>
+  <nav aria-label="Main sections" class="side-main">
+    <a href="#/catalog" data-route="catalog"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 7.5 12 12l9-4.5L12 3zM3 7.5V16.5L12 21l9-4.5V7.5M12 12v9"/></svg>Catalog</a>
+    <a href="#/catalogs" data-route="catalogs" data-newcat class="newcat-link"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h7l2 2h7v11H4zM12 11v6M9 14h6"/></svg>New catalog</a>
+    <a href="#/review" data-route="review"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v13H4zM4 6l2-3h12l2 3M9 11h6"/></svg>Review</a>
+    <a href="#/add" data-route="add"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add Find</a>
+    <a href="#/library" data-route="library" class="needs-admin" hidden><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 11h7M9 15h7"/></svg>Reference Library</a>
+    <a href="#/experts" data-route="experts"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7M16.5 3.5l1 1.8 2 .3-1.5 1.4.4 2-1.9-1-1.9 1 .4-2-1.5-1.4 2-.3z"/></svg>Experts</a>
+    <a href="#/merch" data-route="merch"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 3 6l2 4 2-1v12h10V9l2 1 2-4-5-3c-.5 1.7-2 3-4 3S8.5 4.7 8 3z"/></svg>Merch</a>
+    <a href="#/membership" data-route="pricing"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17l-5.9 3.2 1.3-6.6L2.5 9l6.6-.8z"/></svg>Membership</a>
+    <a href="#/admin" data-route="admin" class="needs-admin" hidden><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/><path d="M9 12h6M12 9v6"/></svg>Owner admin</a>
+    <a href="#/settings" data-route="settings"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>Settings</a>
+  </nav>
+  <div class="side-group">
+    <button type="button" class="side-explore" data-explore aria-expanded="false" aria-controls="sideExplore"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Explore<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <nav aria-label="Explore" class="side-more" id="sideExplore" data-explore-group hidden><a href="#/discover" data-route="discover">Discover</a><a href="#/reference" data-route="reference">Reference catalog</a><a href="#/try" data-route="try" class="anon-only">Try it free</a><a href="#/learn" data-route="learn">Learn</a><a href="#/paydig" data-route="paydig">Pay dig sites</a><a href="#/timeline" data-route="timeline">Deep time</a><a href="#/people" data-route="people">People &amp; land</a><a href="#/labels" data-route="labels">Labels</a><a href="#/map" data-route="map" class="needs-editor" hidden>Map</a><a href="#/members" data-route="members" class="needs-user" hidden>Members</a><a href="#/profile" data-route="profile" class="needs-user" hidden>Profile</a><a href="#/about" data-route="about">About &amp; legal</a></nav>
+  </div>
+  <div class="side-foot"><button type="button" class="side-theme" data-theme-toggle aria-pressed="false">☾ Dark mode</button></div>
+  <div class="side-loc" role="note"><svg viewBox="0 0 24 24" class="lock" aria-hidden="true"><path d="M6 10V7a6 6 0 0 1 12 0v3M5 10h14v11H5z"/></svg><span><strong>Location</strong><br>Private</span><svg viewBox="0 0 24 24" class="shield" aria-label="Protected"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none"/></svg></div>
+  <p class="side-note">Exact find spots stay in an owner-only table and are never shown publicly.</p>
+  <p class="side-copy">© 2026 PolForge, LLC</p>
+</aside>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#/catalog" aria-label="UnEarthed Finds home" data-brand="{name} home" data-brand-attr="aria-label">
+      <picture data-logo-spot="topbar"><source srcset="assets/brand/icon.webp" type="image/webp"><img class="lockup-icon" src="assets/brand/icon.png" alt="" width="36" height="36"></picture><span class="brand-stack"><span class="brand-txt" data-brand="{name}">UnEarthed Finds</span><span class="brand-tag">Discover. Catalog. Preserve.</span></span>
+    </a>
+    <div class="tb-head"><span class="tb-title" id="tbTitle">Catalog</span><span class="id-pill" id="tbId" hidden></span></div>
+    <a class="btn primary add-cta" href="#/add" aria-label="Add find"><span aria-hidden="true">＋</span><span class="add-txt"> Add find</span></a>
+    <span class="sync-pill" id="syncPill" role="status">Offline copy</span>
+    <button id="authBtn" class="btn ghost" hidden>Sign in</button>
+    <span class="tb-user" id="tbUser" hidden><span class="tb-av" aria-hidden="true"></span><span class="tb-who"><strong></strong><span></span></span></span>
+    <button type="button" id="menuBtn" class="btn ghost icon menu-btn" aria-expanded="false" aria-controls="navMenu" aria-label="Menu"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    <nav aria-label="Primary" id="navMenu" class="nav-menu" hidden>
+      <div class="nav-brand" aria-hidden="true"><img src="assets/brand/icon-small.png" alt="" width="40" height="40"><span><strong>UnEarthed Finds</strong><em>Discover. Catalog. Preserve.</em></span></div>
+      <a href="#/catalog" data-route="catalog"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 7.5 12 12l9-4.5L12 3zM3 7.5V16.5L12 21l9-4.5V7.5M12 12v9"/></svg><span>Catalog</span></a>
+      <a href="#/catalogs" data-route="catalogs" data-newcat class="newcat-link"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h7l2 2h7v11H4zM12 11v6M9 14h6"/></svg><span>New catalog</span></a>
+      <a href="#/review" data-route="review"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v13H4zM4 6l2-3h12l2 3M9 11h6"/></svg><span>Review</span></a>
+      <a href="#/add" data-route="add"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add Find</span></a>
+      <a href="#/library" data-route="library" class="needs-admin" hidden><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 11h7M9 15h7"/></svg><span>Reference Library</span></a>
+      <a href="#/experts" data-route="experts"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7M16.5 3.5l1 1.8 2 .3-1.5 1.4.4 2-1.9-1-1.9 1 .4-2-1.5-1.4 2-.3z"/></svg><span>Experts</span></a>
+      <a href="#/merch" data-route="merch"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 3 6l2 4 2-1v12h10V9l2 1 2-4-5-3c-.5 1.7-2 3-4 3S8.5 4.7 8 3z"/></svg><span>Merch</span></a>
+      <a href="#/membership" data-route="pricing"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17l-5.9 3.2 1.3-6.6L2.5 9l6.6-.8z"/></svg><span>Membership</span></a>
+      <a href="#/admin" data-route="admin" class="needs-admin" hidden><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/><path d="M9 12h6M12 9v6"/></svg><span>Owner admin</span></a>
+      <a href="#/settings" data-route="settings"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Settings</span></a>
+      <button type="button" class="nav-item nav-explore" data-explore aria-expanded="false" aria-controls="navExplore"><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span class="nx-l">Explore</span> <span class="chev" aria-hidden="true">▾</span></button>
+      <div class="nav-sub" id="navExplore" data-explore-group hidden><a href="#/discover" data-route="discover">Discover</a>
+        <a href="#/reference" data-route="reference">Reference catalog</a>
+        <a href="#/try" data-route="try" class="anon-only">Try it free</a>
+        <a href="#/learn" data-route="learn">Learn</a>
+        <a href="#/paydig" data-route="paydig">Pay dig sites</a>
+        <a href="#/timeline" data-route="timeline">Deep time</a>
+        <a href="#/people" data-route="people">People &amp; land</a>
+        <a href="#/labels" data-route="labels">Labels</a>
+        <a href="#/map" data-route="map" class="needs-editor" hidden>Map</a>
+        <a href="#/members" data-route="members" class="needs-user" hidden>Members</a>
+        <a href="#/profile" data-route="profile" class="needs-user" hidden>Profile</a>
+        
+        <a href="#/about" data-route="about">About &amp; legal</a></div>
+      <hr aria-hidden="true">
+      <button type="button" id="menuAuth" class="nav-item">Sign in</button>
+      <button type="button" id="installBtn" class="nav-item" hidden>⤓ Add to home screen</button>
+      <button type="button" id="themeToggle" class="nav-item" aria-pressed="false" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </div>
+</header>
+<div class="notice" role="note"><div class="wrap"><strong>Research catalog.</strong> AI suggestions are possibilities for research, not identifications. No authenticity or value claims are made.</div></div>
+
+<div class="app-shell">
+<main id="main" class="wrap" tabindex="-1">
+  <div id="guestBanner" class="guest-banner" role="status" hidden></div>
+  <!-- HOME (landing) -->
+  <section id="view-home" class="view home-view" aria-labelledby="home-h" hidden>
+    <div class="landing" id="landing">
+      <span class="logo-swap landing-logo" data-logo-spot="hero"><picture class="logo-d"><source media="(max-width:640px)" srcset="assets/brand/logo-dark-stacked.webp" type="image/webp"><source srcset="assets/brand/icon.webp" type="image/webp"><img src="assets/brand/icon-512.png" alt="UnEarthed Finds logo" width="320" height="320"></picture><picture class="logo-l"><source media="(max-width:640px)" srcset="assets/brand/logo-light-stacked.webp" type="image/webp"><source srcset="assets/brand/icon-light-640.webp" type="image/webp"><img src="assets/brand/icon-light-640.png" alt="UnEarthed Finds logo" width="640" height="640"></picture></span>
+      <div class="landing-txt">
+        <h1 id="home-h" class="landing-word">UnEarthed Finds</h1>
+        <p class="landing-tag">Discover. Catalog. Preserve.</p>
+        <p class="landing-sub">Artifacts, fossils, rocks and minerals from anywhere in the world.</p>
+        <div class="landing-cta"><button type="button" class="btn lg warm-solid" data-auth-open="signin">Sign in</button><button type="button" class="btn lg warm-outline" data-auth-open="signup">Create account</button></div>
+        <p class="landing-try"><a class="btn lg" id="tryBtn" href="#/try" data-guest-try>Try it without an account</a><span class="help">Add up to 3 finds. They stay on your device. No email needed.</span></p>
+        <p class="landing-explore"><a href="#/discover">Explore finds →</a> <a href="#/reference">Free Reference Catalog →</a></p>
+      </div>
+    </div>
+    <section class="how-it-works" aria-labelledby="how-h"><h2 id="how-h">How it works</h2><ol class="how-steps">
+      <li><span class="how-n" aria-hidden="true">1</span><h3>Create a catalog</h3><p>Name it for a property, a trip or a collection. Your first one, “My Collection”, is made for you.</p></li>
+      <li><span class="how-n" aria-hidden="true">2</span><h3>Add a find</h3><p>Photos with a scale, measurements and notes. Exact locations stay private, always.</p></li>
+      <li><span class="how-n" aria-hidden="true">3</span><h3>Review the AI suggestion</h3><p>See ranked possibilities with the evidence for each, then <strong>Keep</strong> or <strong>Correct</strong> it.</p></li></ol>
+      <p class="how-plans help"><strong>Free:</strong> unlimited identifications, up to 5 private items (more are saved as public). <strong>Annual $29.99/yr</strong> or <strong>Lifetime $59.99</strong>: unlimited private items. <a href="#/membership">Compare plans</a></p></section>
+    <p class="privacy-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10V7a6 6 0 0 1 12 0v3M5 10h14v11H5z"/></svg> Exact find locations stay private and are never shown publicly.</p>
+  </section>
+  <!-- CATALOG -->
+  <section id="view-catalog" class="view" aria-labelledby="cat-h">
+    <h1 class="owner-h" id="cat-h">Your catalog</h1>
+    <div class="cat-bar" id="catBar"><label class="field cat-switch"><span>Catalog</span><select id="catSwitch" aria-label="Switch catalog"><option value="">All my catalogs</option></select></label>
+      <a class="btn small outline" href="#/catalogs" id="catManage">Rename / manage</a><button type="button" class="btn small primary" data-newcat-btn>＋ New catalog</button></div>
+    <div class="knap" aria-hidden="true"></div>
+    <h2 class="sec-h" id="browse" tabindex="-1">The collection</h2>
+    <div class="ctabs" role="tablist" aria-label="Collections">
+      <button class="ctab" role="tab" data-kind="artifact" aria-selected="true" aria-controls="grid"><span class="ci" aria-hidden="true">◆</span><span class="cl">Artifacts</span><span class="n" aria-label="finds">0</span></button>
+      <button class="ctab" role="tab" data-kind="fossil" aria-selected="false" aria-controls="grid" tabindex="-1"><span class="ci" aria-hidden="true">🐚</span><span class="cl">Fossils</span><span class="n" aria-label="finds">0</span></button>
+      <button class="ctab" role="tab" data-kind="rock" aria-selected="false" aria-controls="grid" tabindex="-1"><span class="ci" aria-hidden="true">💎</span><span class="cl">Rocks &amp; Minerals</span><span class="n" aria-label="finds">0</span></button>
+    </div>
+    <dl class="stats" id="stats"></dl>
+    <div class="toolbar" role="search">
+      <label class="field grow"><span class="sr-only">Search</span><input id="q" type="search" placeholder="Search ID, material, features, possibilities…"></label>
+      <label class="field"><span class="sr-only">Status</span><select id="fStatus"><option value="">All statuses</option><option value="_needs">⚑ Still needs review</option><option>Draft</option><option>Needs review</option><option>Reviewed</option><option>Verified</option></select></label>
+      <label class="field"><span class="sr-only">Type</span><select id="fCat"><option value="">All types</option></select></label>
+      <label class="field"><span class="sr-only">Confidence</span><select id="fConf"><option value="">All confidence</option><option value="high">High</option><option value="moderate">Moderate</option><option value="low">Low</option></select></label>
+      <div class="tool-btns">
+        <button class="btn" id="exportCsv">Export CSV</button>
+        <button class="btn" id="exportJson">Export JSON</button>
+        <label class="check"><input type="checkbox" id="inclPrivate"> Include private location</label>
+      </div>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- WIZARD -->
+  <section id="view-add" class="view" aria-labelledby="add-h" hidden>
+    <div class="view-head"><h1 id="add-h">Add a find</h1><span class="muted" id="newId"></span></div>
+    <ol class="steps" id="steps" aria-label="Progress"></ol>
+    <form id="wizard" novalidate>
+      <fieldset class="step" data-step="0"><legend>What did you find?</legend>
+        <div class="kind-pick" role="radiogroup" aria-label="Category">
+          <label><input type="radio" name="category" value="artifact"><span class="kp-i" aria-hidden="true">◆</span><strong>Artifact</strong><span>Points, tools, flakes, cores: anything shaped by people.</span></label>
+          <label><input type="radio" name="category" value="fossil"><span class="kp-i" aria-hidden="true">🐚</span><strong>Fossil</strong><span>Ammonites, echinoids, oysters, shells, bone, petrified wood.</span></label>
+          <label><input type="radio" name="category" value="rock"><span class="kp-i" aria-hidden="true">💎</span><strong>Rock or mineral</strong><span>Chert, flint, quartzite, calcite, geodes, nodules.</span></label>
+        </div>
+        <p class="help">Not sure? Pick your best guess and note your doubts. The record can be moved later.</p>
+        <p class="err" data-err="kind"></p>
+      </fieldset>
+      <fieldset class="step" data-step="1" hidden><legend>Photos</legend>
+        <div id="shotList" class="shot-list" aria-label="Guided shot list"></div>
+        <p class="help install-hint" id="installHint" hidden></p>
+        <details class="more-photos"><summary>Add other photos from your library</summary>
+        <div class="tip">📏 <strong>Scale reminder:</strong> lay a ruler or scale bar beside the piece in every photo, shoot straight down, and include front, back, edge and base views.</div>
+        <div class="row">
+          <label class="field"><span>View tag for next photos</span><select id="pTag"><option>front</option><option>back</option><option>edge</option><option>base</option><option>scale</option></select></label>
+          <label class="field grow"><span>Choose photos <em class="req">*</em></span><input type="file" id="pFile" accept="image/*" multiple aria-describedby="pHelp"></label>
+        </div>
+        <p id="pHelp" class="help">Location data (EXIF/GPS) is removed: each photo is re-drawn through a canvas before it is stored.</p>
+        </details>
+        <div class="thumbs" id="thumbs"></div>
+        <p class="err" data-err="photos"></p>
+      </fieldset>
+      <fieldset class="step" data-step="2" hidden><legend>Measurements</legend>
+        <div class="seg" role="radiogroup" aria-label="Measurement method">
+          <label><input type="radio" name="measure_method" value="Measured"> Measured (caliper/ruler)</label>
+          <label><input type="radio" name="measure_method" value="Estimated" checked> Estimated from photo</label>
+          <label><input type="radio" name="measure_method" value="Not measured"> Not measured</label>
+        </div>
+        <div class="row">
+          <label class="field"><span>Length (mm)</span><input name="length_mm" inputmode="decimal" placeholder="e.g. 62 or 60-70"></label>
+          <label class="field"><span>Width (mm)</span><input name="width_mm" inputmode="decimal"></label>
+          <label class="field"><span>Thickness (mm)</span><input name="thickness_mm" inputmode="decimal"></label>
+          <label class="field"><span>Weight (g)</span><input name="weight_g" inputmode="decimal"></label>
+        </div>
+        <p class="help">Rough numbers are fine. Type millimetres, or inches like <code>4 in</code> or <code>2.5"</code> (converted for you). Leave blank if you don't know.</p>
+<p class="err" data-err="measure"></p>
+      </fieldset>
+      <fieldset class="step" data-step="3" hidden><legend>Description</legend>
+        <div class="row">
+          <label class="field"><span>What is it? <em class="req">*</em> <span class="muted">(your best guess, e.g. “arrowhead”, “rock with rings”)</span></span><input name="object_type" list="catList" required></label>
+          <datalist id="catList"></datalist>
+          <label class="field"><span>Material <span class="muted">(if you know)</span></span><input name="material" placeholder="Chert, quartzite…"></label>
+          <label class="field"><span>Color</span><input name="color"></label>
+          <label class="field"><span>Condition</span><select name="condition"><option>Complete</option><option>Fragment</option><option>Broken (snap)</option><option>Unknown</option></select></label>
+        </div>
+        <div class="row" data-kind-only="fossil" hidden>
+          <label class="field"><span>Geologic period (guess)</span><select name="geologic_period"><option value="">Unknown</option><option>Cretaceous</option><option>Paleogene</option><option>Quaternary</option></select></label>
+          <label class="field grow"><span>Formation (guess)</span><input name="formation" placeholder="e.g. Austin Chalk, Taylor Group, Wilcox (if known)"></label>
+          <label class="field"><span>Preservation</span><select name="preservation"><option value="">Unknown</option><option>Original shell</option><option>Replaced (calcite/silica)</option><option>Internal mold (steinkern)</option><option>External mold / impression</option><option>Pyritized</option><option>Petrified (permineralized)</option></select></label>
+        </div>
+        <div class="tip" data-kind-only="fossil" hidden>🐚 <strong>Fossil tips:</strong> coiled with wavy suture lines suggests an ammonite; a five-part star pattern on a round shell suggests an echinoid (sea urchin); a thick, curled, cap-like shell suggests an oyster such as <em>Exogyra</em>. Photograph sutures, ribbing and both sides.</div>
+        <div class="row" data-kind-only="rock" hidden>
+          <label class="field"><span>Hardness (Mohs)</span><select name="hardness"><option value="">Not tested</option><option>&lt;2.5 (fingernail scratches)</option><option>2.5–5.5 (steel scratches)</option><option>~5.5 (barely scratches glass)</option><option>6–7 (scratches glass)</option><option>&gt;7</option></select></label>
+          <label class="field"><span>Luster</span><select name="luster"><option value="">Not noted</option><option>Waxy</option><option>Glassy (vitreous)</option><option>Dull / earthy</option><option>Metallic</option><option>Sugary / granular</option><option>Pearly</option></select></label>
+          <label class="field"><span>Streak</span><input name="streak" placeholder="Color on unglazed tile"></label>
+        </div>
+        <div class="tip" data-kind-only="rock" hidden>💎 <strong>Chert vs flint vs quartzite:</strong> chert and flint are both microcrystalline quartz (waxy, shell-like fracture, scratch glass); “flint” usually means dark nodular chert. Quartzite is metamorphosed sandstone with a sugary, grainy surface that breaks through the grains.</div>
+        <label class="field"><span>Key features</span><textarea name="key_features" rows="3"></textarea></label>
+        <div class="row">
+          <label class="field"><span>Date found</span><input type="date" name="date_found"></label>
+          <label class="field grow"><span>Find context</span><input name="context_notes" placeholder="Surface, creek bank, plowed field…"></label>
+        </div>
+        <div class="private-box">
+          <div class="private-h">🔒 Location — private by default</div>
+          <div class="row">
+            <label class="field"><span>Sharing level</span><select name="location_sharing"><option>Private</option><option>County</option><option>Fuzzed ~10 km</option></select></label>
+            <label class="field grow"><span>Property area / GPS (owner only)</span><input name="find_location_private" placeholder="e.g. creek bank, north field"></label>
+          </div>
+          <div class="cap-host" id="wizCapture"></div>
+          <button type="button" id="gpsBtn" hidden>legacy</button><p id="gpsMsg" hidden></p>
+          <label class="check"><input type="checkbox" name="landowner_permission" required> I had landowner permission (private land) <em class="req">*</em></label>
+          <label class="check"><input type="checkbox" name="public_land"> Found on public land</label>
+          <p class="help">Collecting on state or federal land is restricted or illegal; entries flagged as public land can’t be saved. If you encounter human remains or burial items, stop and contact the Texas Historical Commission.</p>
+        </div>
+        <p class="err" data-err="desc"></p>
+      </fieldset>
+      <fieldset class="step" data-step="4" hidden><legend>AI analysis <span class="muted">(research suggestions, not identifications)</span></legend>
+        <p class="tip" id="aiGuide"></p>
+        <div class="suggest-box"><button type="button" class="btn" id="suggestBtn">🧠 Suggest from my notes</button><span class="help">Scores reference types against what you entered, plus your verified examples.</span><div id="wizSuggest" aria-live="polite"></div><div id="wizSimilar"></div></div>
+        <div id="wizBanner" aria-live="polite"></div><div id="wizRegion" aria-live="polite"></div>
+        <p class="help">Ranked possibilities only. Never record a definitive identification, authenticity or value.</p>
+        <label class="field"><span id="s1">1. Most likely</span><input name="suggestion_1"></label>
+        <label class="field"><span>2. Alternative</span><input name="suggestion_2"></label>
+        <label class="field"><span>3. Alternative</span><input name="suggestion_3"></label>
+        <div class="row">
+          <label class="field"><span>Confidence</span><select name="confidence"><option selected>Low</option><option>Low-moderate</option><option>Moderate</option></select></label>
+          <label class="field grow"><span>Missing info that would help</span><input name="open_questions" placeholder="Base close-up, weight…"></label>
+        </div>
+      </fieldset>
+      <fieldset class="step" data-step="5" hidden><legend>Review &amp; save</legend>
+        <div class="mem-save" id="memSave">
+          <label class="field"><span>Find name <span class="muted">(your display title)</span></span><input name="title" maxlength="120" placeholder="e.g. Creek-bed dart point" autocomplete="off"></label>
+          <div class="row"><label class="field grow"><span>Catalog</span><select name="collection_id" id="wizCatalog"><option value="">My finds</option></select></label>
+          <label class="field"><span>Visibility</span><select name="visibility" id="wizVis"><option value="private">🔒 Private</option><option value="public">🌐 Public</option></select></label></div>
+          <div id="wizGate" aria-live="polite"></div>
+        </div>
+        <label class="field"><span>Owner observations &amp; corrections</span><textarea name="owner_observations" rows="3"></textarea></label>
+        <label class="field"><span>Status</span><select name="status"><option>Draft</option><option>Reviewed</option></select></label>
+        <div id="summary" class="summary"></div>
+      </fieldset>
+      <div class="wiz-nav">
+        <button type="button" class="btn" id="prev">← Back</button>
+        <span class="grow"></span>
+        <button type="button" class="btn primary" id="next">Next →</button>
+        <button type="submit" class="btn primary" id="save" hidden>Save find</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="view-timeline" class="view" aria-labelledby="tl-h" hidden>
+    <p class="kicker">Deep time</p><h1 id="tl-h">13,000 years of human history</h1>
+    <div class="tl-toggle" role="group" aria-label="Timeline scale"><button type="button" class="btn" data-mode="human" aria-pressed="true">Human eras (artifacts)</button><button type="button" class="btn" data-mode="geo" aria-pressed="false">Geologic eras (fossils)</button></div>
+    <p class="lede" id="tlLedeGeo" hidden>Long before people arrived, much of the collection's home region lay beneath shallow seas. These are simplified geologic periods for the rocks in this collection. Placement of fossils is a tentative hypothesis based on each record’s period guess.</p>
+    <p class="lede" id="tlLede">A simplified outline of the cultural periods archaeologists use for the collection's home region. Dates are approximate and vary between sources. <strong>Where finds appear below, the placement is tentative:</strong> it follows each find’s top research suggestion, not a confirmed identification.</p>
+    <div class="knap" aria-hidden="true"></div>
+    <ol class="timeline" id="timeline"></ol>
+    <section class="undetermined" aria-labelledby="und-h"><h2 id="und-h">Undetermined</h2><p class="help">Finds without a period-diagnostic suggestion yet: fragments, flakes, cores and pieces still awaiting better photos or measurements.</p><div class="tl-finds" id="undetermined"></div></section>
+  </section>
+
+  <!-- PEOPLE & LAND -->
+  <section id="view-people" class="view prose" aria-labelledby="pl-h" hidden>
+    <p class="kicker">People &amp; land</p><h1 id="pl-h">Acknowledging the land and its people</h1>
+    <p class="lede">Every find comes from land that is the ancestral homeland of Indigenous peoples. Where this collection began, that includes the Tonkawa, Coahuiltecan peoples, and others, who have lived there for more than 13,000 years; their descendants are still here today.</p>
+    <p>The objects in this catalog were made by people whose descendants are living communities. These objects are part of their heritage, not just curiosities or collectibles. We document them to learn and to keep a careful record, and we know our understanding is limited. Where we use type names and period labels, those are archaeologists’ categories, not the names or histories the makers’ descendants would necessarily use.</p>
+    <div class="knap" aria-hidden="true"></div>
+    <h2>Learn from the source</h2>
+    <ul class="links">
+      <li><a href="https://www.tonkawatribe.com" rel="noopener">Tonkawa Tribe of Oklahoma</a> <span class="muted">official tribal website</span></li>
+      <li><a href="https://thc.texas.gov/" rel="noopener">Texas Historical Commission</a> <span class="muted">state historic preservation office</span></li>
+      <li><a href="https://www.texasbeyondhistory.net" rel="noopener">Texas Beyond History</a> <span class="muted">public archaeology of Texas</span></li>
+    </ul>
+    <h2>Our ethics</h2>
+    <ul>
+      <li><strong>No selling.</strong> Nothing in this catalog is for sale, and we make no value claims.</li>
+      <li><strong>No burial items.</strong> We do not collect or catalog human remains or burial-associated objects. If they are encountered, we stop, leave them in place, and contact the Texas Historical Commission.</li>
+      <li><strong>Permission only.</strong> We collect only on private land with the landowner’s permission, never on public land.</li>
+      <li><strong>Report significant sites.</strong> We encourage reporting significant sites to state archaeologists (the Texas Historical Commission and TARL).</li>
+      <li><strong>Protect locations.</strong> Exact find locations stay private so sites aren’t disturbed.</li>
+    </ul>
+    <p class="help">If you are a member of a descendant community and would like something in this catalog changed or removed, we welcome that conversation.</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="view-about" class="view prose" aria-labelledby="about-h" hidden>
+    <h1 id="about-h">About &amp; methods</h1>
+    <p class="about-logo"><span class="logo-swap about-logo" data-logo-spot="about"><picture class="logo-l"><source srcset="assets/brand/logo-light.webp" type="image/webp"><img src="assets/brand/logo-light.png" alt="UnEarthed Finds" ></picture><picture class="logo-d"><source srcset="assets/brand/logo-dark.webp" type="image/webp"><img src="assets/brand/logo-dark.png" alt="UnEarthed Finds"></picture></span></p>
+    <p>UnEarthed Finds, the AI-Powered Catalog Tool, is a research record of surface finds from anywhere in the world: artifacts, fossils, and rocks &amp; minerals. Each entry documents material, measurements, photos and a short list of possible identifications, so the collection can be studied, corrected and, if the owner chooses, shared with researchers.</p>
+    <h2>Honest-AI principles</h2>
+    <ul>
+      <li><strong>Possibilities, not identifications.</strong> Suggestions are ranked options with a stated confidence level.</li>
+      <li><strong>Show the evidence.</strong> Each entry lists the features used and what is still missing (scale, base view, weight).</li>
+      <li><strong>The owner corrects the record.</strong> Hands-on observations (e.g. “stem edges chipped, not ground”) override photo-based guesses and are logged.</li>
+      <li><strong>Estimates are labeled.</strong> Every measurement says whether it was measured or estimated from a photo.</li>
+    </ul>
+    <h2>Disclaimers</h2>
+    <p>This catalog makes <strong>no claims about authenticity or monetary value</strong>. Type names and date ranges are general references from published regional typologies and should be confirmed by qualified archaeologists.</p>
+    <h2>Texas legal note</h2>
+    <ul>
+      <li>Collect only on <strong>private land with the landowner’s permission</strong>, and record that permission.</li>
+      <li>Collecting on <strong>public land</strong> (state or federal) is restricted or illegal.</li>
+      <li>If you find <strong>human remains or burial-associated items, stop</strong>, leave them in place, and contact the <a href="https://thc.texas.gov/" rel="noopener">Texas Historical Commission</a>.</li>
+      <li>Consider voluntarily reporting significant sites to the Texas Archeological Research Laboratory (TARL).</li>
+    </ul>
+    <h2 id="refsrc-h">Reference Sources</h2>
+    <p>AI suggestions compare your find with free, openly licensed references. Credits travel with every reference photo we show. These are look-alikes for research, not identifications.</p>
+    <ul class="ref-src-list">
+      <li><a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>: 274 reference photos (stone tools and artifact look-alikes, fossils, minerals, and natural rocks such as caliche and concretions that are often mistaken for artifacts). Only public-domain, CC0, CC BY and CC BY-SA files, each credited to its author with its license.</li>
+      <li><a href="https://paleobiodb.org" target="_blank" rel="noopener">The Paleobiology Database (PBDB)</a>: fossil taxon ranks and age ranges (48 Texas taxa). Data CC BY 4.0.</li>
+      <li><a href="https://www.si.edu/openaccess" target="_blank" rel="noopener">Smithsonian Open Access</a> (National Museum of Natural History: fossils and minerals, 17 images) and <a href="https://www.metmuseum.org/about-the-met/policies-and-documents/open-access" target="_blank" rel="noopener">The Met Open Access</a> (5 ground-stone objects). CC0, credited.</li>
+      <li><a href="https://pidba.utk.edu" target="_blank" rel="noopener">PIDBA, the Paleoindian Database of the Americas</a>: Paleoindian point measurements. CC BY 4.0.</li>
+      <li><a href="https://www.projectilepoints.net" target="_blank" rel="noopener">projectilepoints.net</a>, <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0) and <a href="https://www.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a>: type names, periods and regions (facts and links only).</li>
+      <li><a href="#/reference">Reference Catalog</a>: museum-held artifacts, fossils and minerals from the Yale Peabody Museum, Smithsonian NMNH (directly and via GBIF), The Met and the Cleveland Museum of Art. Images are CC0, and each record carries its own credit line and a link to the original.</li>
+      <li><a href="https://www.texasbeyondhistory.net" target="_blank" rel="noopener">Texas Beyond History</a>, the <a href="https://hcarcheology.org/wp-content/uploads/2023/04/Point-Typology-JBenedict4-9-2018.pdf" target="_blank" rel="noopener">Hill Country Archeological Association point typology</a> and Texas Archeological Society Bulletin 47: ages and type descriptions on the <a href="#/learn">Learn</a> page, restated in our own words. Link only.</li>
+      <li><a href="https://www.digitalatlasofancientlife.org" target="_blank" rel="noopener">Digital Atlas of Ancient Life</a> (Paleontological Research Institution): fossil identification pages. Link only: its atlases and encyclopedia are CC BY-NC-SA 4.0 (non-commercial), so we do not copy them.</li>
+      <li><a href="https://rruff.info" target="_blank" rel="noopener">RRUFF Project</a>: mineral photos and data. Link only; cite Lafuente, Downs, Yang &amp; Stone (2015), “The power of databases: the RRUFF project.”</li>
+      <li><a href="https://www.usgs.gov/programs/mineral-resources-program" target="_blank" rel="noopener">U.S. Geological Survey</a>: mineral and geology references. Link only.</li>
+      <li><a href="https://pugetsoundknappers.com/interesting_stuff/Point%20Database.html" target="_blank" rel="noopener">Puget Sound Knappers point database</a>: a large point-type image collection. Link only (its images come from many third parties).</li>
+    </ul>
+    <p class="help">Details, licenses and what we import: <a href="https://github.com/mmcminn034/elgin-catalog/blob/main/docs/reference-sources.md" target="_blank" rel="noopener">docs/reference-sources.md</a>.</p>
+    <h2 id="model-h">Model: how the AI learns</h2>
+    <div class="model-box">
+      <p>The analysis engine is deliberately simple and transparent. There is no hidden model and no data leaves your browser.</p>
+      <ol>
+        <li><strong>Reference knowledge base.</strong> <code>data/reference/points.json</code>, <code>fossils.json</code> and <code>rocks.json</code> list regional point types, common Cretaceous fossils and rocks/minerals, with their traits, typical sizes, dates and look-alikes.</li>
+        <li><strong>Scoring.</strong> Each candidate gets points for being one of your recorded possibilities, for traits found in the record’s text (negated phrases like “not ground” don’t count), and for a length in its typical range. It loses points for conflicting traits or an out-of-range size. Every score shows its reasons.</li>
+        <li><strong>Learning from you.</strong> When you mark a find <em>Reviewed</em> or use “Save as verified” in its analysis, it becomes a <strong>verified example</strong>. New finds whose features overlap a verified example of a type get a bonus, shown as “Matches N of your verified examples”. More confirmed examples mean better ranking for your collection.</li>
+        <li><strong>Limits.</strong> Confidence is capped at Moderate. Keyword matching can’t see the object, so photos, measurements and an expert’s eye still matter most.</li>
+      </ol>
+      <p class="help">Verified examples live in this browser (IndexedDB). Export them as <code>learned-examples.json</code> and commit to <code>data/learned/</code> in the repo so every device starts from the same library.</p>
+      <div id="modelPanel"></div>
+      <div id="learnPanel" class="learn-panel" aria-live="polite"></div>
+    </div>
+    <h2>GPS privacy summary</h2>
+    <ul>
+      <li>Exact location is <strong>private by default</strong> and never included in the published <code>data/catalog.json</code>.</li>
+      <li>Sharing levels: Private (owner only), County (county and state only), Fuzzed (~10 km area, fixed offset per site).</li>
+      <li>Photo EXIF/GPS is stripped by re-encoding each image in the browser before storage.</li>
+      <li>Exports leave location out unless you tick “Include private location”.</li>
+      <li>Your additions are stored only in your browser (IndexedDB); nothing is uploaded.</li>
+    </ul>
+  </section>
+  <!-- MAP (owners/editors only) -->
+  <section id="view-map" class="view" aria-labelledby="map-h" hidden>
+    <p class="kicker">Private</p><h1 id="map-h">Find map</h1>
+    <div id="mapGate"></div>
+    <div id="mapUi" hidden>
+      <div class="toolbar"><label class="field"><span class="sr-only">Category</span><select id="mapCat"><option value="">All categories</option><option value="artifact">Artifacts</option><option value="fossil">Fossils</option><option value="rock">Rocks &amp; Minerals</option></select></label>
+        <label class="field"><span class="sr-only">Era</span><select id="mapEra"><option value="">All eras</option></select></label><label class="check"><input type="checkbox" id="mapCluster" checked> Cluster pins</label><span class="muted" id="mapCount"></span></div>
+      <div id="findMap" class="find-map" role="region" aria-label="Map of private find locations"></div>
+      <p class="help">🔒 Only collection owners and editors can see this map. Pins come from the owner-only locations table and are never published.</p>
+    </div>
+  </section>
+  <!-- DISCOVER -->
+  <section id="view-discover" class="view" aria-labelledby="disc-h" hidden><p class="kicker">Explore</p><h1 id="disc-h">Discover public finds</h1>
+    <p class="lede">Browse finds that owners have made public. Locations are county / general area only. Exact find spots are never published.</p>
+    <p class="disclaimer" role="note">⚠ Research suggestions only, not identifications. No authenticity or value claims.</p><p class="dir-note">Looking for museum examples? Browse the free <a href="#/reference">Reference Catalog</a> of museum-held artifacts, fossils and minerals.</p><div id="discoverBody"></div></section>
+
+  <!-- PUBLIC FIND PAGE -->
+  <section id="view-find" class="view" aria-label="Find" hidden><div id="publicFind"></div></section>
+
+  <!-- LABELS -->
+  <section id="view-labels" class="view" aria-labelledby="lab-h" hidden>
+    <div class="no-print"><p class="kicker">Print</p><h1 id="lab-h">QR labels</h1>
+    <p class="lede">Print labels for specimen bags, trays or tags. Each QR code opens that find's public page.</p>
+    <div class="toolbar"><label class="field"><span>Format</span><select id="labFmt"><option value="avery5160">Avery 5160 / 8160 (2⅝″ × 1″, 30 per sheet)</option><option value="tag">Small tag (1½″ × ¾″, 60 per sheet)</option></select></label>
+      <label class="field"><span>Skip first labels (partly used sheet)</span><input id="labSkip" type="number" min="0" max="59" value="0" inputmode="numeric"></label>
+      <div class="tool-btns"><button class="btn" id="labAll">Select all</button><button class="btn" id="labNone">Clear</button><button class="btn primary" id="labPrint">🖨 Print labels</button></div></div>
+    <div class="lab-pick" id="labPick"></div></div>
+    <div class="sheet-wrap"><div id="labSheet" class="sheet"></div></div>
+  </section>
+  <!-- PROFILE -->
+  <section id="view-profile" class="view" aria-labelledby="prof-h" hidden><h1 id="prof-h">Your profile</h1><div id="profileBody"></div></section>
+  <!-- MEMBERS -->
+  <section id="view-members" class="view" aria-labelledby="mem-h" hidden><p class="kicker">Shared editing</p><h1 id="mem-h">Collection members</h1><div id="membersBody"></div></section>
+  <!-- PUBLIC COLLECTION -->
+  <section id="view-c" class="view" aria-labelledby="col-h" hidden><div id="collectionBody"></div></section>
+  <!-- PRICING -->
+  <section id="view-merch" class="view" aria-labelledby="merch-h" hidden><div id="merchBody"></div></section>
+  <section id="view-experts" class="view" aria-labelledby="exp-h" hidden><div id="expertsBody"></div></section>
+  <section id="view-try" class="view" aria-labelledby="try-h" hidden><div id="tryBody"></div></section>
+  <section id="view-learn" class="view" aria-labelledby="lg-h" hidden><div id="learnBody"></div></section>
+  <section id="view-reference" class="view" aria-labelledby="rc-h" hidden><div id="referenceBody"></div></section>
+  <section id="view-paydig" class="view" aria-labelledby="pd-h" hidden><div id="paydigBody"></div></section>
+  <section id="view-catalogs" class="view" aria-labelledby="cats-h" hidden><div id="catalogsBody"></div></section>
+  <section id="view-admin" class="view" aria-labelledby="adm-h" hidden><div id="adminBody"></div></section>
+  <section id="view-p" class="view" aria-label="Shared find" hidden><div id="sharedFind"></div></section>
+  <section id="view-pricing" class="view" aria-labelledby="price-h" hidden><div id="pricingBody"></div></section>
+  <!-- REVIEW QUEUE (redesign) -->
+  <section id="view-review" class="view" aria-labelledby="rq-h" hidden><p class="kicker">Workflow</p><h1 id="rq-h">Review queue</h1><p class="lede">Finds that still need your review, with the rules engine's earned confidence.</p><div id="reviewBody"></div></section>
+  <!-- REFERENCE LIBRARY (redesign) -->
+  <section id="view-library" class="view" aria-labelledby="lib-h" hidden><p class="kicker">Published typology</p><h1 id="lib-h">Reference Library</h1><p class="lede">Browse the published reference types the engine compares against. Filter by region, source and period. Links go to the original sources; no images are copied.</p><div id="libraryBody"></div></section>
+  <!-- SETTINGS (redesign) -->
+  <section id="view-settings" class="view" aria-labelledby="set-h" hidden><p class="kicker">Account</p><h1 id="set-h">Settings</h1><div id="settingsBody"></div></section>
+  <!-- LEGAL + CONTACT (footer links only; public) -->
+  <section id="view-privacy" class="view legal" aria-labelledby="priv-h" hidden><p class="kicker">Legal</p><h1 id="priv-h">Privacy Policy</h1><p class="help">Operator: PolForge, LLC · Last updated November 13, 2026</p>
+    <p>UnEarthed Finds is operated by PolForge, LLC.</p>
+    <p>We collect account information (email), catalog data you enter, photos you upload, and optional location data. Exact find locations are stored in an owner-only table and are never shown publicly or shared with other users.</p>
+    <p>Site statistics: to see how people find the site, we count page views in our own database. We record the page, the referring website's domain, campaign tags in the link (utm_*), a coarse device type, your approximate location (country and state or region only, never your city or exact location; our own database looks this up from your IP address and then discards the address), and an anonymous visitor code that changes every day. We do not use cookies or third-party analytics for this, we do not store IP addresses, and if your browser sends Do Not Track or Global Privacy Control we record nothing. IP geolocation by <a href="https://db-ip.com" target="_blank" rel="noopener">DB-IP</a> (CC BY 4.0).</p>
+    <p>We use this data solely to provide the catalog and AI research suggestions. AI suggestions are for research only and are not identifications, authenticity determinations, or value appraisals.</p>
+    <p>We do not sell your data. You may export or delete your account and data at any time from <a href="#/settings">Settings</a>.</p>
+    <p>Contact: contact via the site (see <a href="#/contact">Contact</a>).</p></section>
+  <section id="view-terms" class="view legal" aria-labelledby="terms-h" hidden><p class="kicker">Legal</p><h1 id="terms-h">Terms of Service</h1><p class="help">Operator: PolForge, LLC · Last updated November 13, 2026</p>
+    <p>By using UnEarthed Finds you agree that the service is a research catalog tool only.</p>
+    <p>AI suggestions are possibilities for research, not official identifications, authenticity claims, or value assessments.</p>
+    <p>You are responsible for the accuracy of data you enter and for complying with all applicable laws regarding finds, collecting, and land access.</p>
+    <p>We may suspend accounts that violate these terms or misuse the service.</p>
+    <p>Membership fees (if applicable) are non-refundable except as required by law.</p>
+    <p>PolForge, LLC may update these terms; continued use constitutes acceptance.</p></section>
+  <section id="view-refunds" class="view legal" aria-labelledby="ref-h" hidden><p class="kicker">Legal</p><h1 id="ref-h">Refund Policy</h1><p class="help">Operator: PolForge, LLC · Last updated November 13, 2026</p>
+    <p>Membership fees are generally non-refundable once access is granted.</p>
+    <p>If you experience a technical issue that prevents use of paid features, contact us within 7 days of purchase for review. We may issue a refund or credit at our discretion for verified technical failures.</p>
+    <p>Merchandise purchases (when available) follow standard return windows stated at checkout.</p></section>
+  <section id="view-contact" class="view legal" aria-labelledby="contact-h" hidden><p class="kicker">Help</p><h1 id="contact-h">Contact</h1><p class="help">UnEarthed Finds is operated by PolForge, LLC.</p>
+    <p>Please contact us via the site. There's no public email address yet.</p>
+    <ul><li>Questions about a find: open it and use <strong>Ask an Expert</strong> (signed in), or see the public <a href="#/experts">Texas expert resources</a>.</li>
+      <li>Account, membership or refund questions: sign in and use <strong>Settings</strong>; you can export or delete your data there at any time.</li>
+      <li>Sign-in links expire after 1 hour. If yours expired, request a new one from <strong>Sign in</strong>.</li></ul></section>
+</main>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="modal-card">
+    <div class="modal-head">
+      <div><p class="eyebrow" id="mId"></p><h2 id="mTitle"></h2></div>
+      <div class="modal-actions"><button class="btn" id="printBtn">Print record</button><button class="btn ghost icon" id="mClose" aria-label="Close">✕</button></div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Find details">
+      <button role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true">Overview</button>
+      <button role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" tabindex="-1">Measurements</button>
+      <button role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">AI analysis</button>
+      <button role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Review</button>
+    </div>
+    <div class="modal-body" id="mBody"></div>
+  </div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden><button class="btn icon lb-close" id="lbClose" aria-label="Close photo">✕</button><button class="btn icon lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button><figure><div class="mk-wrap" id="lbWrap"><img id="lbImg" alt=""></div><figcaption><span id="lbCap"></span> <button type="button" class="btn ghost lb-mk" id="lbMarks" aria-pressed="true">Evidence marks: on</button><div id="lbLegend"></div></figcaption></figure><button class="btn icon lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button></div>
+<dialog id="authDlg" aria-labelledby="authH"><div class="auth-card"><div class="auth-brand"><span class="logo-swap auth-logo" data-logo-spot="signin"><picture class="logo-l"><source srcset="assets/brand/logo-light.webp" type="image/webp"><img src="assets/brand/logo-light.png" alt="UnEarthed Finds" ></picture><picture class="logo-d"><source srcset="assets/brand/logo-dark-stacked.webp" type="image/webp"><img src="assets/brand/logo-dark-stacked.png" alt="UnEarthed Finds"></picture></span></div><div class="modal-head"><h2 id="authH">Your account</h2><button class="btn ghost icon" id="authClose" aria-label="Close">✕</button></div>
+  <p id="authState" class="help"></p>
+  <div id="authAlt" class="auth-alt" hidden>
+    <button type="button" class="btn g-btn" id="authGoogle" hidden><svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg> Continue with Google</button>
+    <div id="phoneBox" class="phone-box" hidden>
+      <form id="phoneForm" novalidate><label class="field"><span>Mobile number</span><input id="phoneNum" type="tel" inputmode="tel" autocomplete="tel" placeholder="(512) 555-0123" aria-describedby="phoneHelp"></label>
+        <p class="help" id="phoneHelp">US numbers by default. For other countries start with + and the country code. Message &amp; data rates may apply.</p>
+        <button class="btn primary" id="phoneSend">Text me a code</button></form>
+      <form id="codeForm" novalidate hidden><p class="help" id="codeSentTo"></p>
+        <label class="field"><span>6-digit code</span><input id="phoneCode" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" placeholder="123456" class="otp"></label>
+        <div class="row"><button class="btn primary" id="codeVerify">Verify &amp; sign in</button><button type="button" class="btn" id="codeResend" disabled>Resend code</button><button type="button" class="btn ghost" id="codeBack">Change number</button></div></form>
+      <p id="phoneMsg" class="help" aria-live="polite"></p>
+    </div>
+    <p class="or"><span>or use email</span></p>
+  </div>
+  <form id="authForm" novalidate><label class="field"><span>Email</span><input id="authEmail" type="email" autocomplete="email" required></label>
+    <label class="field"><span>Password <span class="muted">(optional with email link)</span></span><input id="authPw" type="password" autocomplete="current-password" minlength="8"></label>
+    <div class="row"><button type="button" class="btn primary" id="authMagic">Email me a sign-in link</button><button type="button" class="btn" id="authPwIn">Sign in with password</button><button type="button" class="btn" id="authSignUp">Create account</button></div></form>
+  <p id="authMsg" class="help" aria-live="polite"></p>
+  <p class="auth-guest anon-only"><button type="button" class="btn" data-guest-try>Try it without an account</button> <span class="help">Up to 3 finds, kept on this device only.</span></p>
+  <button type="button" class="btn" id="signOut" hidden>Sign out</button>
+  <p class="help">🔒 Exact find locations are stored only in an owner-only table and are never shown publicly.</p></div></dialog>
+<dialog id="aiDlg" aria-labelledby="aiH"><div class="auth-card ai-card"><div class="modal-head"><h2 id="aiH">AI photo analysis</h2><button class="btn ghost icon" id="aiClose" aria-label="Close">✕</button></div><div id="aiBody"></div></div></dialog>
+<div id="printArea" aria-hidden="true"></div>
+<footer class="site-footer"><div class="wrap"><span class="foot-owner">© 2026 PolForge, LLC</span><nav class="foot-legal" aria-label="Legal"><a href="#/privacy">Privacy Policy</a><span aria-hidden="true"> | </span><a href="#/terms">Terms of Service</a><span aria-hidden="true"> | </span><a href="#/refunds">Refund Policy</a><span aria-hidden="true"> | </span><a href="#/contact">Contact</a></nav></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.js" defer></script>
+<script src="assets/js/config.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/brand.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/cloud.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/traffic.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/score.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/prompt.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/matching.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/analysis.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/marks.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/retrieve.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/learning.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/region.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/corrections.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/features.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/membership.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/admin.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/paydig.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/refcatalog.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/learnguide.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/guest.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/aipre.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/stage2.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/s5.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/auth-options.js?v=ro-v9.18.2" defer></script>
+<dialog id="newCatDlg" aria-labelledby="newCatH"><form method="dialog" id="newCatForm"><h2 id="newCatH">New catalog</h2><label class="field"><span>Catalog name</span><input name="name" maxlength="80" required placeholder="e.g. Creek finds 2026"></label><p class="err" id="newCatMsg" role="alert"></p><div class="row"><button type="button" class="btn" value="cancel" data-close>Cancel</button><button class="btn primary" value="ok">Create catalog</button></div></form></dialog>
+<script src="assets/js/site.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/access.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/app.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/nav.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/redesign.js?v=ro-v9.18.2" defer></script>
+<script src="assets/js/shell.js?v=ro-v9.18.2" defer></script>
+</body>
+</html>
