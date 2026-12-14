@@ -1,11 +1,18 @@
 @import "tailwindcss";
 
 @theme {
+  /* ACCENT (single, centralized): refined copper/amber that matches the logo's forge spark.
+     Dark theme: 100-300 are text/icon tints, 400 is the solid (buttons, rings), 500-900 are deeper shades. */
+  --color-accent-50: #fff7ec; --color-accent-100: #fbe9cf; --color-accent-200: #f3d3a4; --color-accent-300: #e8b878; --color-accent-400: #e0a15a;
+  --color-accent-500: #d08a3c; --color-accent-600: #b0722e; --color-accent-700: #8a5724; --color-accent-800: #6b431d; --color-accent-900: #4a2e14;
+  /* NEUTRAL BASE: charcoal surfaces (page #0f1115, cards #1a1d23). Light theme re-maps these below. */
+  --color-slate-50: #f7f7f8; --color-slate-100: #eceef1; --color-slate-200: #d8dbe0; --color-slate-300: #b8bcc4; --color-slate-400: #9096a1;
+  --color-slate-500: #6b717c; --color-slate-600: #4a4f59; --color-slate-700: #343841; --color-slate-800: #252830; --color-slate-900: #1a1d23; --color-slate-950: #0f1115;
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-html { font-size: 100%; color-scheme: dark; --focus: #22d3ee; --glow1: rgba(6, 182, 212, 0.13); --glow2: rgba(34, 211, 238, 0.07); --page: #020617; --code-bg: rgba(0, 0, 0, 0.4); --dot: #67e8f9; }
+html { font-size: 100%; color-scheme: dark; --focus: #e0a15a; --glow1: rgba(208, 138, 60, 0.10); --glow2: rgba(224, 161, 90, 0.05); --page: #0f1115; --code-bg: rgba(0, 0, 0, 0.4); --dot: #e0a15a; }
 html { font-family: var(--font-sans); }
 button, input, select, textarea { font-family: inherit; }
 body { @apply bg-slate-950 text-slate-100 font-sans antialiased; font-size: 1rem; line-height: 1.55; }
@@ -20,17 +27,17 @@ body::before {
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
 
 @utility glass { @apply rounded-2xl border border-white/10 bg-slate-900/60 shadow-[0_8px_30px_rgba(0,0,0,0.35)] backdrop-blur-xl; }
-@utility glass-hover { @apply transition-colors duration-200 hover:border-cyan-400/40 hover:bg-slate-900/80; }
+@utility glass-hover { @apply transition-colors duration-200 hover:border-accent-400/40 hover:bg-slate-900/80; }
 @utility btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50; }
-@utility btn-primary { @apply btn bg-cyan-400 text-slate-950 hover:bg-cyan-300; }
+@utility btn-primary { @apply btn bg-accent-400 text-slate-950 hover:bg-accent-300; }
 @utility btn-ghost { @apply btn border border-white/15 bg-white/5 text-slate-100 hover:bg-white/10; }
 @utility btn-danger { @apply btn border border-red-400/40 bg-red-500/15 text-red-200 hover:bg-red-500/25; }
-@utility chip { @apply rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1.5 text-sm text-cyan-100 transition-colors hover:bg-cyan-400/20; }
+@utility chip { @apply rounded-full border border-accent-400/30 bg-accent-400/10 px-3 py-1.5 text-sm text-accent-100 transition-colors hover:bg-accent-400/20; }
 @utility label { @apply text-sm font-medium text-slate-300; }
 @utility muted { @apply text-slate-400; }
 .mono { font-family: var(--font-mono); }
 .skip-link { @apply sr-only; }
-.skip-link:focus { @apply not-sr-only fixed left-3 top-3 z-[100] rounded-lg bg-cyan-400 px-4 py-2 font-semibold text-slate-950; }
+.skip-link:focus { @apply not-sr-only fixed left-3 top-3 z-[100] rounded-lg bg-accent-400 px-4 py-2 font-semibold text-slate-950; }
 
 @keyframes pulse-dot { 0%, 100% { opacity: 1 } 50% { opacity: .35 } }
 .live-dot { animation: pulse-dot 1.6s ease-in-out infinite; }
@@ -80,16 +87,16 @@ html.light {
   --color-red-700: oklch(80.8% 0.114 19.571);
   --color-red-400: oklch(57.7% 0.245 27.325);
   --color-red-600: oklch(70.4% 0.191 22.216);
-  --color-amber-50: oklch(27.9% 0.077 45.635);
-  --color-amber-950: oklch(98.7% 0.022 95.277);
-  --color-amber-100: oklch(41.4% 0.112 45.904);
-  --color-amber-900: oklch(96.2% 0.059 95.617);
-  --color-amber-200: oklch(47.3% 0.137 46.201);
-  --color-amber-800: oklch(92.4% 0.12 95.746);
-  --color-amber-300: oklch(55.5% 0.163 48.998);
-  --color-amber-700: oklch(87.9% 0.169 91.605);
-  --color-amber-400: oklch(66.6% 0.179 58.318);
-  --color-amber-600: oklch(82.8% 0.189 84.429);
+  --color-yellow-50: oklch(27.9% 0.077 45.635);
+  --color-yellow-950: oklch(98.7% 0.022 95.277);
+  --color-yellow-100: oklch(41.4% 0.112 45.904);
+  --color-yellow-900: oklch(96.2% 0.059 95.617);
+  --color-yellow-200: oklch(47.3% 0.137 46.201);
+  --color-yellow-800: oklch(92.4% 0.12 95.746);
+  --color-yellow-300: oklch(55.5% 0.163 48.998);
+  --color-yellow-700: oklch(87.9% 0.169 91.605);
+  --color-yellow-400: oklch(66.6% 0.179 58.318);
+  --color-yellow-600: oklch(82.8% 0.189 84.429);
   --color-violet-50: oklch(28.3% 0.141 291.089);
   --color-violet-950: oklch(96.9% 0.016 293.756);
   --color-violet-100: oklch(38% 0.189 293.745);
@@ -116,11 +123,16 @@ html.light {
   color-scheme: light;
   --color-white: #0f172a;
   --color-slate-900: #ffffff;
-  --color-cyan-50: #164e63; --color-cyan-100: #164e63; --color-cyan-200: #155e75; --color-cyan-300: #0e7490; --color-cyan-400: #0e7490; --color-cyan-500: #0891b2;
-  --focus: #0e7490; --glow1: rgba(6, 182, 212, 0.16); --glow2: rgba(14, 116, 144, 0.06); --page: #f8fafc; --code-bg: #f1f5f9; --dot: #0e7490;
+  --color-accent-50: #3d2610; --color-accent-100: #4a2e12; --color-accent-200: #5f3a14; --color-accent-300: #7a4716; --color-accent-400: #9a5b1e; --color-accent-500: #b0722e;
+  --color-slate-950: #f7f7f5;
+  /* warning/medium severity uses yellow (kept apart from the copper accent) */
+  --color-yellow-50: oklch(28.6% 0.066 53.813); --color-yellow-950: oklch(98.7% 0.026 102.212); --color-yellow-100: oklch(42.1% 0.095 57.708); --color-yellow-900: oklch(97.3% 0.071 103.193);
+  --color-yellow-200: oklch(47.6% 0.114 61.949); --color-yellow-800: oklch(94.5% 0.129 101.54); --color-yellow-300: oklch(55.4% 0.135 66.442); --color-yellow-700: oklch(90.5% 0.182 98.111);
+  --color-yellow-400: oklch(68.1% 0.162 75.834); --color-yellow-600: oklch(85.2% 0.199 91.936);
+  --focus: #9a5b1e; --glow1: rgba(176, 114, 46, 0.10); --glow2: rgba(154, 91, 30, 0.05); --page: #f7f7f5; --code-bg: #f1efeb; --dot: #9a5b1e;
 }
 html.light .glass { background: rgba(255, 255, 255, 0.82); border-color: rgba(15, 23, 42, 0.12); box-shadow: 0 4px 18px rgba(15, 23, 42, 0.07); }
-html.light .btn-primary:hover { background: #155e75; }
+html.light .btn-primary:hover { background: #7a4716; }
 html.light body { color: #0f172a; }
 
 .code-block { background: var(--code-bg); }
@@ -131,14 +143,17 @@ html.light .code-block { border: 1px solid rgba(15, 23, 42, 0.12); }
 .skeleton { border-radius: 0.75rem; background: linear-gradient(90deg, rgba(148,163,184,.12) 25%, rgba(148,163,184,.26) 50%, rgba(148,163,184,.12) 75%); background-size: 200% 100%; animation: shimmer 1.6s linear infinite; }
 
 /* Live feed: brief highlight for new events */
-@keyframes feed-new { 0% { background: color-mix(in srgb, var(--color-cyan-400) 22%, transparent) } 100% { background: transparent } }
+@keyframes feed-new { 0% { background: color-mix(in srgb, var(--color-accent-400) 22%, transparent) } 100% { background: transparent } }
 .feed-new { animation: feed-new 3.5s ease-out 1; }
 .feed-row:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 
-/* Decorative brand mark behind the sign-in / landing content and the Value & Plans hero */
+/* Brand mark: Mark's original artwork, unaltered. A thin light rim + soft copper glow keeps the navy half readable on dark UI. */
+.brand-mark { filter: drop-shadow(0 0 1px rgba(255,255,255,.65)) drop-shadow(0 0 7px rgba(34,211,238,.28)); }
+html.light .brand-mark { filter: drop-shadow(0 1px 2px rgba(15,23,42,.25)); }
+/* Decorative brand mark behind the sign-in / landing content and the Value & Plans hero (texture, slightly desaturated) */
 .brand-backdrop { z-index: 0; display: grid; place-items: center; }
-.brand-backdrop svg { width: min(120vw, 760px); height: auto; opacity: .06; }
-html.light .brand-backdrop svg { opacity: .05; }
-.brand-backdrop-soft svg { opacity: .05; }
-html.light .brand-backdrop-soft svg { opacity: .04; }
-@media (max-width: 640px) { .brand-backdrop svg { width: 135vw; } }
+.brand-backdrop img { width: min(120vw, 760px); height: auto; opacity: .06; filter: saturate(.7); }
+html.light .brand-backdrop img { opacity: .055; }
+.brand-backdrop-soft img { opacity: .045; }
+html.light .brand-backdrop-soft img { opacity: .035; }
+@media (max-width: 640px) { .brand-backdrop img { width: 135vw; } }

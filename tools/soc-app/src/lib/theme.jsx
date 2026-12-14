@@ -10,7 +10,7 @@ function system() { return window.matchMedia && window.matchMedia('(prefers-colo
 function apply(t) {
   const r = document.documentElement
   r.classList.remove('light', 'dark'); r.classList.add(t); r.style.colorScheme = t
-  const m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', t === 'light' ? '#f8fafc' : '#020617')
+  const m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', t === 'light' ? '#f7f7f5' : '#0f1115')
 }
 
 export function ThemeProvider({ children }) {
@@ -32,6 +32,6 @@ export function ThemeProvider({ children }) {
 export function useChartColors() {
   const { isDark } = useTheme()
   return isDark
-    ? { sev: { critical: '#f87171', high: '#fb923c', medium: '#fbbf24', low: '#34d399' }, axis: '#cbd5e1', grid: 'rgba(255,255,255,.08)', tipBg: '#0f172a', tipBorder: 'rgba(255,255,255,.15)', tipText: '#e2e8f0', accent: '#22d3ee', empty: '#334155', cursor: 'rgba(34,211,238,.06)' }
-    : { sev: { critical: '#dc2626', high: '#ea580c', medium: '#d97706', low: '#059669' }, axis: '#334155', grid: 'rgba(15,23,42,.10)', tipBg: '#ffffff', tipBorder: 'rgba(15,23,42,.2)', tipText: '#0f172a', accent: '#0e7490', empty: '#cbd5e1', cursor: 'rgba(14,116,144,.08)' }
+    ? { sev: { critical: '#f87171', high: '#fb923c', medium: '#facc15', low: '#34d399' }, axis: '#c3c7ce', grid: 'rgba(255,255,255,.08)', tipBg: '#1a1d23', tipBorder: 'rgba(255,255,255,.15)', tipText: '#e4e6ea', accent: '#e0a15a', empty: '#343841', cursor: 'rgba(224,161,90,.07)' }
+    : { sev: { critical: '#dc2626', high: '#ea580c', medium: '#a16207', low: '#059669' }, axis: '#334155', grid: 'rgba(15,23,42,.10)', tipBg: '#ffffff', tipBorder: 'rgba(15,23,42,.2)', tipText: '#0f172a', accent: '#9a5b1e', empty: '#d6d3cd', cursor: 'rgba(154,91,30,.08)' }
 }

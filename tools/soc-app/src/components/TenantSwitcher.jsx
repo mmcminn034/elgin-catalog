@@ -5,11 +5,11 @@ import { riskColor } from '../data/sample.js'
 
 export function TenantBadge({ t, size = 32 }) {
   return (
-    <span aria-hidden="true" className="grid shrink-0 place-items-center rounded-lg font-bold" style={{ width: size, height: size, background: t.color, color: '#020617', fontSize: size * 0.4 }}>{t.initials}</span>
+    <span aria-hidden="true" className="grid shrink-0 place-items-center rounded-lg font-bold" style={{ width: size, height: size, background: t.color, color: '#0f1115', fontSize: size * 0.4 }}>{t.initials}</span>
   )
 }
 
-const PLAN = { Starter: 'border-slate-300/40 text-slate-200', Pro: 'border-cyan-300/50 text-cyan-200', Enterprise: 'border-violet-300/50 text-violet-200' }
+const PLAN = { Starter: 'border-slate-300/40 text-slate-200', Pro: 'border-accent-300/50 text-accent-200', Enterprise: 'border-violet-300/50 text-violet-200' }
 export const PlanBadge = ({ plan }) => <span className={'rounded-md border px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wide ' + PLAN[plan]}>{plan}</span>
 
 // Owner view only: searchable listbox with tenant initials, plan badge, risk colour + label, and an "All tenants (MSSP)" option.
@@ -45,7 +45,7 @@ export default function TenantSwitcher() {
     <div className="sm:relative" ref={box}>
       <button type="button" className="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 p-1 text-left hover:bg-white/10 sm:min-w-[14rem] sm:px-2.5 sm:py-1.5"
         aria-haspopup="listbox" aria-expanded={open} onClick={() => setOpen(!open)}>
-        {cur ? <TenantBadge t={cur} size={28} /> : <span className="grid h-7 w-7 place-items-center rounded-lg bg-cyan-400/20 text-cyan-200"><Layers size={16} aria-hidden="true" /></span>}
+        {cur ? <TenantBadge t={cur} size={28} /> : <span className="grid h-7 w-7 place-items-center rounded-lg bg-accent-400/20 text-accent-200"><Layers size={16} aria-hidden="true" /></span>}
         <span className="sr-only">Tenant: </span><span className="sr-only flex-1 truncate font-medium sm:not-sr-only sm:inline">{cur ? cur.name : 'All tenants'}</span>
         {cur && <span className="hidden sm:inline"><PlanBadge plan={cur.plan} /></span>}
         <ChevronDown size={16} aria-hidden="true" className="hidden sm:block" />
@@ -64,14 +64,14 @@ export default function TenantSwitcher() {
               const sel = o.id === tenantId
               return (
                 <li key={o.id} id={'opt-' + o.id} role="option" aria-selected={sel} onMouseEnter={() => setActive(i)} onClick={() => choose(o)}
-                  className={'flex cursor-pointer items-center gap-3 rounded-lg px-2 py-2 ' + (i === active ? 'bg-cyan-400/15' : '')}>
-                  {t ? <TenantBadge t={t} /> : <span className="grid h-8 w-8 place-items-center rounded-lg bg-cyan-400/20 text-cyan-200"><Layers size={16} aria-hidden="true" /></span>}
+                  className={'flex cursor-pointer items-center gap-3 rounded-lg px-2 py-2 ' + (i === active ? 'bg-accent-400/15' : '')}>
+                  {t ? <TenantBadge t={t} /> : <span className="grid h-8 w-8 place-items-center rounded-lg bg-accent-400/20 text-accent-200"><Layers size={16} aria-hidden="true" /></span>}
                   <span className="min-w-0 flex-1">
                     <span className="block truncate font-medium text-white">{o.name}</span>
                     {t ? <span className="flex items-center gap-2 text-sm text-slate-300"><PlanBadge plan={t.plan} /><span className="inline-block h-2 w-2 rounded-full" style={{ background: riskColor(t.risk) }} aria-hidden="true" />Risk {t.risk} · {t.riskLabel}</span>
                       : <span className="text-sm text-slate-300">Cross-tenant summary</span>}
                   </span>
-                  {sel && <Check size={16} className="text-cyan-300" aria-hidden="true" />}
+                  {sel && <Check size={16} className="text-accent-300" aria-hidden="true" />}
                 </li>
               )
             })}

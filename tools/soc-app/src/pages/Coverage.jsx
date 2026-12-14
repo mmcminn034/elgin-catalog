@@ -9,7 +9,7 @@ import PickTenant from '../components/PickTenant.jsx'
 const ST = {
   detected: { label: 'Detected', mark: '●', cls: 'border-red-300/50 bg-red-500/15 text-red-100' },
   covered: { label: 'Covered', mark: '✓', cls: 'border-emerald-300/40 bg-emerald-400/10 text-emerald-100' },
-  gap: { label: 'Gap', mark: '○', cls: 'border-amber-300/50 bg-amber-400/10 text-amber-100 border-dashed' },
+  gap: { label: 'Gap', mark: '○', cls: 'border-yellow-300/50 bg-yellow-400/10 text-yellow-100 border-dashed' },
 }
 
 export default function Coverage() {
@@ -34,14 +34,14 @@ export default function Coverage() {
           <div className="grid min-w-[1100px] grid-cols-10 gap-2">
             {TACTIC_ORDER.map((tac) => (
               <section key={tac} aria-label={tac + ' tactic'}>
-                <h3 className="mb-2 min-h-[2.75rem] border-b border-cyan-400/30 pb-1 text-sm font-semibold text-cyan-100">{tac}</h3>
+                <h3 className="mb-2 min-h-[2.75rem] border-b border-accent-400/30 pb-1 text-sm font-semibold text-accent-100">{tac}</h3>
                 <ul className="space-y-2">
                   {Object.entries(TECHNIQUES).filter(([, v]) => v.tactic === tac).map(([id, v]) => {
                     const s = ST[cov[id]]
                     return (
                       <li key={id}>
                         <button type="button" onClick={() => setSel(id)} aria-pressed={sel === id}
-                          className={'w-full rounded-lg border p-2 text-left text-sm transition-transform hover:-translate-y-0.5 ' + s.cls + (sel === id ? ' ring-2 ring-cyan-300' : '')}>
+                          className={'w-full rounded-lg border p-2 text-left text-sm transition-transform hover:-translate-y-0.5 ' + s.cls + (sel === id ? ' ring-2 ring-accent-300' : '')}>
                           <span className="mono block font-semibold"><span aria-hidden="true">{s.mark} </span>{id}</span>
                           <span className="block leading-snug">{v.name.replace(/^.*?: /, '')}</span>
                           <span className="mt-1 block text-xs font-semibold uppercase tracking-wide">{s.label}</span>

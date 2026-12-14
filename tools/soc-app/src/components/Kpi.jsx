@@ -25,7 +25,7 @@ export default function Kpi({ label, value, prev, unit = '', decimals = 0, lower
     <div className="glass glass-hover relative min-w-0 overflow-hidden p-4" data-testid="kpi">
       <div className="flex items-center justify-between gap-2">
         <h3 className="text-sm font-medium text-slate-300">{label}</h3>
-        {Icon && <Icon size={17} className="shrink-0 text-cyan-300" aria-hidden="true" />}
+        {Icon && <Icon size={17} className="shrink-0 text-accent-300" aria-hidden="true" />}
       </div>
       <p className="mt-2 text-3xl font-semibold tracking-tight text-white tabular-nums" aria-label={label + ': ' + (display ? display(value) : value.toLocaleString() + unit)}>{shown}</p>
       <div className="mt-2 flex items-end justify-between gap-2">

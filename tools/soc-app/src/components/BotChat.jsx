@@ -1,7 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { X, Send, Sparkles, ArrowRightLeft, MessageSquareText } from 'lucide-react'
+import { X, Send, Sparkles, ArrowRightLeft, MessageSquareText, ClipboardPlus } from 'lucide-react'
+import { useNavigate } from 'react-router-dom'
 import { useStore } from '../store.jsx'
+import { useRisks } from '../risks-store.jsx'
+import { suggestFromReply } from '../data/risks.js'
 import { useDialog } from '../lib/hooks.js'
 import { BOTS, botById } from '../data/bots.js'
 import { answer } from '../data/brain.js'
@@ -11,13 +14,15 @@ import { BotIcon } from './BotIcon.jsx'
 function Artifact({ a }) {
   const label = a.kind === 'kql' ? 'KQL' : a.kind === 'log' ? 'Log' : a.kind === 'mitre' ? 'MITRE' : a.label
   if (a.kind === 'kql' || a.kind === 'log') {
-    return <div><span className="text-sm text-slate-300">{a.label || label}</span><pre className="mono mt-1 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-white/10 code-block p-2.5 text-sm text-cyan-50">{a.text}</pre></div>
+    return <div><span className="text-sm text-slate-300">{a.label || label}</span><pre className="mono mt-1 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-white/10 code-block p-2.5 text-sm text-accent-50">{a.text}</pre></div>
   }
   return <span className="inline-flex items-center gap-1.5 rounded-md border border-white/15 bg-white/5 px-2 py-1 text-sm"><span className="text-slate-300">{a.label}:</span><span className="mono text-slate-100">{a.text}</span></span>
 }
 
 export default function BotChat() {
   const store = useStore()
+  const risksApi = useRisks()
+  const navigate = useNavigate()
   const { chatBot, setChatBot, tenant, tenantId, chats, pushChat, addActivity, toast } = store
   const bot = chatBot ? botById(chatBot) : null
   const key = tenantId + ':' + chatBot
@@ -33,7 +38,7 @@ export default function BotChat() {
     if (!q.trim() || typing || !tenant) return
     pushChat(key, { from: 'user', text: q })
     setTyping(true)
-    const ctx = { t: tenant, alerts: tenant.alerts, coverage: tenant.coverage }
+    const ctx = { t: tenant, alerts: tenant.alerts, coverage: tenant.coverage, risks: risksApi.getRisks(tenant.id) }
     const { response, handoff } = answer(chatBot, q, ctx)
     setTimeout(() => {
       setTyping(false)
@@ -63,22 +68,22 @@ export default function BotChat() {
               <BotIcon bot={bot} size={40} />
               <div className="min-w-0 flex-1">
                 <h2 id="chat-title" className="text-lg font-semibold text-white">{bot.name}</h2>
-                <p className="text-sm text-slate-300">{bot.title} · {tenant ? tenant.name : ''} · <span className="text-amber-100">Simulated demo</span></p>
+                <p className="text-sm text-slate-300">{bot.title} · {tenant ? tenant.name : ''} · <span className="text-yellow-100">Simulated demo</span></p>
               </div>
               <button type="button" onClick={() => setChatBot(null)} className="rounded-lg p-2 text-slate-200 hover:bg-white/10" aria-label={'Close chat with ' + bot.name}><X size={20} aria-hidden="true" /></button>
             </div>
-            <p id="chat-note" className="border-b border-white/10 bg-amber-300/5 px-4 py-2 text-sm text-amber-50">Simulated responses (no live AI). AI agents provide recommendations. Human approval is required for all actions.</p>
+            <p id="chat-note" className="border-b border-white/10 bg-yellow-300/5 px-4 py-2 text-sm text-yellow-50">Simulated responses (no live AI). AI agents provide recommendations. Human approval is required for all actions.</p>
 
             <div className="flex-1 space-y-4 overflow-y-auto p-4" role="log" aria-label="Conversation">
               {!msgs.length && (
                 <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4 text-slate-200">
-                  <p className="flex items-center gap-2 font-medium text-white"><Sparkles size={17} className="text-cyan-300" aria-hidden="true" />Hi, I'm your {bot.title}.</p>
+                  <p className="flex items-center gap-2 font-medium text-white"><Sparkles size={17} className="text-accent-300" aria-hidden="true" />Hi, I'm your {bot.title}.</p>
                   <p className="mt-1">{bot.does}</p>
                   <EmptyState icon={MessageSquareText} title="No conversation yet" className="pb-2 pt-6" action={<button type="button" className="btn-primary" onClick={() => ask(bot.chips[0])} disabled={typing}>{bot.chips[0]}</button>}>Pick a quick action, or type a question below.</EmptyState>
                 </div>
               )}
               {msgs.map((m, i) => {
-                if (m.from === 'user') return <div key={i} className="ml-auto max-w-[85%] rounded-2xl rounded-br-md bg-cyan-400 px-4 py-2 text-slate-950">{m.text}</div>
+                if (m.from === 'user') return <div key={i} className="ml-auto max-w-[85%] rounded-2xl rounded-br-md bg-accent-400 px-4 py-2 text-slate-950">{m.text}</div>
                 if (m.from === 'system') return <p key={i} className="flex items-center justify-center gap-2 text-sm text-violet-200"><ArrowRightLeft size={15} aria-hidden="true" />{m.text}</p>
                 const b = botById(m.bot)
                 return (
@@ -87,7 +92,9 @@ export default function BotChat() {
                     <p className="whitespace-pre-line text-slate-100">{m.text}</p>
                     {m.artifacts && m.artifacts.length > 0 && <div className="mt-3 flex flex-wrap gap-2">{m.artifacts.map((a, k) => <div key={k} className={a.kind === 'kql' || a.kind === 'log' ? 'w-full' : ''}><Artifact a={a} /></div>)}</div>}
                     <WhyTrail why={m.why} id={key + '-' + i} />
-                    {m.alertId && <button type="button" className="mt-2 text-sm text-cyan-200 underline underline-offset-2" onClick={() => { const a = tenant.alerts.find((x) => x.id === m.alertId); setChatBot(null); setTimeout(() => store.openAlert(a), 250) }}>Open alert {m.alertId}</button>}
+                    {m.alertId && <button type="button" className="mt-2 text-sm text-accent-200 underline underline-offset-2" onClick={() => { const a = tenant.alerts.find((x) => x.id === m.alertId); setChatBot(null); setTimeout(() => store.openAlert(a), 250) }}>Open alert {m.alertId}</button>}
+                    {m.link && <button type="button" className="mt-2 mr-3 text-sm text-accent-200 underline underline-offset-2" onClick={() => { setChatBot(null); navigate(m.link.to) }}>{m.link.label}</button>}
+                    <button type="button" className="btn-ghost mt-3 !px-3 !py-1.5 text-sm" onClick={() => risksApi.openRiskDialog(tenant.id, suggestFromReply(m, m.bot, m.alertId ? tenant.alerts.find((x) => x.id === m.alertId) : null), 'finding')}><ClipboardPlus size={15} aria-hidden="true" />Add to Risk Register</button>
                     {m.followups && m.followups.length > 0 && <div className="mt-3 flex flex-wrap gap-2">{m.followups.map((f) => <button key={f} type="button" className="chip" onClick={() => ask(f)}>{f}</button>)}</div>}
                   </div>
                 )

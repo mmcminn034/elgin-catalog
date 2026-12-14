@@ -3,12 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" href="/soc/favicon.ico" sizes="16x16 32x32 48x48" />
-    <link rel="icon" type="image/svg+xml" href="/soc/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/soc/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/soc/favicon-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/soc/apple-touch-icon.png" />
     <meta property="og:image" content="https://unearthedfinds.com/soc/icon-512.png" />
     <meta property="og:title" content="PolForge Virtual SOC" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#020617" />
+    <meta name="theme-color" content="#0f1115" />
     <script>
       // Set the theme class before React loads (no flash of the wrong theme). Saved choice > system preference > dark.
       (function () {
@@ -16,7 +17,7 @@
         try { t = localStorage.getItem('polforge.theme'); } catch (e) {}
         if (t !== 'light' && t !== 'dark') t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
         var r = document.documentElement; r.classList.remove('dark', 'light'); r.classList.add(t); r.style.colorScheme = t;
-        var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', t === 'light' ? '#f8fafc' : '#020617');
+        var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', t === 'light' ? '#f7f7f5' : '#0f1115');
       })();
     </script>
 

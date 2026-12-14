@@ -1,7 +1,10 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { X, ShieldCheck, ArrowUpRight, CheckCircle2, UserCheck } from 'lucide-react'
+import { X, ShieldCheck, ArrowUpRight, CheckCircle2, UserCheck, ClipboardPlus, ClipboardCheck } from 'lucide-react'
+import { useNavigate } from 'react-router-dom'
 import { useStore } from '../store.jsx'
+import { useRisks } from '../risks-store.jsx'
+import { suggestFromAlert } from '../data/risks.js'
 import { useDialog, fmtAge } from '../lib/hooks.js'
 import { Severity, Status, Mitre, Confidence, WhyTrail, DemoNote } from './ui.jsx'
 import { botById } from '../data/bots.js'
@@ -19,7 +22,7 @@ function Confirm({ action, alert, onCancel, onConfirm }) {
   return (
     <div className="fixed inset-0 z-[80] grid place-items-center bg-black/60 p-4">
       <div ref={ref} role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-desc" className="glass w-full max-w-md bg-slate-900/95 p-6">
-        <h2 id="confirm-title" className="flex items-center gap-2 text-lg font-semibold text-white"><UserCheck size={20} className="text-cyan-300" aria-hidden="true" />Approve: {a.label} {alert.id}?</h2>
+        <h2 id="confirm-title" className="flex items-center gap-2 text-lg font-semibold text-white"><UserCheck size={20} className="text-accent-300" aria-hidden="true" />Approve: {a.label} {alert.id}?</h2>
         <p id="confirm-desc" className="mt-2 text-slate-300">
           {action === 'contain' ? 'Suggested action: ' + alert.recs[0].text + '. ' : ''}
           The bots only recommend. Nothing changes until a person approves. In this demo no real system is touched; the alert status changes to <strong className="text-white">{a.status}</strong>.
@@ -36,6 +39,9 @@ function Confirm({ action, alert, onCancel, onConfirm }) {
 export default function AlertDrawer() {
   const { selAlert: a, closeAlert, updateAlert, toast, tenants, view } = useStore()
   const [pending, setPending] = useState(null)
+  const risksApi = useRisks()
+  const navigate = useNavigate()
+  const existing = a ? risksApi.riskForAlert(a.tenantId, a.id) : null
   const ref = useDialog(!!a && !pending, () => { if (!pending) closeAlert() })
   const tenant = a ? tenants.find((t) => t.id === a.tenantId) : null
 
@@ -67,17 +73,17 @@ export default function AlertDrawer() {
 
             <div className="flex-1 space-y-6 overflow-y-auto p-5">
               <section aria-labelledby="sec-analysis">
-                <h3 id="sec-analysis" className="mb-2 font-semibold text-cyan-100">Bot analysis <span className="text-sm font-normal text-slate-300">· {botById(a.assignee).name} · AI-suggested, analyst review required</span></h3>
+                <h3 id="sec-analysis" className="mb-2 font-semibold text-accent-100">Bot analysis <span className="text-sm font-normal text-slate-300">· {botById(a.assignee).name} · AI-suggested, analyst review required</span></h3>
                 <p className="text-slate-200">{a.analysis}</p>
               </section>
 
               <section aria-labelledby="sec-mitre">
-                <h3 id="sec-mitre" className="mb-2 font-semibold text-cyan-100">MITRE ATT&CK techniques</h3>
+                <h3 id="sec-mitre" className="mb-2 font-semibold text-accent-100">MITRE ATT&CK techniques</h3>
                 <ul className="space-y-1">{a.techniques.map((t) => <li key={t}><Mitre id={t} /></li>)}</ul>
               </section>
 
               <section aria-labelledby="sec-recs">
-                <h3 id="sec-recs" className="mb-2 font-semibold text-cyan-100">Recommended actions</h3>
+                <h3 id="sec-recs" className="mb-2 font-semibold text-accent-100">Recommended actions</h3>
                 <ol className="space-y-3">
                   {a.recs.map((r, i) => (
                     <li key={i} className="rounded-xl border border-white/10 bg-white/[0.03] p-3">
@@ -86,31 +92,38 @@ export default function AlertDrawer() {
                     </li>
                   ))}
                 </ol>
+                <div className="mt-3 flex flex-wrap items-center gap-2">
+                  {existing
+                    ? <><span className="inline-flex items-center gap-1.5 text-slate-200"><ClipboardCheck size={17} className="text-emerald-300" aria-hidden="true" />Logged as <span className="mono font-semibold">{existing.id}</span></span>
+                      <button type="button" className="btn-ghost !px-3 !py-1.5 text-sm" onClick={() => { const tid = a.tenantId, rid = existing.id; closeAlert(); navigate('/risks'); setTimeout(() => risksApi.openRisk(tid, rid), 250) }}>View in Risk Register</button></>
+                    : <button type="button" className="btn-ghost" onClick={() => risksApi.openRiskDialog(a.tenantId, suggestFromAlert(a, a.assignee), 'finding')}><ClipboardPlus size={17} aria-hidden="true" />Add to Risk Register</button>}
+                  <span className="text-sm text-slate-300">A person approves before anything is logged.</span>
+                </div>
               </section>
 
               <section aria-labelledby="sec-ent">
-                <h3 id="sec-ent" className="mb-2 font-semibold text-cyan-100">Affected entities</h3>
+                <h3 id="sec-ent" className="mb-2 font-semibold text-accent-100">Affected entities</h3>
                 <dl className="grid gap-2 sm:grid-cols-2">
                   {a.entities.map((e, i) => <div key={i} className="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2"><dt className="text-sm text-slate-300">{e.type}</dt><dd className="mono break-all text-slate-100">{e.value}</dd></div>)}
                 </dl>
               </section>
 
               <section aria-labelledby="sec-ev">
-                <h3 id="sec-ev" className="mb-2 font-semibold text-cyan-100">Evidence</h3>
+                <h3 id="sec-ev" className="mb-2 font-semibold text-accent-100">Evidence</h3>
                 <ul className="space-y-2">
                   {a.evidence.map((e, i) => (
                     <li key={i}><span className="text-sm uppercase tracking-wide text-slate-300">{e.kind === 'kql' ? 'KQL query' : 'Log line'}</span>
-                      <pre className="mono mt-1 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-white/10 code-block p-3 text-sm text-cyan-50">{e.text}</pre></li>
+                      <pre className="mono mt-1 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-white/10 code-block p-3 text-sm text-accent-50">{e.text}</pre></li>
                   ))}
                 </ul>
               </section>
 
               <section aria-labelledby="sec-tl">
-                <h3 id="sec-tl" className="mb-2 font-semibold text-cyan-100">Timeline</h3>
-                <ol className="relative space-y-3 border-l border-cyan-400/30 pl-5">
+                <h3 id="sec-tl" className="mb-2 font-semibold text-accent-100">Timeline</h3>
+                <ol className="relative space-y-3 border-l border-accent-400/30 pl-5">
                   {a.timeline.map((s, i) => (
                     <li key={i} className="relative">
-                      <span className="absolute -left-[26px] top-1.5 h-3 w-3 rounded-full border-2 border-cyan-300 bg-slate-950" aria-hidden="true" />
+                      <span className="absolute -left-[26px] top-1.5 h-3 w-3 rounded-full border-2 border-accent-300 bg-slate-950" aria-hidden="true" />
                       <p className="text-slate-100">{s.text}</p>
                       <p className="text-sm text-slate-300">{s.who} · {s.at === 0 ? 'just now' : fmtAge(s.at) + ' ago'}</p>
                     </li>

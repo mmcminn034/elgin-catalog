@@ -3,6 +3,9 @@ import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-d
 import { MotionConfig } from 'framer-motion'
 import { ThemeProvider } from './lib/theme.jsx'
 import { StoreProvider, useStore } from './store.jsx'
+import { RiskProvider } from './risks-store.jsx'
+import RiskDrawer from './components/RiskDrawer.jsx'
+import RiskDialog from './components/RiskDialog.jsx'
 import Layout from './components/Layout.jsx'
 import AlertDrawer from './components/AlertDrawer.jsx'
 import BotChat from './components/BotChat.jsx'
@@ -16,8 +19,10 @@ const Bots = lazy(() => import('./pages/Bots.jsx'))
 const Activity = lazy(() => import('./pages/Activity.jsx'))
 const Coverage = lazy(() => import('./pages/Coverage.jsx'))
 const Value = lazy(() => import('./pages/Value.jsx'))
+const Risks = lazy(() => import('./pages/Risks.jsx'))
+const Templates = lazy(() => import('./pages/Templates.jsx'))
 
-const TITLES = { '/overview': 'Overview', '/alerts': 'Alerts', '/bots': 'Bot Team', '/activity': 'Activity', '/coverage': 'ATT&CK Coverage', '/value': 'Value & Plans' }
+const TITLES = { '/overview': 'Overview', '/alerts': 'Alerts', '/bots': 'Bot Team', '/activity': 'Activity', '/coverage': 'ATT&CK Coverage', '/risks': 'Risk Register', '/templates': 'Templates', '/value': 'Value & Plans' }
 const BASE_TITLE = 'PolForge Virtual SOC — Your Virtual SOC Team, Powered by AI'
 function Title() {
   const { pathname } = useLocation()
@@ -41,11 +46,15 @@ function Shell() {
           <Route path="/bots" element={<Bots />} />
           <Route path="/activity" element={<Activity />} />
           <Route path="/coverage" element={<Coverage />} />
+          <Route path="/risks" element={<Risks />} />
+          <Route path="/templates" element={<Templates />} />
           <Route path="/value" element={<Value />} />
           <Route path="*" element={<Navigate to="/overview" replace />} />
         </Routes>
       </Suspense>
       <AlertDrawer />
+      <RiskDrawer />
+      <RiskDialog />
       <BotChat />
     </Layout>
   )
@@ -56,7 +65,7 @@ export default function App() {
     <ThemeProvider>
       <MotionConfig reducedMotion="user">
         <HashRouter>
-          <StoreProvider><Shell /></StoreProvider>
+          <StoreProvider><RiskProvider><Shell /></RiskProvider></StoreProvider>
         </HashRouter>
       </MotionConfig>
     </ThemeProvider>

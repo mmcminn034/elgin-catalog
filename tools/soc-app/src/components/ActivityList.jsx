@@ -66,7 +66,7 @@ export default function ActivityList({ limit = 50, filter, onClearFilter, contro
       {head}
       <div className="relative">
         {unseen > 0 && (
-          <button type="button" onClick={jump} className="absolute left-1/2 top-2 z-10 inline-flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-cyan-400 px-3.5 py-1.5 text-sm font-semibold text-slate-950 shadow-lg hover:bg-cyan-300">
+          <button type="button" onClick={jump} className="absolute left-1/2 top-2 z-10 inline-flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-accent-400 px-3.5 py-1.5 text-sm font-semibold text-slate-950 shadow-lg hover:bg-accent-300">
             <ArrowUp size={14} aria-hidden="true" />{unseen} new {unseen === 1 ? 'event' : 'events'}
           </button>
         )}
@@ -89,7 +89,7 @@ export default function ActivityList({ limit = 50, filter, onClearFilter, contro
                           <span className="text-sm text-slate-300">{b.title}</span>
                           <span className={'rounded-md border px-1.5 py-0.5 text-xs font-medium ' + type.cls}>{type.label}</span>
                           {al && <Severity s={al.severity} />}
-                          {isNew && <span className="rounded-md bg-cyan-400 px-1.5 py-0.5 text-xs font-bold tracking-wider text-slate-950">NEW</span>}
+                          {isNew && <span className="rounded-md bg-accent-400 px-1.5 py-0.5 text-xs font-bold tracking-wider text-slate-950">NEW</span>}
                         </span>
                         <span className="mt-0.5 block text-slate-100">
                           {a.kind === 'handoff' && <ArrowRightLeft size={14} className="mr-1 inline text-violet-300" aria-hidden="true" />}

@@ -7,12 +7,12 @@ import VeteranBadge from './VeteranBadge.jsx'
 import { ROLES, TOTAL_BASE, TOTAL_LOADED, MSSP, ILLUSTRATIVE, k, usd, range, money } from '../data/costs.js'
 
 export function IllustrativeLabel({ className = '' }) {
-  return <p className={'inline-block rounded-md border border-amber-300/50 bg-amber-400/10 px-2 py-0.5 text-sm text-amber-100 ' + className}>{ILLUSTRATIVE}</p>
+  return <p className={'inline-block rounded-md border border-yellow-300/50 bg-yellow-400/10 px-2 py-0.5 text-sm text-yellow-100 ' + className}>{ILLUSTRATIVE}</p>
 }
 
 export function MarketingHero() {
   return (
-    <section aria-labelledby="mkt-hero" className="glass relative isolate mb-6 overflow-hidden bg-gradient-to-br from-cyan-500/15 via-transparent to-violet-500/10 p-6 sm:p-8 lg:p-10">
+    <section aria-labelledby="mkt-hero" className="glass relative isolate mb-6 overflow-hidden bg-gradient-to-br from-accent-500/15 via-transparent to-violet-500/10 p-6 sm:p-8 lg:p-10">
       <BrandBackdrop className="brand-backdrop-soft" />
       <div className="relative z-10">
       <div className="flex flex-wrap items-center gap-3"><VeteranBadge size="lg" /></div>
@@ -34,7 +34,7 @@ function Bar({ label, icon: Icon, width, text, tone, children }) {
   return (
     <li>
       <div className="mb-1.5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <span className="flex items-center gap-2 font-semibold text-white"><Icon size={18} aria-hidden="true" className="text-cyan-300" />{label}</span>
+        <span className="flex items-center gap-2 font-semibold text-white"><Icon size={18} aria-hidden="true" className="text-accent-300" />{label}</span>
         <span className="text-slate-200">{text}</span>
       </div>
       <div className="h-9 w-full overflow-hidden rounded-lg border border-white/10 bg-white/[0.04]">
@@ -90,14 +90,14 @@ export function CostComparison() {
       <h3 className="mt-8 text-lg font-semibold text-white">Side-by-side comparison</h3>
       <ul className="mt-4 space-y-5" aria-label="Annual cost comparison">
         <Bar label="Human team (all six roles, fully loaded)" icon={Users} width={100} text={range(TOTAL_LOADED) + '+ per year'} tone="bg-slate-500/70 text-white" />
-        <Bar label="Traditional MSSP for SMBs" icon={Building2} width={msspWidth} text={'Typically ' + money(MSSP.month) + '+/month, about ' + money(MSSP.year) + '+/year'} tone="bg-amber-500/70 text-slate-950" />
+        <Bar label="Traditional MSSP for SMBs" icon={Building2} width={msspWidth} text={'Typically ' + money(MSSP.month) + '+/month, about ' + money(MSSP.year) + '+/year'} tone="bg-yellow-500/70 text-slate-950" />
         <li>
           <div className="mb-1.5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-            <span className="flex items-center gap-2 font-semibold text-white"><Bot size={18} aria-hidden="true" className="text-cyan-300" />PolForge Virtual SOC</span>
+            <span className="flex items-center gap-2 font-semibold text-white"><Bot size={18} aria-hidden="true" className="text-accent-300" />PolForge Virtual SOC</span>
             <span className="text-slate-200">Contact PolForge LLC for pricing</span>
           </div>
-          <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-cyan-400/50 bg-gradient-to-r from-cyan-400/25 to-cyan-400/5 p-3">
-            <span className="font-semibold text-cyan-100">Full virtual SOC team at a fraction of the cost</span>
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-accent-400/50 bg-gradient-to-r from-accent-400/25 to-accent-400/5 p-3">
+            <span className="font-semibold text-accent-100">Full virtual SOC team at a fraction of the cost</span>
             <ContactButton size="sm" />
           </div>
         </li>
@@ -127,8 +127,8 @@ export function TeamBuilder() {
           {ROLES.map((r) => {
             const checked = on.includes(r.id)
             return (
-              <label key={r.id} className={'flex cursor-pointer items-start gap-3 rounded-xl border p-3 transition-colors ' + (checked ? 'border-cyan-400/50 bg-cyan-400/10' : 'border-white/10 bg-white/[0.03] hover:bg-white/5')}>
-                <input type="checkbox" checked={checked} onChange={() => toggle(r.id)} className="mt-1 h-5 w-5 shrink-0 accent-cyan-400" />
+              <label key={r.id} className={'flex cursor-pointer items-start gap-3 rounded-xl border p-3 transition-colors ' + (checked ? 'border-accent-400/50 bg-accent-400/10' : 'border-white/10 bg-white/[0.03] hover:bg-white/5')}>
+                <input type="checkbox" checked={checked} onChange={() => toggle(r.id)} className="mt-1 h-5 w-5 shrink-0 accent-accent-400" />
                 <span className="min-w-0">
                   <span className="block font-medium text-white">{r.role}</span>
                   <span className="block text-sm text-slate-300">Midpoint, fully loaded: {usd(r.midpoint)} / year</span>
@@ -139,7 +139,7 @@ export function TeamBuilder() {
         </div>
       </fieldset>
       <div className="mt-5 grid gap-4 sm:grid-cols-2">
-        <div className="rounded-xl border border-cyan-400/30 bg-cyan-400/10 p-5">
+        <div className="rounded-xl border border-accent-400/30 bg-accent-400/10 p-5">
           <p className="text-slate-200">Human cost of {picked.length} selected {picked.length === 1 ? 'role' : 'roles'} (midpoints, fully loaded)</p>
           <p className="mt-1 text-4xl font-semibold tabular-nums text-white" aria-live="polite">{usd(total)}<span className="text-lg font-normal text-slate-300"> / year</span></p>
           {picked.length > 0 && <p className="mt-1 text-sm text-slate-300">Range: {k(lo)}–{k(hi)}+ per year, fully loaded</p>}
@@ -147,7 +147,7 @@ export function TeamBuilder() {
         <div className="flex flex-col justify-center rounded-xl border border-white/10 bg-white/[0.03] p-5">
           <p className="font-semibold text-white">PolForge Virtual SOC</p>
           <p className="mt-1 text-slate-300">Specialist AI agents for the roles you selected, at a fraction of the cost of hiring.</p>
-          <p className="mt-1 font-medium text-cyan-100">Contact PolForge LLC for pricing</p>
+          <p className="mt-1 font-medium text-accent-100">Contact PolForge LLC for pricing</p>
           <ContactButton size="sm" className="mt-3 self-start" />
         </div>
       </div>
@@ -159,7 +159,7 @@ export function TeamBuilder() {
 
 export function OverviewValueStrip() {
   return (
-    <section aria-labelledby="ov-value" className="glass mb-6 flex flex-col gap-4 bg-gradient-to-r from-cyan-500/10 to-transparent p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between">
+    <section aria-labelledby="ov-value" className="glass mb-6 flex flex-col gap-4 bg-gradient-to-r from-accent-500/10 to-transparent p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between">
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-2"><VeteranBadge /><h2 id="ov-value" className="sr-only">Value and company</h2></div>
         <p className="mt-2 font-semibold text-white">Enterprise-grade SOC coverage without enterprise SOC pricing</p>

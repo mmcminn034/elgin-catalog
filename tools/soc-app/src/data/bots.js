@@ -1,6 +1,6 @@
 // The six virtual SOC team members. Responses in the demo are simulated (see brain.js).
 export const BOTS = [
-  { id: 'ciso', name: 'CISO', title: 'Virtual CISO', icon: 'Crown', color: '#22d3ee', lc: '#0e7490',
+  { id: 'ciso', name: 'CISO', title: 'Virtual CISO', icon: 'Crown', color: '#e0a15a', lc: '#9a5b1e',
     does: 'Owns risk posture, board-ready reporting, policy and priorities. Turns alerts and findings into business risk and decisions.',
     outcomes: ['Daily and weekly risk summaries', 'Board / executive reports', 'Risk register and policy upkeep'],
     chips: ["Summarize today's risk", 'Draft the board update', 'What should we fix first?', 'Explain our risk score'] },
@@ -20,9 +20,9 @@ export const BOTS = [
     does: 'Turns hunt findings into detection rules, tunes noisy alerts and maps coverage to MITRE ATT&CK.',
     outcomes: ['New and tuned detection rules', 'False-positive reduction', 'ATT&CK coverage map'],
     chips: ['Show our ATT&CK coverage gaps', 'Tune the noisiest rule', 'Write a rule for MFA fatigue', 'False positive report'] },
-  { id: 'compliance', name: 'Compliance & Governance', title: 'GRC Specialist', icon: 'ScrollText', color: '#fbbf24', lc: '#b45309',
+  { id: 'compliance', name: 'Compliance & Governance', title: 'GRC Specialist', icon: 'ScrollText', color: '#2dd4bf', lc: '#0f766e',
     does: 'Maps controls to frameworks like NIST CSF 2.0, collects evidence and keeps audits and policies current.',
     outcomes: ['NIST CSF 2.0 gap map', 'Audit evidence packs', 'Policy reviews'],
-    chips: ['Map our NIST CSF gaps', 'Prepare audit evidence', 'Which policies are overdue?', 'Cyber insurance checklist'] },
+    chips: ['Map our NIST CSF gaps', 'Prepare audit evidence', 'Which policies are overdue?', 'Cyber insurance checklist', 'Show top risks'] },
 ]
 export const botById = (id) => BOTS.find((b) => b.id === id)

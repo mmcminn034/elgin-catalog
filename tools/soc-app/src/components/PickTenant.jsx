@@ -5,7 +5,7 @@ export default function PickTenant({ what }) {
   const { tenants, setTenantId } = useStore()
   return (
     <section className="glass mx-auto max-w-2xl p-8 text-center" aria-labelledby="pick">
-      <Lock size={28} className="mx-auto text-cyan-300" aria-hidden="true" />
+      <Lock size={28} className="mx-auto text-accent-300" aria-hidden="true" />
       <h1 id="pick" className="mt-3 text-2xl font-semibold text-white">Choose a tenant to view {what}</h1>
       <p className="mt-2 text-slate-300">Bots and coverage work inside one tenant's isolated scope.</p>
       <ul className="mt-6 grid gap-3 sm:grid-cols-3">

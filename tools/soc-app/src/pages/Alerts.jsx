@@ -65,15 +65,15 @@ export default function Alerts() {
             {rows.map((a) => {
               const t = tenants.find((x) => x.id === a.tenantId)
               return (
-                <tr key={a.tenantId + a.id} onClick={() => openAlert(a)} className="cursor-pointer border-b border-white/5 transition-colors hover:bg-cyan-400/5" data-testid="alert-row">
+                <tr key={a.tenantId + a.id} onClick={() => openAlert(a)} className="cursor-pointer border-b border-white/5 transition-colors hover:bg-accent-400/5" data-testid="alert-row">
                   {all && <td className="px-4 py-3"><span className="flex items-center gap-2"><TenantBadge t={t} size={22} />{t.name}</span></td>}
                   <td className="px-4 py-3"><Severity s={a.severity} /></td>
                   <td className="max-w-[22rem] px-4 py-3">
-                    <button type="button" className="text-left font-medium text-white hover:text-cyan-100" onClick={(e) => { e.stopPropagation(); openAlert(a) }}>{a.title}</button>
+                    <button type="button" className="text-left font-medium text-white hover:text-accent-100" onClick={(e) => { e.stopPropagation(); openAlert(a) }}>{a.title}</button>
                     <span className="mono block text-sm text-slate-300">{a.id}</span>
                   </td>
                   <td className="px-4 py-3 text-slate-200">{a.source}</td>
-                  <td className="px-4 py-3"><span className="mono text-cyan-100">{a.techniques[0]}</span><span className="block max-w-[14rem] truncate text-sm text-slate-300">{techName(a.techniques[0])}</span></td>
+                  <td className="px-4 py-3"><span className="mono text-accent-100">{a.techniques[0]}</span><span className="block max-w-[14rem] truncate text-sm text-slate-300">{techName(a.techniques[0])}</span></td>
                   <td className="px-4 py-3"><Status s={a.status} /></td>
                   <td className="px-4 py-3 text-slate-200">{botById(a.assignee).name}</td>
                   <td className="px-4 py-3 tabular-nums text-slate-200">{fmtAge(a.ageMin)}</td>

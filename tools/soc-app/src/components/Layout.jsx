@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
-import { Activity, Bot, Grid3x3, LayoutDashboard, LogOut, Menu, Siren, TrendingUp, X, Lock, Building2 } from 'lucide-react'
+import { Activity, Bot, Grid3x3, LayoutDashboard, LogOut, Menu, Siren, TrendingUp, X, Lock, Building2, ShieldAlert, FileText } from 'lucide-react'
 import { Logo } from './Logo.jsx'
 import TenantSwitcher, { TenantBadge, PlanBadge } from './TenantSwitcher.jsx'
 import ThemeToggle from './ThemeToggle.jsx'
@@ -18,6 +18,8 @@ const NAV = [
   { to: '/bots', label: 'Bot Team', icon: Bot },
   { to: '/activity', label: 'Activity', icon: Activity },
   { to: '/coverage', label: 'ATT&CK Coverage', icon: Grid3x3 },
+  { to: '/risks', label: 'Risk Register', icon: ShieldAlert },
+  { to: '/templates', label: 'Templates', icon: FileText },
   { to: '/value', label: 'Value & Plans', icon: TrendingUp },
 ]
 
@@ -28,14 +30,14 @@ function Sidebar({ onNavigate }) {
     <nav aria-label="Main" className="flex h-full flex-col gap-1 p-3">
       {NAV.map(({ to, label, icon: Icon }) => (
         <NavLink key={to} to={to} onClick={onNavigate}
-          className={({ isActive }) => 'flex items-center gap-3 rounded-xl px-3 py-2.5 font-medium transition-colors ' + (isActive ? 'bg-cyan-400/15 text-cyan-100 ring-1 ring-cyan-400/30' : 'text-slate-300 hover:bg-white/5 hover:text-white')}>
+          className={({ isActive }) => 'flex items-center gap-3 rounded-xl px-3 py-2.5 font-medium transition-colors ' + (isActive ? 'bg-accent-400/15 text-accent-100 ring-1 ring-accent-400/30' : 'text-slate-300 hover:bg-white/5 hover:text-white')}>
           <Icon size={19} aria-hidden="true" />
           <span className="flex-1">{label}</span>
-          {to === '/alerts' && <span className="rounded-full bg-cyan-400/20 px-2 text-sm text-cyan-100" aria-label={openCount + ' open alerts'}>{openCount}</span>}
+          {to === '/alerts' && <span className="rounded-full bg-accent-400/20 px-2 text-sm text-accent-100" aria-label={openCount + ' open alerts'}>{openCount}</span>}
         </NavLink>
       ))}
       <div className="mt-auto space-y-3">
-        <div className="rounded-xl border border-cyan-400/25 bg-cyan-400/5 p-3">
+        <div className="rounded-xl border border-accent-400/25 bg-accent-400/5 p-3">
           <p className="font-semibold text-white">Ready to see it on your data?</p>
           <p className="mt-1 text-sm text-slate-300">Talk to PolForge about a walkthrough.</p>
           <ContactButton className="mt-3 w-full" onClick={onNavigate} />
@@ -57,7 +59,7 @@ function ViewToggle() {
       <span className="px-2 text-slate-300">Demo:</span>
       {['customer', 'owner'].map((v) => (
         <button key={v} type="button" aria-pressed={view === v} onClick={() => set(v)}
-          className={'rounded-md px-2.5 py-1 capitalize ' + (view === v ? 'bg-cyan-400 font-semibold text-slate-950' : 'text-slate-200 hover:bg-white/10')}>{v}</button>
+          className={'rounded-md px-2.5 py-1 capitalize ' + (view === v ? 'bg-accent-400 font-semibold text-slate-950' : 'text-slate-200 hover:bg-white/10')}>{v}</button>
       ))}
     </div>
   )
@@ -146,8 +148,10 @@ export default function Layout({ children }) {
           {children}
           <footer className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-5 text-sm text-slate-300 md:flex-row md:items-center md:justify-between">
             <div>
-              <p>PolForge Virtual SOC <span>{APP_VERSION}</span> · © PolForge LLC</p>
+              <p>PolForge™ Virtual SOC <span>{APP_VERSION}</span> · © 2026 PolForge LLC. All rights reserved.</p>
               <p>Demo with sample data. Bot responses in this demo are simulated. AI agents provide recommendations. Human approval is required for all actions.</p>
+              <p className="mt-1">All tenants, people, hosts, alerts and risks shown here are synthetic demo data, not real customer data.</p>
+              <p className="mt-1">Microsoft, Microsoft 365, Office 365, Entra, Defender, Exchange, SharePoint and OneDrive are trademarks of the Microsoft group of companies.</p>
               <VeteranBadge className="mt-2" />
             </div>
             <ViewToggle />

@@ -24,4 +24,4 @@ export function botState(bot, tenant) {
   }
 }
 export const STATUS_LABEL = { online: 'Online', busy: 'Working', standby: 'Standby' }
-export const STATUS_CLS = { online: 'text-emerald-200 border-emerald-300/40 bg-emerald-400/10', busy: 'text-amber-100 border-amber-300/40 bg-amber-400/10', standby: 'text-slate-300 border-slate-400/30 bg-slate-400/10' }
+export const STATUS_CLS = { online: 'text-emerald-200 border-emerald-300/40 bg-emerald-400/10', busy: 'text-yellow-100 border-yellow-300/40 bg-yellow-400/10', standby: 'text-slate-300 border-slate-400/30 bg-slate-400/10' }

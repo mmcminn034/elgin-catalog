@@ -2,8 +2,8 @@
 export const TYPES = {
   handoff: { label: 'Hand-off', cls: 'border-violet-400/40 bg-violet-400/10 text-violet-200' },
   human: { label: 'Approval', cls: 'border-emerald-400/40 bg-emerald-400/10 text-emerald-200' },
-  response: { label: 'Response', cls: 'border-amber-400/40 bg-amber-400/10 text-amber-200' },
-  triage: { label: 'Triage', cls: 'border-cyan-400/40 bg-cyan-400/10 text-cyan-200' },
+  response: { label: 'Response', cls: 'border-yellow-400/40 bg-yellow-400/10 text-yellow-200' },
+  triage: { label: 'Triage', cls: 'border-accent-400/40 bg-accent-400/10 text-accent-200' },
   hunt: { label: 'Hunt', cls: 'border-violet-400/40 bg-violet-400/10 text-violet-200' },
   detection: { label: 'Detection', cls: 'border-emerald-400/40 bg-emerald-400/10 text-emerald-200' },
   report: { label: 'Report', cls: 'border-slate-400/40 bg-slate-400/10 text-slate-200' },

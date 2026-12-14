@@ -2,6 +2,7 @@
 // selected by quick-action chip or keyword match. Every answer carries a confidence %, an evidence trail,
 // artifacts (log lines, KQL, entities, MITRE IDs) and follow-up chips.
 import { techName } from './mitre.js'
+import { scoreOf, ratingOf, isOpen, isOverdue } from './risks.js'
 
 const SEV = { critical: 4, high: 3, medium: 2, low: 1 }
 const open = (alerts) => alerts.filter((a) => a.status !== 'Closed')
@@ -101,6 +102,14 @@ export const INTENTS = {
     text: 'False-positive report for ' + t.name + ': ' + t.value.fpSuppressed.toLocaleString() + ' alerts suppressed by tuning this month (illustrative). Top sources: VPN egress travel, backup service logons, IT admin PowerShell.',
     confidence: 90, why: ['Suppression rules are reviewed every 30 days'], followups: ['Tune the noisiest rule'] }) },
 
+  risk_register: { owner: 'compliance', kw: /risk register|top risks|risk list|register/i, run: ({ t, risks = [] }) => {
+    const openR = risks.filter(isOpen).sort((a, b) => scoreOf(b.likelihood, b.impact) - scoreOf(a.likelihood, a.impact) || a.id.localeCompare(b.id))
+    const ch = openR.filter((r) => scoreOf(r.likelihood, r.impact) >= 10).length
+    const od = risks.filter(isOpen).flatMap((r) => r.actions).filter(isOverdue).length
+    return R({ text: t.name + ' Risk Register: ' + openR.length + ' open risks, ' + ch + ' rated High or Critical, ' + od + ' overdue actions.\nTop risks:\n' + openR.slice(0, 4).map((r, i) => (i + 1) + '. ' + r.id + ' ' + r.title + ' (' + ratingOf(scoreOf(r.likelihood, r.impact)) + ', owner ' + r.owner + ')').join('\n') + '\nI keep this register and review it with you. Nothing is added or closed without your approval.',
+      confidence: 91, artifacts: openR.slice(0, 3).map((r) => ({ kind: 'entity', label: 'Risk', text: r.id + ' · ' + ratingOf(scoreOf(r.likelihood, r.impact)) })),
+      why: ['Ranked by inherent score (likelihood × impact)', 'Only this tenant\'s register is read', 'Overdue = action due date is in the past and not Done'], followups: ['Map our NIST CSF gaps', 'What should we fix first?', 'Which policies are overdue?'], link: { to: '/risks', label: 'Open the Risk Register' } })
+  } },
   nist_gaps: { owner: 'compliance', kw: /nist|csf|framework/i, run: ({ t }) => R({
     text: 'NIST CSF 2.0 gap view for ' + t.name + ' (self-assessment, not an attestation):\n• GV.SC (supply chain risk): partial\n• PR.AA (identity & access): phishing-resistant MFA not enforced for admins\n• DE.CM (continuous monitoring): ' + (t.id === 'globex' ? 'gaps in Discovery techniques' : 'mostly covered') + '\n• RC.RP (recovery plan): restore test overdue',
     confidence: 83, why: ['Mapped from current controls, policies and detections', 'Needs human review before any audit use'], followups: ['Prepare audit evidence', 'Which policies are overdue?'] }) },
@@ -121,7 +130,7 @@ export const CHIP_INTENT = {
   'Run a hunt for password spray': 'hunt_spray', 'Hunt for inbox forwarding rules': 'hunt_forwarding', 'Any signs of token theft?': 'hunt_token', 'Show the hunt plan': 'hunt_plan',
   'Plan a phishing simulation': 'phish_sim', 'Top attack paths right now': 'attack_paths', 'Test our MFA fatigue defenses': 'mfa_test', 'Rules of engagement': 'roe',
   'Show our ATT&CK coverage gaps': 'coverage_gaps', 'Tune the noisiest rule': 'tune_noisy', 'Write a rule for MFA fatigue': 'rule_mfa', 'False positive report': 'fp_report',
-  'Map our NIST CSF gaps': 'nist_gaps', 'Prepare audit evidence': 'audit_evidence', 'Which policies are overdue?': 'policies', 'Cyber insurance checklist': 'insurance',
+  'Map our NIST CSF gaps': 'nist_gaps', 'Prepare audit evidence': 'audit_evidence', 'Which policies are overdue?': 'policies', 'Cyber insurance checklist': 'insurance', 'Show top risks': 'risk_register',
 }
 
 // Returns { response, intent, handoff } where handoff is the bot id that owns the intent if it is not this bot.

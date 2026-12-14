@@ -12,12 +12,35 @@ import { TenantBadge, PlanBadge } from '../components/TenantSwitcher.jsx'
 import { fmtAge } from '../lib/hooks.js'
 import ActivityList from '../components/ActivityList.jsx'
 import { OverviewValueStrip } from '../components/Marketing.jsx'
+import { useRisks } from '../risks-store.jsx'
+import { RatingBadge } from '../components/RiskUI.jsx'
+import { scoreOf, isOpen } from '../data/risks.js'
+
+function TopRisks({ tid }) {
+  const { getRisks, openRisk } = useRisks()
+  const top = getRisks(tid).filter(isOpen).sort((a, b) => scoreOf(b.likelihood, b.impact) - scoreOf(a.likelihood, a.impact) || a.id.localeCompare(b.id)).slice(0, 4)
+  return (
+    <Card title="Top risks" id="ov-risks" action={<Link to="/risks" className="text-sm text-accent-200 hover:text-accent-100">Open Risk Register →</Link>}>
+      {!top.length && <EmptyState icon={CheckCircle2} title="No open risks" action={<Link to="/risks" className="btn-ghost">Open Risk Register</Link>}>Findings your bots log will appear here.</EmptyState>}
+      <ul className="grid gap-2 md:grid-cols-2">
+        {top.map((r) => (
+          <li key={r.id}>
+            <button type="button" onClick={() => openRisk(tid, r.id)} className="flex w-full flex-wrap items-center gap-3 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-3 text-left hover:border-accent-400/40">
+              <span className="min-w-0 flex-1"><span className="block truncate font-medium text-white">{r.title}</span><span className="text-sm text-slate-300">{r.id} · {r.owner} · {r.status}</span></span>
+              <RatingBadge score={scoreOf(r.likelihood, r.impact)} />
+            </button>
+          </li>
+        ))}
+      </ul>
+    </Card>
+  )
+}
 
 function ValueStrip() {
   const items = [[Bot, '6 AI agents'], [Clock, '24/7 triage'], [UserCheck, 'Human-approved actions']]
   return (
     <ul aria-label="What PolForge Virtual SOC delivers" className="mb-6 flex flex-wrap gap-2 sm:gap-3">
-      {items.map(([I, t]) => <li key={t} className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-1.5 font-medium text-cyan-100"><I size={17} aria-hidden="true" />{t}</li>)}
+      {items.map(([I, t]) => <li key={t} className="inline-flex items-center gap-2 rounded-full border border-accent-400/30 bg-accent-400/10 px-4 py-1.5 font-medium text-accent-100"><I size={17} aria-hidden="true" />{t}</li>)}
     </ul>
   )
 }
@@ -104,7 +127,7 @@ export default function Overview() {
         <Card title="Open alerts by severity" id="ov-sev"><SeverityDonut alerts={t.alerts} /></Card>
       </div>
       <div className="mt-6 grid gap-6 xl:grid-cols-3">
-        <Card title="Priority alerts" id="ov-pri" className="xl:col-span-2" action={<Link to="/alerts" className="text-sm text-cyan-200 hover:text-cyan-100">View all alerts →</Link>}>
+        <Card title="Priority alerts" id="ov-pri" className="xl:col-span-2" action={<Link to="/alerts" className="text-sm text-accent-200 hover:text-accent-100">View all alerts →</Link>}>
           {!top.length && <EmptyState icon={CheckCircle2} title="All clear" action={<Link to="/alerts" className="btn-ghost">Review alert history</Link>}>No open alerts right now. Your agents keep watching and will list new ones here.</EmptyState>}
           <ul className="divide-y divide-white/5">
             {top.map((a) => (
@@ -120,14 +143,15 @@ export default function Overview() {
         </Card>
         <Card title="ATT&CK tactics in open alerts" id="ov-tac"><TacticBars alerts={t.alerts.filter((a) => a.status !== 'Closed')} /></Card>
       </div>
+      <div className="mt-6"><TopRisks tid={t.id} /></div>
       <div className="mt-6 grid gap-6 xl:grid-cols-3">
-        <Card title="Your bot team" id="ov-bots" className="xl:col-span-2" action={<Link to="/bots" className="text-sm text-cyan-200 hover:text-cyan-100">Open Bot Team →</Link>}>
+        <Card title="Your bot team" id="ov-bots" className="xl:col-span-2" action={<Link to="/bots" className="text-sm text-accent-200 hover:text-accent-100">Open Bot Team →</Link>}>
           <ul className="grid gap-3 sm:grid-cols-2">
             {BOTS.map((b) => {
               const s = botState(b, t)
               return (
                 <li key={b.id}>
-                  <button type="button" onClick={() => setChatBot(b.id)} className="flex w-full items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-3 text-left hover:border-cyan-400/40">
+                  <button type="button" onClick={() => setChatBot(b.id)} className="flex w-full items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-3 text-left hover:border-accent-400/40">
                     <BotIcon bot={b} size={38} />
                     <span className="min-w-0 flex-1"><span className="block font-medium text-white"><span className="sr-only">Chat with </span>{b.name}</span><span className="block truncate text-sm text-slate-300">{s.task}</span></span>
                     <span className={'rounded-md border px-2 py-0.5 text-sm ' + STATUS_CLS[s.status]}>{STATUS_LABEL[s.status]}</span>
@@ -137,7 +161,7 @@ export default function Overview() {
             })}
           </ul>
         </Card>
-        <Card title="Live activity" id="ov-live" action={<Link to="/activity" className="text-sm text-cyan-200 hover:text-cyan-100">All activity →</Link>}><ActivityList limit={7} /></Card>
+        <Card title="Live activity" id="ov-live" action={<Link to="/activity" className="text-sm text-accent-200 hover:text-accent-100">All activity →</Link>}><ActivityList limit={7} /></Card>
       </div>
       <CtaBand id="ov-cta" className="mt-6" />
     </>

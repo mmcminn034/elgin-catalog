@@ -23,7 +23,7 @@ const GAPS = {
 }
 
 export const TENANTS = [
-  { id: 'acme', name: 'Acme Corp', initials: 'AC', plan: 'Pro', industry: 'Manufacturing', users: 820, color: '#22d3ee', risk: 64,
+  { id: 'acme', name: 'Acme Corp', initials: 'AC', plan: 'Pro', industry: 'Manufacturing', users: 820, color: '#e0a15a', risk: 64,
     kpis: { mttd: 14, mttr: 52, blocked: 1287, botsActive: 6 }, prev: { open: 9, mttd: 19, mttr: 71, risk: 58, blocked: 1104 },
     trend: [[1, 4, 9, 14], [0, 3, 11, 12], [2, 5, 8, 15], [1, 6, 10, 11], [0, 4, 7, 16], [1, 7, 12, 13], [1, 5, 9, 10]],
     value: { mttrReduction: 61, autoTriaged: 87, hoursSaved: 142, fpSuppressed: 1934, mttd: 14 } },
@@ -38,7 +38,7 @@ export const TENANTS = [
 ]
 export const tenantById = (id) => TENANTS.find((t) => t.id === id)
 export const riskLabel = (r) => (r >= 75 ? 'High' : r >= 50 ? 'Elevated' : r >= 30 ? 'Moderate' : 'Low')
-export const riskColor = (r) => (r >= 75 ? '#f87171' : r >= 50 ? '#fbbf24' : r >= 30 ? '#22d3ee' : '#34d399')
+export const riskColor = (r) => (r >= 75 ? '#f87171' : r >= 50 ? '#facc15' : r >= 30 ? '#a3e635' : '#34d399')
 
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 export function trendSeries(t) {
